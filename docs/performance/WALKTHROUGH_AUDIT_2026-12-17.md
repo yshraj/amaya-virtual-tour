@@ -81,3 +81,23 @@ Recommended (needs owner approval, not applied):
 - The walk entry still runs about 330 ms of repair work on the main thread (roadmap R1) and 54 shader programs link on the first frame (R6). Not changed.
 - B6 (exit timers) has no automated test.
 - A rebuilt viewer after context loss opens in the room the URL named at entry, not where the walker stood.
+
+## Cold-start freeze on "Step inside" (second follow-up)
+
+**Symptom.** After "Step inside" the building view stayed on screen, with the breadcrumb already reading "Walkthrough", for several seconds. The loading screen appeared only afterwards.
+
+**Root cause.** `LiveWalk.tsx` hid the loader while a lift ride was wanted (`phase === "loading" && wantLift && !slow && !stalled`) and held the parent's view bridge until the cab was ready (cap `LIFT_BRIDGE_CAP_MS`, 5 s). So until the shell GLB (about 16 MB) had downloaded and rendered, the buyer saw the unchanged old view. The loader showed only at the 8 s "slow" message. It was not main-thread work: the longest click-time task was 0.27 s.
+
+**Evidence** (`web/scripts/perf/cold-entry-probe.mjs`, fresh Chrome context, 1440x900, `out-release`):
+
+| Link | Click to loader (before) | Click to loader (after) | Click to lift / cab | Click to interactive |
+|---|---|---|---|---|
+| Unthrottled (local) | not shown (cab at 0.76 s) | 11 ms | 0.76 s | 15.8 s |
+| 12 Mbit simulated, cold | not shown for 6.7 s (screenshot at 3 s shows the old tower view) | 9 ms | 6.7 s | 21.7 s |
+| Production, unthrottled | not shown (cab at 2.0 s) | not re-measured, needs a deploy | 2.0 s | 17.1 s |
+
+**Fix.** The loader renders from the first commit whenever the walk is loading, and the bridge is released at once. Removed `LIFT_BRIDGE_CAP_MS` and the `is-lift-wait` styling. No delay or fake progress was added; the loader shows the real stage and bytes.
+
+**Test.** `tests/e2e/smoke/cold-entry.spec.ts`: loader within 100 ms at 6 Mbit (measured 8 ms), photo-walkthrough exit available, main thread free, walk still reaches the cab.
+
+**Not covered.** The other entry button, "Walk in 3D" on the panorama, goes through the same component with no lift (`wantLift` false), so it already showed the loader at once. I did not time it separately. First-frame and interactive times are unchanged by this fix, since it changes what is shown during the wait, not the wait.

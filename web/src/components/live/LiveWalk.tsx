@@ -33,15 +33,12 @@ const LABEL: Record<string, string> = { P1: "Passage", S0: "Arrival court", S1: 
 // opening views chosen by eye at 1440 x 900 (plan metres, heading in the viewer's own degrees); a room without one opens along its longest sight line
 const CURATED_VIEW: Record<string, { xy: [number, number]; yaw: number; pitch?: number }> = Object.fromEntries(Object.values(CHIP_POSES).map((p) => [p.node, { xy: [p.x, p.y] as [number, number], yaw: p.yaw, pitch: p.pitch }]));   // a link, a refresh or a plan room opens in the same settled pose the room chip ends in, which is also what the plan's view cone draws (lib/data/planRooms.ts)
 const SLOW_MS = 8000, STALL_MS = 20000;   // slow: a longer message; stalled: no new bytes for 20 s, so offer a retry. W1: there is no cap that lets the buyer into blocky walls; the loader holds while bytes move
-const LIFT_BRIDGE_CAP_MS = 5000;           // W3: with a lift ride the bridge waits for the cab's first frame, but never longer than this (a slow shell download shows the old loader)
 armLiftRequests();                         // W3: remembers the buyer's "Step inside" press (the lift plays only for that entry)
 let activeWalks = 0;                       // W1: mounted walk layers (a development double mount must not drop the warm-up copies under the second one)
 // W1: quiet top chrome once the buyer is walking: the breadcrumb row and the prototype tag step back (still there, full on hover or focus); the stylesheet for it lives here
 const LW_CSS = `
 .lw .lw-help.lw-controls { width: auto; padding: 0 14px 0 10px; gap: 8px; display: inline-flex; align-items: center; font: 500 12.5px/1 var(--sans); }
 .lw .lw-help.lw-controls i { font-style: normal; display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 999px; background: rgba(255, 255, 255, 0.22); font-weight: 600; font-size: 11px; }
-.lw.is-lift-wait { background: transparent; }
-.lw.is-lift-wait .lw-stage { opacity: 0; }
 .lw.is-calm .lw-hint.lw-first { opacity: 1; }
 .lw.is-calm .lw-help.lw-controls { opacity: 0.6; }
 .lw-toast { position: absolute; z-index: 7; left: 50%; bottom: 196px; transform: translateX(-50%); max-width: min(420px, calc(100vw - 32px)); margin: 0; padding: 9px 16px; border-radius: 14px; color: #fff; font-size: 14px; text-align: center; background: rgba(16, 22, 32, 0.62); animation: lw-in 200ms var(--ease-out, ease) both; }
@@ -148,8 +145,8 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
   // move starts a fresh bridge), so the release is repeated once the commit has settled; otherwise the bridge would hold over the live view for good.
   useEffect(() => {
     if (phase === "live" || phase === "fallback") return;
-    // W3: with a lift ride the bridge's push dissolves into the cab, so it is released when the cab is on screen (phase "lift"), or after a cap if the shell is slow
-    if (phase === "loading" && wantLift.current) { const c = setTimeout(() => onReady?.(true), LIFT_BRIDGE_CAP_MS); return () => clearTimeout(c); }
+    // Cold-start fix (2026-12-17): the bridge is released at once, lift ride or not. The loader below is on screen from the first commit, so the old view never
+    // sits unchanged (looking frozen) while the shell downloads; before this the bridge and the loader both waited for the cab (up to 5 s) or the slow message (8 s).
     onReady?.(true);
     const t = [setTimeout(() => onReady?.(true), 0), setTimeout(() => onReady?.(true), 150)];
     return () => t.forEach(clearTimeout);
@@ -361,7 +358,7 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
     </>
   );
   return (
-    <div ref={rootRef} className={`lw${phase === "loading" && wantLift.current && !slow && !stalled ? " is-lift-wait" : ""}${calm ? " is-calm" : ""}${exiting ? " is-exiting" : ""}`} data-testid="live-walk" data-phase={phase} data-calm={calm ? "1" : undefined}>
+    <div ref={rootRef} className={`lw${calm ? " is-calm" : ""}${exiting ? " is-exiting" : ""}`} data-testid="live-walk" data-phase={phase} data-calm={calm ? "1" : undefined}>
       <style>{LW_CSS}</style>
       <div ref={box} className="lw-stage" />
       {phase === "lift" && v && (
@@ -370,7 +367,7 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
           <LiftOverlay v={v} home={home} floor={liftFloors ? liftFloors.floor : floorOfHome(home?.sub)} info={info} stalled={stalled} slow={slow} onPhoto={usePhoto} onRetry={retryLoad} />
         </>
       )}
-      {((phase === "loading" && !(wantLift.current && !slow && !stalled)) || leaving) && (
+      {(phase === "loading" || leaving) && (
         // a quiet dark backdrop; the home's own walls draw in as the files arrive
         <LiveLoader home={home} info={info} leaving={leaving} slow={slow} stalled={stalled} onPhoto={usePhoto} onRetry={retryLoad} />
       )}
