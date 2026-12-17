@@ -22,22 +22,47 @@ export type Dir = 1 | -1;
 const clips = new Map<string, Promise<string>>();
 /** In-flight fetches started only to warm a clip (nobody is waiting on them yet): these may be cancelled (abortWarmClips). */
 const warming = new Map<string, AbortController>();
+/** When each clip was last asked for. The Map order is least recently used first (an entry is re-inserted on every use). */
+const usedAt = new Map<string, number>();
+/**
+ * Audit 2026-12-17: every clip blob used to stay in memory for the whole visit (a long session walked the whole 239 MB set). Only the
+ * most recently used clips are kept now. A clip asked for in the last PIN_MS is never revoked: it may be playing or armed behind the
+ * move on screen. An evicted clip is simply fetched again (the browser's HTTP cache usually still has it).
+ */
+export const CLIP_CACHE_MAX = 14;
+const PIN_MS = 30_000;
+function touch(url: string, p: Promise<string>) { clips.delete(url); clips.set(url, p); usedAt.set(url, Date.now()); }
+function evictClips(): void {
+  if (clips.size <= CLIP_CACHE_MAX) return;
+  const now = Date.now();
+  for (const [url, p] of [...clips]) {
+    if (clips.size <= CLIP_CACHE_MAX) return;
+    if (now - (usedAt.get(url) ?? 0) < PIN_MS) continue;
+    clips.delete(url); usedAt.delete(url);
+    warming.get(url)?.abort(); warming.delete(url);
+    p.then((u) => URL.revokeObjectURL(u), () => undefined);
+  }
+}
+/** Number of clips held (blob URLs alive plus downloads in flight). For tests and the dev HUD. */
+export const clipCacheSize = () => clips.size;
 /** Blob URL for a clip (cached; a failed fetch is retried next time). `warm`: nobody needs it yet, so the fetch can be cancelled later.
  *  A call that really needs the clip (warm = false) takes over a warm fetch that is already in flight, so it is never cancelled under it. */
 export function loadClip(url: string, warm = false): Promise<string> {
   let p = clips.get(url);
-  if (p) { if (!warm) warming.delete(url); return p; }
+  if (p) { if (!warm) warming.delete(url); touch(url, p); return p; }
   const ctl = warm && typeof AbortController !== "undefined" ? new AbortController() : null;
   if (ctl) warming.set(url, ctl);
   p = fetch(url, ctl ? { signal: ctl.signal } : undefined).then((r) => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.blob(); }).then((b) => { warming.delete(url); return URL.createObjectURL(b); });
-  clips.set(url, p);
-  p.catch(() => { clips.delete(url); warming.delete(url); });
+  touch(url, p);
+  const mine = p;
+  p.catch(() => { if (clips.get(url) === mine) { clips.delete(url); usedAt.delete(url); } if (warming.get(url) === ctl) warming.delete(url); });
+  evictClips();
   return p;
 }
-/** Cancel the warm-only clip downloads still in flight (the buyer stepped into the live walk: those bytes would only compete with it). Finished clips stay cached. */
+/** Cancel the warm-only clip downloads still in flight (the buyer stepped into the live walk: those bytes would only compete with it). Finished clips stay cached.
+ */
 export function abortWarmClips(): void {
-  for (const [, c] of warming) c.abort();
-  warming.clear();
+  for (const [url, c] of [...warming]) { c.abort(); warming.delete(url); clips.delete(url); usedAt.delete(url); }   // dropped now, not when the rejection arrives: a request in between must start a new fetch, not share the aborted one
 }
 export const warmClip = (url: string) => loadClip(url, true);
 

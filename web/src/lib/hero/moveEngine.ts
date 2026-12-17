@@ -246,7 +246,7 @@ export function useMoveEngine(a: EngineArgs) {
       Promise.race([loadClip(step.url), timeout(CLIP_WAIT_MS)]).then((src) => {
         setMapReady(false); setHandover(skyView(set0, to.width));
         shownNow({ src, url: step.url, from: rectOf(r), to, target: LOCATION, origin, rate, entry, L: lengthOf(step.url) });
-        loadClip(reverseClip(step.url)).catch(() => {});                 // ready to turn back
+        loadClip(reverseClip(step.url), true).catch(() => {});                 // ready to turn back
       }).catch(() => locationFallback(origin, "clip-timeout"));
       return;
     }
@@ -283,7 +283,7 @@ export function useMoveEngine(a: EngineArgs) {
       const to = rectFor(sc, m, target, r1.vw, r1.vh);
       const id = shownNow({ src, url: step.url, from: rectOf(r1), to, target: target.id, origin, rate, entry, L: lengthOf(step.url), drive,
         hold: plan.current.length > 0 || !!pending.current || (!!target.live && !reduceMotion && livePlayed.current !== target.id), sc, m });
-      loadClip(reverseClip(step.url)).catch(() => {});
+      loadClip(reverseClip(step.url), true).catch(() => {});
       armNext(to, target.id, id);
     }).catch(() => {
       // WP-T3 (E-20, E-21): the clip is missing or too slow. The still underneath changes to the destination; the fallback is logged.
@@ -321,7 +321,7 @@ export function useMoveEngine(a: EngineArgs) {
       const released = endedLayer.current === layerId;
       push({ src, url: nxt.url, from, to: rectFor(sc, m, target, r1.vw, r1.vh), target: target.id, origin: fromId, rate: CHAIN_RATE, entry: "cut",
         L: lengthOf(nxt.url), drive, armed: !released, hold: plan.current.length > 0 || !!pending.current, sc, m });
-      loadClip(reverseClip(nxt.url)).catch(() => {});
+      loadClip(reverseClip(nxt.url), true).catch(() => {});
     }).catch(() => {});
   };
 

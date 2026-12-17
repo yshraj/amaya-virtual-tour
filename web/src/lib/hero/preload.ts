@@ -17,6 +17,16 @@ export function prefetchAllowed(): boolean {
   return !c.saveData && c.effectiveType !== "2g" && c.effectiveType !== "slow-2g";
 }
 
+/**
+ * Audit 2026-12-17: how much optional prefetch the link and device can afford. "adjacent": only the two neighbouring clips (3G link or a
+ * device with 4 GB or less); "full": also the second hop and the Location and gallery clips; "none": Save-Data or 2G.
+ */
+export function prefetchTier(): "none" | "adjacent" | "full" {
+  if (!prefetchAllowed() || typeof navigator === "undefined") return prefetchAllowed() ? "full" : "none";
+  const n = navigator as Navigator & { connection?: { effectiveType?: string }; deviceMemory?: number };
+  if (n.connection?.effectiveType === "3g" || (n.deviceMemory !== undefined && n.deviceMemory <= 4)) return "adjacent";
+  return "full";
+}
 /** WP-L: while Location is open nothing else is prefetched; the map and its own clips take the link (deep link, step 4). */
 const inLocation = () => useSelectionStore.getState().view === "location";
 /** WP-X2 (perf): on a walkthrough link the exterior's neighbour clips (2.3 MB each) and location files are not needed until the buyer
@@ -59,6 +69,28 @@ export function usePreloadNeighbours(data: AmayaData | null | undefined, curStop
 }
 
 /**
+ * The ranked warm-up that runs once a view has settled (see usePreloadSettled). Resolves when the chain has finished or `stale()` turned true.
+ * Exported so the order of the requests can be tested without React.
+ */
+export async function warmSettled(a: { data: AmayaData; shotObj: Shot; curStop: Shot | undefined; stops: Shot[]; tier: "none" | "adjacent" | "full"; stale: () => boolean }): Promise<void> {
+  const { data, shotObj, curStop, stops, tier, stale } = a;
+  const o = shotObj.orbitSet!, at = baseStop(shotObj), n = stops.length;
+  if (tier === "none") return;
+  if (curStop) await Promise.all(([1, -1] as Dir[]).map((d) => loadClip(turnClip(o, curStop.stop ?? 0, d, n)).catch(() => {})));
+  if (stale()) return;
+  if (tier === "full" && at !== undefined) await loadClip(locClip(o, at)).catch(() => {});
+  if (stale()) return;
+  if (tier === "full") { warmLocation(); warmLocationMap(); }
+  const urls: string[] = [];
+  if (curStop) {
+    const s0 = curStop.stop ?? 0;
+    if (tier === "full") for (const d of [1, -1] as Dir[]) urls.push(turnClip(o, (s0 + d + n) % n, d, n));   // the second hop, on from each neighbour
+    for (const d of [1, -1] as Dir[]) loadSidecar(nextStop(stops, curStop, d).id).then((sc) => maskFor(sc, data)).catch(() => {});
+    if (tier === "full") for (const g of data.shots) if (g.role === "secondary" && g.orbitSet === o && g.hub === at) urls.push(flyClip(o, g.id));
+  } else if (at !== undefined && tier === "full") urls.push(flyClip(o, shotObj.id, true));
+  for (const u of urls) { if (stale()) return; await loadClip(u).catch(() => {}); }   // one at a time, in rank order
+}
+/**
  * Preload what the next press is likely to need, once the view has settled: both neighbours (clip, camera, pick mask),
  * the way out to the gallery views on this side, and the way back from a gallery view.
  * WP-L: after 3 s on a view the Location pull-up clip, the map code and both location files are warmed too, so the
@@ -71,25 +103,16 @@ export function usePreloadSettled(data: AmayaData | null | undefined, shotObj: S
   useEffect(() => {
     if (!data || !shotObj?.orbitSet || reduceMotion || moving || readyCam !== shotObj.id || inTour() || !prefetchAllowed()) return;
     if (mediaIntentOnlyNow()) return;
-    const o = shotObj.orbitSet, at = baseStop(shotObj);
+    let off = false;   // the effect was cleaned up (the buyer moved on): a chain still running must not start more downloads
+    const stale = () => off || inLocation() || inTour();
     const t = window.setTimeout(() => {
-      if (inLocation() || inTour()) return;
-      // WP-L: the Location pull-up goes first (on a slow link it shares the queue with the gallery clips and the map files). The rest
-      // follows once it has arrived, so the Location click never waits behind a gallery prefetch.
-      const pull = at !== undefined ? loadClip(locClip(o, at)).catch(() => {}) : Promise.resolve();
-      pull.then(() => {
-        if (inLocation()) return;
-        warmLocation();
-        warmLocationMap();
-        const urls: string[] = [];
-        if (curStop) {
-          for (const d of [1, -1] as Dir[]) { urls.push(turnClip(o, curStop.stop ?? 0, d, stops.length)); loadSidecar(nextStop(stops, curStop, d).id).then((sc) => maskFor(sc, data)).catch(() => {}); }
-          for (const g of data.shots) if (g.role === "secondary" && g.orbitSet === o && g.hub === at) urls.push(flyClip(o, g.id));
-        } else if (at !== undefined) urls.push(flyClip(o, shotObj.id, true));
-        for (const u of urls) loadClip(u).catch(() => {});
-      });
+      if (stale()) return;
+      // 2026-12-17: ranked, one tier at a time. 1) both neighbours (a turn is the likeliest next press), 2) the Location pull-up,
+      // 3) the second hop (the far side is two turns away) and the gallery clips. Before, the pull-up and gallery clips were requested while the
+      // neighbours were still downloading, and on a 1.6 Mbit link they shared the bandwidth (the East to West click waited behind them).
+      void warmSettled({ data, shotObj, curStop, stops, tier: prefetchTier(), stale });
     }, 900);
-    return () => window.clearTimeout(t);
+    return () => { off = true; window.clearTimeout(t); };
   }, [data, shotObj, curStop, stops, reduceMotion, moving, readyCam, view]);
 
   // P7-A3 (?p7media): the Location intent. Hovering the Location mode button warms its pull-up clip, the map code and the data.

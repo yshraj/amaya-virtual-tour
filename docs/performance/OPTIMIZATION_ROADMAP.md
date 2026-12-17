@@ -13,3 +13,9 @@
 | R8 | Measure on real phones and an integrated-GPU laptop; test exit/re-enter and 50 repeated navigations for heap and GPU growth | Todo | Closes F6 | None |
 
 Order: R0 (done), R2, R4, R5, R3, R1, R6, R7, R8. Deploy nothing until the owner approves.
+
+## Update 2026-12-17 (second pass, local, uncommitted)
+- R5 **partly done**: ranked warm chain (neighbours, pull-up, second hop, gallery), 3G and low-memory tier, cancellable reverse-clip fetch, bounded clip cache. Measured at 12 Mbit and 4x CPU: East to West wait 1.3 s to 0. No gain at 1.6 Mbit (bandwidth bound). See `WALKTHROUGH_AUDIT_2026-12-17.md`.
+- R8 **partly done** (simulated only): six enter/exit cycles, 120 rapid clicks, tab freeze/resume, refresh during load, context loss. No real phone or integrated-GPU laptop yet.
+- New fixes: furniture failure no longer enters an empty home, GL context loss rebuilds the walk, WebGL2 probe cached.
+- Still open: R1, R2 (owner approval), R3, R4, R6, R7.

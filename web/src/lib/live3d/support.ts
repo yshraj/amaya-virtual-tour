@@ -45,6 +45,20 @@ export function liveWalkOffered(kind: WalkKind, search: string, env?: { coarse: 
   return desktopClass(env);
 }
 
+let webgl2Probe: boolean | null = null;
+/**
+ * Whether a WebGL2 context can be made. Audit 2026-12-17: this used to create a new context on every call (three per walkthrough entry, each
+ * kept until garbage collection, and browsers cap live contexts at about 16). The answer is cached for the page, and the probe's context is
+ * released at once.
+ */
 export function webgl2Available(): boolean {
-  try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; }
+  if (webgl2Probe !== null) return webgl2Probe;
+  try {
+    const gl = document.createElement("canvas").getContext("webgl2");
+    webgl2Probe = !!gl;
+    try { gl?.getExtension("WEBGL_lose_context")?.loseContext(); } catch { /* nothing to release */ }
+  } catch { webgl2Probe = false; }
+  return webgl2Probe;
 }
+/** Test aid: forget the cached answer. */
+export function resetWebgl2Probe(): void { webgl2Probe = null; }

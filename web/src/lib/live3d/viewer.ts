@@ -54,7 +54,9 @@ export interface ViewerOpts { container: HTMLElement; base?: string; ao?: boolea
   /** W3: the lift ride reached the live walk's start pose (hand-off): the page turns its controls on. */
   onLiftEnd?: () => void;
   /** W3: E (or the prompt) at the lift door in the arrival court: the buyer asked to take the lift back to the building. */
-  onLiftBack?: () => void }
+  onLiftBack?: () => void;
+  /** Audit 2026-12-17: the browser took the GL context (GPU reset, memory pressure, another tab). The scene and the probe environments cannot be restored in place, so the page builds a new viewer. Never called after dispose(). */
+  onContextLost?: () => void }
 export interface LoadInfo { stage: "prepare" | "rooms" | "furniture" | "lighting" | "ready"; loaded: number; total: number; /** W1: 0 on the first try of the final light map, 1 and 2 on the retries */ retry?: number }
 /** provisional: the small light map is showing | loading: the final one is downloading | final: the final one is in | failed: it could not be loaded, the provisional stays */
 export type LightState = "provisional" | "loading" | "final" | "failed";
@@ -122,6 +124,8 @@ export async function createViewer(o: ViewerOpts): Promise<Viewer> {
   renderer.domElement.style.cssText = "display:block;width:100%;height:100%;touch-action:none";   // the focus ring is drawn by glass.css (.lw-stage canvas:focus-visible), so a keyboard user can see that the walk has the keys
   renderer.domElement.tabIndex = 0; renderer.domElement.setAttribute("aria-label", "Live 3D walk-through of the simplex home. Arrow keys or W A S D to walk, drag to look.");
   el.appendChild(renderer.domElement);
+  const onLost = (e: Event) => { if (dead) return; e.preventDefault(); o.onContextLost?.(); };   // `dead` is set before dispose() forces the loss on purpose
+  renderer.domElement.addEventListener("webglcontextlost", onLost);
 
   const scene = new THREE.Scene();
   let dead = false;                                  // set by dispose(): background loading stops and nothing is added to a dead scene
@@ -134,7 +138,7 @@ export async function createViewer(o: ViewerOpts): Promise<Viewer> {
   // W1: the page left (or a development double mount cancelled this load) while it was still loading: free what exists, then reject
   const bail = () => {
     if (!o.signal?.aborted) return;
-    dead = true; unregisterTex();
+    dead = true; unregisterTex(); renderer.domElement.removeEventListener("webglcontextlost", onLost);
     const free = createReleaser(); free(lm); free(aoT); free(scene.environment); free(scene.background);
     ktx2?.dispose(); renderer.dispose(); renderer.domElement.remove(); try { renderer.forceContextLoss(); } catch { /* already lost */ }
     throw abortErr();
@@ -414,13 +418,16 @@ export async function createViewer(o: ViewerOpts): Promise<Viewer> {
   })().finally(() => { upgrading = null; }));
   const bgDone = (async () => {
     if (!V2) { ktx2?.dispose(); return; }
-    const fg = await loader.loadAsync(`${base}${files[1]}`, prog("furn", "furniture")); got.furn = fsize.furn; report("lighting"); await probesDone; if (dead) return; if (!FX.has("noplant")) timing.balconyPlant = plantBalcony(fg.scene) ? 1 : 0; processScene(fg.scene); if (q.get("doors") !== "0") cutDoors(fg.scene); scene.add(fg.scene); timing.furnMs = performance.now() - T0;
+    // Audit 2026-12-17: a furniture download that fails (dropped link, 5xx, truncated file) is tried once more, then reported. It used to be swallowed below, and the buyer walked an empty home with a "soft lighting" notice.
+    let fg: Awaited<ReturnType<typeof loader.loadAsync>> | undefined;
+    for (let a = 0; !fg; a++) { try { got.furn = 0; fg = await loader.loadAsync(`${base}${files[1]}`, prog("furn", "furniture")); } catch (e) { if (dead || a >= 1) throw e; await sleep(1500); } }
+    got.furn = fsize.furn; report("lighting"); await probesDone; if (dead) return; if (!FX.has("noplant")) timing.balconyPlant = plantBalcony(fg.scene) ? 1 : 0; processScene(fg.scene); if (q.get("doors") !== "0") cutDoors(fg.scene); scene.add(fg.scene); timing.furnMs = performance.now() - T0;
     if (lightState === "provisional") await upgradeLightmap();
     if (dead) return;
     await rebuildProbesIfNeeded();                                                         // probes that could not be recorded earlier are taken now that a light map is in
     if (!dead) mirrors?.warm(renderer);
     const ls = lightState as LightState; loadState = ls === "failed" ? "lightmap-failed" : "done"; timing.allMs = performance.now() - T0; if (ls !== "failed") { ktx2?.dispose(); ktx2 = null; } report("ready");
-  })().catch((e) => { loadState = "error: " + String(e); console.warn("live 3D background load failed:", e); });
+  })().catch((e) => { loadState = "error: " + String(e); if (dead) return; console.warn("live 3D background load failed:", e); throw e; });   // `ready` rejects, so the page can leave the half-built scene (see LiveWalk)
 
   // optional ambient occlusion (the nearest thing to the baked contact shadows the Blender renders have)
   let composer: EffectComposer | null = null;
@@ -723,7 +730,7 @@ export async function createViewer(o: ViewerOpts): Promise<Viewer> {
     state: () => ({ x: P.x, y: P.y, yawDeg: compass(), pitchDeg: (P.pitch * 180) / Math.PI, room: roomAt(world, P.x, P.y), walking: !!path, blocked, fps }),
     stats: () => ({ ...texBytes(), loadState, timing: { ...timing }, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls, geometries: renderer.info.memory.geometries, programs: renderer.info.programs?.length ?? 0, fps, frameMs, dpr }),
     dispose: () => {
-      dead = true; cancelAnimationFrame(raf); ro.disconnect(); ac.abort(); ktx2?.dispose(); ktx2 = null; liftS = null; liftBtn = null; liftClose = null; clearIntro();
+      dead = true; cancelAnimationFrame(raf); ro.disconnect(); ac.abort(); dom.removeEventListener("webglcontextlost", onLost); ktx2?.dispose(); ktx2 = null; liftS = null; liftBtn = null; liftClose = null; clearIntro();
       // free what this viewer created: geometry, every texture a material holds, the probe environments.
       // W1 (audit E): leave this viewer's registry first, then free through the releaser: a texture another live viewer still holds (a KTX2 texture is one shared object) is left alone,
       // and a compressed texture's CPU data is never wiped (see w1_texShare.ts).

@@ -44,3 +44,6 @@ Phone hardware, integrated-GPU laptop, GPU memory beyond three's own counters, e
 
 ## Verification of the code change
 `npx vitest run`: 74 files, 775 tests pass (includes the new `uncoveredParts` test). `npm run typecheck`: clean. `npm run build:test`: succeeds.
+
+## Second pass (2026-12-17)
+Separate document with simulated slow-network, repeated-entry and rapid-click measurements: `WALKTHROUGH_AUDIT_2026-12-17.md`.

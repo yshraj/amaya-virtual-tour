@@ -110,7 +110,19 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
     if (exitingRef.current) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { onExit(); return; }
     exitingRef.current = true; setExiting(true);
-    setTimeout(() => { onExit(); setTimeout(() => { exitingRef.current = false; setExiting(false); }, 800); }, 240);
+    exitTimers.current.push(setTimeout(() => { onExit(); exitTimers.current.push(setTimeout(() => { exitingRef.current = false; setExiting(false); }, 800)); }, 240));
+  };
+  // Audit 2026-12-17: Back (or any other unmount) during the 0.24 s fade used to run onExit afterwards, a second exit on a view the buyer was already on
+  const exitTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  useEffect(() => () => { exitTimers.current.forEach(clearTimeout); exitTimers.current = []; }, []);
+  // Audit 2026-12-17: the GL context was lost (GPU reset, memory pressure). The first two losses in a minute build a fresh viewer in place; a third means the device cannot hold the scene, so the photo walkthrough opens.
+  const losses = useRef<number[]>([]);
+  const onContextLostRef = useRef<() => void>(() => {});
+  onContextLostRef.current = () => {
+    const now = Date.now();
+    losses.current = [...losses.current.filter((t) => now - t < 60_000), now];
+    if (losses.current.length > 2) { setAuto(true); setPhase("fallback"); return; }
+    setV(null); setProg(0); setInfo(null); setLight(null); setStalled(false); setPhase("loading"); setAttempt((a) => a + 1);
   };
   const roomRef = useRef(onRoom); roomRef.current = onRoom;
   const doorT = useRef<ReturnType<typeof setTimeout>>(undefined), roomT = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -195,6 +207,7 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
           container: el, onProgress: setProg, plate: homeRef.current, audio: audioSink, signal: ctl.signal,
           onLightmap: (st) => { if (!dead) setLight(st); },
           onDoorFeedback: (f) => { if (dead) return; clearTimeout(fbT.current); setDoorFb(f); fbT.current = setTimeout(() => setDoorFb(null), f.kind === "opening" || f.kind === "closing" ? 1100 : f.kind === "far" || f.kind === "aside" || f.kind === "nodoor" ? 2200 : 3200); },
+          onContextLost: () => { if (dead) return; onContextLostRef.current(); },
           onLiftEnd: () => { if (dead) return; audioAttach(); audioAuto(); setPhase("live"); },
           onLiftBack: () => { if (!dead) exitRef.current(); },
           onLoad: (s) => { setInfo((o) => { if (!o || o.stage !== s.stage || s.loaded !== o.loaded) lastMove.current = Date.now(); return s; }); setStalled(false); },
@@ -216,7 +229,7 @@ export default function LiveWalk({ room, onRoom, onExit, exitLabel, onReady, onU
             viaLift.current = true;
             if (process.env.NEXT_PUBLIC_AMAYA_DEV_HOOKS === "1") { (window as unknown as { __liveWalk?: Viewer }).__liveWalk = x; (window as unknown as { __liveAudio?: typeof audioDebug }).__liveAudio = audioDebug; (window as unknown as { __liveAudioTap?: typeof audioTap }).__liveAudioTap = audioTap; }
             setV(x); setPhase("lift");
-            void x.ready.then(() => { if (dead) return; const ls = x.lightState(); setLight(ls === "final" ? "final" : "failed"); void releasePrefetch(); x.lift.setReady(true); setLiftReadyState(true); });
+            void x.ready.then(() => { if (dead) return; const ls = x.lightState(); setLight(ls === "final" ? "final" : "failed"); void releasePrefetch(); x.lift.setReady(true); setLiftReadyState(true); }).catch((e) => { if (dead) return; console.warn("live 3D unavailable, using the panorama walkthrough:", e instanceof Error ? e.message : e); setAuto(true); setPhase("fallback"); }); 
             return;
           }
         }
