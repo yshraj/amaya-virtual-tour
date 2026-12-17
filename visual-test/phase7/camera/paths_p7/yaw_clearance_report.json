@@ -1,0 +1,731 @@
+{
+ "generated": {
+  "L:top-spoke:OL1": {
+   "yaw": {
+    "max_deg_per_frame": 2.721,
+    "at_frame": 24,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 1.45,
+    "at_frame": 0
+   },
+   "meta": {
+    "span_deg": 72.19,
+    "m0": 1.4479,
+    "heading_turn_deg": 144.91,
+    "look_target": "centroid"
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 337.23,
+     "at_frame": 3
+    },
+    "B": {
+     "min_horizontal_m": 285.61,
+     "at_frame": 3
+    },
+    "C": {
+     "min_horizontal_m": 236.03,
+     "at_frame": 3
+    }
+   },
+   "L": 372.71,
+   "L_spec": 372.71
+  },
+  "L:top-spoke:OL2": {
+   "yaw": {
+    "max_deg_per_frame": 1.946,
+    "at_frame": 24,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 0.0,
+    "at_frame": 62
+   },
+   "meta": {
+    "span_deg": 75.96,
+    "m0": 1.3759,
+    "heading_turn_deg": 103.64,
+    "look_target": "centroid"
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 199.79,
+     "at_frame": 11
+    },
+    "B": {
+     "min_horizontal_m": 206.27,
+     "at_frame": 11
+    },
+    "C": {
+     "min_horizontal_m": 225.98,
+     "at_frame": 5
+    }
+   },
+   "L": 368.12,
+   "L_spec": 368.12
+  },
+  "L:top-spoke:OL3": {
+   "yaw": {
+    "max_deg_per_frame": 1.557,
+    "at_frame": 1,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 1.45,
+    "at_frame": 0
+   },
+   "meta": {
+    "span_deg": 72.19,
+    "m0": 1.4479,
+    "heading_turn_deg": 7.8,
+    "look_target": "centroid"
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 233.8,
+     "at_frame": 3
+    },
+    "B": {
+     "min_horizontal_m": 286.56,
+     "at_frame": 3
+    },
+    "C": {
+     "min_horizontal_m": 340.39,
+     "at_frame": 3
+    }
+   },
+   "L": 331.37,
+   "L_spec": 331.37
+  },
+  "L:turn-retime:0": {
+   "yaw": {
+    "max_deg_per_frame": 1.745,
+    "at_frame": 16,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 2.05,
+    "at_frame": 41
+   },
+   "meta": {
+    "span_deg": 70.0,
+    "m": 1.2858,
+    "azimuth_first": 0.0,
+    "azimuth_last": 70.0,
+    "L_perceptual_check": 119.0
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 187.09,
+     "at_frame": 0
+    },
+    "B": {
+     "min_horizontal_m": 183.5,
+     "at_frame": 0
+    },
+    "C": {
+     "min_horizontal_m": 184.87,
+     "at_frame": 11
+    }
+   },
+   "L": 70.0,
+   "L_spec": 70.0
+  }
+ },
+ "shipped_reference": {
+  "L:spur:SGHWY": {
+   "file": "fly_L_SGHWY.json",
+   "yaw": {
+    "max_deg_per_frame": 0.261,
+    "at_frame": 29,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 14.79,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 239.74,
+     "at_frame": 0
+    },
+    "B": {
+     "min_horizontal_m": 292.37,
+     "at_frame": 0
+    },
+    "C": {
+     "min_horizontal_m": 346.08,
+     "at_frame": 0
+    }
+   }
+  },
+  "L:spur:BALC": {
+   "file": "fly_L_BALC.json",
+   "yaw": {
+    "max_deg_per_frame": 1.767,
+    "at_frame": 39,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 56.36,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 43.98,
+     "at_frame": 59
+    },
+    "B": {
+     "min_horizontal_m": 44.72,
+     "at_frame": 59
+    },
+    "C": {
+     "min_horizontal_m": 79.43,
+     "at_frame": 59
+    }
+   }
+  },
+  "L:spur:LOOKUP": {
+   "file": "fly_L_LOOKUP.json",
+   "yaw": {
+    "max_deg_per_frame": 1.201,
+    "at_frame": 36,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 24.1,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 36.93,
+     "at_frame": 59
+    },
+    "B": {
+     "min_horizontal_m": 81.68,
+     "at_frame": 59
+    },
+    "C": {
+     "min_horizontal_m": 135.18,
+     "at_frame": 59
+    }
+   }
+  },
+  "L:spur:NBHD": {
+   "file": "fly_L_NBHD.json",
+   "yaw": {
+    "max_deg_per_frame": 0.812,
+    "at_frame": 30,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 1.45,
+    "at_frame": 0
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 239.74,
+     "at_frame": 0
+    },
+    "B": {
+     "min_horizontal_m": 292.37,
+     "at_frame": 0
+    },
+    "C": {
+     "min_horizontal_m": 346.08,
+     "at_frame": 0
+    }
+   }
+  },
+  "L:spur:TOP": {
+   "file": "fly_L_TOP.json",
+   "yaw": {
+    "max_deg_per_frame": 2.933,
+    "at_frame": 52,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 33.86,
+    "at_frame": 50
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 139.29,
+     "at_frame": 28
+    },
+    "B": {
+     "min_horizontal_m": 134.44,
+     "at_frame": 28
+    },
+    "C": {
+     "min_horizontal_m": 139.29,
+     "at_frame": 28
+    }
+   }
+  },
+  "L:pullup:0": {
+   "file": "loc_L0.json",
+   "yaw": {
+    "max_deg_per_frame": 2.508,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 32.74,
+    "at_frame": 58
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 174.4,
+     "at_frame": 21
+    },
+    "B": {
+     "min_horizontal_m": 170.55,
+     "at_frame": 21
+    },
+    "C": {
+     "min_horizontal_m": 174.4,
+     "at_frame": 21
+    }
+   }
+  },
+  "L:pullup:1": {
+   "file": "loc_L1.json",
+   "yaw": {
+    "max_deg_per_frame": 4.807,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": false
+   },
+   "centroid_offset": {
+    "max_deg": 81.94,
+    "at_frame": 62
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 340.03,
+     "at_frame": 14
+    },
+    "B": {
+     "min_horizontal_m": 286.3,
+     "at_frame": 14
+    },
+    "C": {
+     "min_horizontal_m": 233.68,
+     "at_frame": 14
+    }
+   }
+  },
+  "L:pullup:2": {
+   "file": "loc_L2.json",
+   "yaw": {
+    "max_deg_per_frame": 3.404,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": false
+   },
+   "centroid_offset": {
+    "max_deg": 51.22,
+    "at_frame": 60
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 215.1,
+     "at_frame": 19
+    },
+    "B": {
+     "min_horizontal_m": 211.99,
+     "at_frame": 19
+    },
+    "C": {
+     "min_horizontal_m": 215.1,
+     "at_frame": 19
+    }
+   }
+  },
+  "L:pullup:3": {
+   "file": "loc_L3.json",
+   "yaw": {
+    "max_deg_per_frame": 0.209,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 3.56,
+    "at_frame": 62
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 233.68,
+     "at_frame": 14
+    },
+    "B": {
+     "min_horizontal_m": 286.3,
+     "at_frame": 14
+    },
+    "C": {
+     "min_horizontal_m": 340.03,
+     "at_frame": 14
+    }
+   }
+  },
+  "P:spur:SGHWY_P": {
+   "file": "fly_P_SGHWY_P.json",
+   "yaw": {
+    "max_deg_per_frame": 0.048,
+    "at_frame": 35,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 8.84,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 243.73,
+     "at_frame": 0
+    },
+    "B": {
+     "min_horizontal_m": 296.36,
+     "at_frame": 0
+    },
+    "C": {
+     "min_horizontal_m": 350.06,
+     "at_frame": 0
+    }
+   }
+  },
+  "P:spur:BALC_P": {
+   "file": "fly_P_BALC_P.json",
+   "yaw": {
+    "max_deg_per_frame": 1.925,
+    "at_frame": 40,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 56.36,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 43.98,
+     "at_frame": 59
+    },
+    "B": {
+     "min_horizontal_m": 44.72,
+     "at_frame": 59
+    },
+    "C": {
+     "min_horizontal_m": 79.43,
+     "at_frame": 59
+    }
+   }
+  },
+  "P:spur:LOOKUP_P": {
+   "file": "fly_P_LOOKUP_P.json",
+   "yaw": {
+    "max_deg_per_frame": 1.2,
+    "at_frame": 36,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 24.1,
+    "at_frame": 59
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 36.93,
+     "at_frame": 59
+    },
+    "B": {
+     "min_horizontal_m": 81.68,
+     "at_frame": 59
+    },
+    "C": {
+     "min_horizontal_m": 135.18,
+     "at_frame": 59
+    }
+   }
+  },
+  "P:spur:NBHD_P": {
+   "file": "fly_P_NBHD_P.json",
+   "yaw": {
+    "max_deg_per_frame": 0.812,
+    "at_frame": 30,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 1.45,
+    "at_frame": 0
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 243.73,
+     "at_frame": 0
+    },
+    "B": {
+     "min_horizontal_m": 296.36,
+     "at_frame": 0
+    },
+    "C": {
+     "min_horizontal_m": 350.06,
+     "at_frame": 0
+    }
+   }
+  },
+  "P:spur:TOP_P": {
+   "file": "fly_P_TOP_P.json",
+   "yaw": {
+    "max_deg_per_frame": 2.938,
+    "at_frame": 52,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 36.85,
+    "at_frame": 51
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 194.12,
+     "at_frame": 25
+    },
+    "B": {
+     "min_horizontal_m": 190.57,
+     "at_frame": 25
+    },
+    "C": {
+     "min_horizontal_m": 193.94,
+     "at_frame": 25
+    }
+   }
+  },
+  "P:pullup:0": {
+   "file": "loc_P0.json",
+   "yaw": {
+    "max_deg_per_frame": 2.513,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 37.81,
+    "at_frame": 60
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 227.19,
+     "at_frame": 18
+    },
+    "B": {
+     "min_horizontal_m": 224.15,
+     "at_frame": 18
+    },
+    "C": {
+     "min_horizontal_m": 227.0,
+     "at_frame": 18
+    }
+   }
+  },
+  "P:pullup:1": {
+   "file": "loc_P1.json",
+   "yaw": {
+    "max_deg_per_frame": 4.807,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": false
+   },
+   "centroid_offset": {
+    "max_deg": 81.94,
+    "at_frame": 62
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 343.94,
+     "at_frame": 14
+    },
+    "B": {
+     "min_horizontal_m": 290.21,
+     "at_frame": 14
+    },
+    "C": {
+     "min_horizontal_m": 237.59,
+     "at_frame": 14
+    }
+   }
+  },
+  "P:pullup:2": {
+   "file": "loc_P2.json",
+   "yaw": {
+    "max_deg_per_frame": 3.404,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": false
+   },
+   "centroid_offset": {
+    "max_deg": 51.22,
+    "at_frame": 60
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 215.1,
+     "at_frame": 19
+    },
+    "B": {
+     "min_horizontal_m": 211.99,
+     "at_frame": 19
+    },
+    "C": {
+     "min_horizontal_m": 215.1,
+     "at_frame": 19
+    }
+   }
+  },
+  "P:pullup:3": {
+   "file": "loc_P3.json",
+   "yaw": {
+    "max_deg_per_frame": 0.209,
+    "at_frame": 61,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 3.56,
+    "at_frame": 62
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 237.59,
+     "at_frame": 14
+    },
+    "B": {
+     "min_horizontal_m": 290.21,
+     "at_frame": 14
+    },
+    "C": {
+     "min_horizontal_m": 343.94,
+     "at_frame": 14
+    }
+   }
+  }
+ },
+ "strict_great_circle_reference": {
+  "L:top-spoke:OL1": {
+   "yaw": {
+    "max_deg_per_frame": 2.721,
+    "at_frame": 24,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 141.02,
+    "at_frame": 61
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 340.24,
+     "at_frame": 3
+    },
+    "B": {
+     "min_horizontal_m": 286.5,
+     "at_frame": 3
+    },
+    "C": {
+     "min_horizontal_m": 233.88,
+     "at_frame": 3
+    }
+   }
+  },
+  "L:top-spoke:OL2": {
+   "yaw": {
+    "max_deg_per_frame": 1.946,
+    "at_frame": 24,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 100.52,
+    "at_frame": 62
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 214.25,
+     "at_frame": 11
+    },
+    "B": {
+     "min_horizontal_m": 211.13,
+     "at_frame": 11
+    },
+    "C": {
+     "min_horizontal_m": 214.25,
+     "at_frame": 11
+    }
+   }
+  },
+  "L:top-spoke:OL3": {
+   "yaw": {
+    "max_deg_per_frame": 0.147,
+    "at_frame": 24,
+    "limit": 3.0,
+    "ok": true
+   },
+   "centroid_offset": {
+    "max_deg": 6.07,
+    "at_frame": 61
+   },
+   "clearance": {
+    "A": {
+     "min_horizontal_m": 233.88,
+     "at_frame": 3
+    },
+    "B": {
+     "min_horizontal_m": 286.5,
+     "at_frame": 3
+    },
+    "C": {
+     "min_horizontal_m": 340.24,
+     "at_frame": 3
+    }
+   }
+  }
+ },
+ "limit_deg_per_frame": 3.0,
+ "tower_boxes": {
+  "A": [
+   -16.494999999999997,
+   -75.74000000000001,
+   16.494999999999997,
+   -36.46
+  ],
+  "B": [
+   -16.494999999999997,
+   -19.64,
+   16.494999999999997,
+   19.64
+  ],
+  "C": [
+   -16.494999999999997,
+   36.46,
+   16.494999999999997,
+   75.74000000000001
+  ]
+ },
+ "tower_top_m": 121.0
+}

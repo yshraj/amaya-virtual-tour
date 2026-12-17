@@ -1,0 +1,300 @@
+{
+ "version": 3,
+ "home": "simplex",
+ "id": "simplex",
+ "status": "PROPOSED 2026-12-01: journey, segments and poses defined; clips NOT rendered (clips null). The live walk-simplex.json still points at S3-S9_p7d (retired)",
+ "fps": 24,
+ "eye_m": 1.5,
+ "speed_mps": {
+  "room": 1.0,
+  "door": 0.8
+ },
+ "turn_max_dps": 45,
+ "journey": {
+  "id": "simplex",
+  "order_note": "Court first (bedroom 2 is reached from the court door), then the vestibule, bedroom 1, the living and balcony, the kitchen and bedroom 3 (the last chapter). Toilet 2 is an optional beat after bedroom 2.",
+  "chapters": [
+   {
+    "id": "arrival",
+    "label": "Private lift lobby",
+    "room": "arrival-court",
+    "beats": [
+     {
+      "kind": "stop",
+      "node": "S0",
+      "look_lon": -90.0,
+      "dwell_s": 4.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-2",
+    "label": "Bedroom 2",
+    "room": "bedroom-2",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S0-S7"
+     },
+     {
+      "kind": "stop",
+      "node": "S7",
+      "look_lon": 15.3,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "toilet-2",
+    "label": "Toilet 2",
+    "room": "toilet-2",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S7-S8"
+     },
+     {
+      "kind": "stop",
+      "node": "S8",
+      "look_lon": 112.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "vestibule",
+    "label": "Entry vestibule",
+    "room": "vestibule",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S0-S1"
+     },
+     {
+      "kind": "stop",
+      "node": "S1",
+      "look_lon": 1.4,
+      "dwell_s": 2.5
+     }
+    ]
+   },
+   {
+    "id": "bedroom-1",
+    "label": "Bedroom 1",
+    "room": "bedroom-1",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S1-S9"
+     },
+     {
+      "kind": "stop",
+      "node": "S9",
+      "look_lon": -152.5,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "living",
+    "label": "Living and dining",
+    "room": "living-dining",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S1-S3"
+     },
+     {
+      "kind": "stop",
+      "node": "S3",
+      "look_lon": 166.6,
+      "dwell_s": 4.0
+     }
+    ]
+   },
+   {
+    "id": "balcony",
+    "label": "Balcony",
+    "room": "balcony-east",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S3-S6"
+     },
+     {
+      "kind": "stop",
+      "node": "S6",
+      "look_lon": -90.0,
+      "dwell_s": 4.0
+     }
+    ]
+   },
+   {
+    "id": "dining",
+    "label": "Dining",
+    "room": "living-dining",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S3-S4"
+     },
+     {
+      "kind": "stop",
+      "node": "S4",
+      "look_lon": 69.8,
+      "dwell_s": 2.5
+     }
+    ]
+   },
+   {
+    "id": "kitchen",
+    "label": "Kitchen",
+    "room": "kitchen",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S4-S5"
+     },
+     {
+      "kind": "stop",
+      "node": "S5",
+      "look_lon": 85.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-3",
+    "label": "Bedroom 3",
+    "room": "bedroom-3",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S4-S10"
+     },
+     {
+      "kind": "stop",
+      "node": "S10",
+      "look_lon": -138.5,
+      "dwell_s": 6.0
+     }
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "id": "S0-S7",
+   "from": "S0",
+   "to": "S7",
+   "frames": 312,
+   "fps": 24,
+   "moving_frames": 300,
+   "duration_s": 12.958,
+   "clips": null,
+   "heading_start": 94.92,
+   "heading_end": 148.39
+  },
+  {
+   "id": "S7-S8",
+   "from": "S7",
+   "to": "S8",
+   "frames": 122,
+   "fps": 24,
+   "moving_frames": 110,
+   "duration_s": 5.042,
+   "clips": null,
+   "heading_start": -76.27,
+   "heading_end": -141.74
+  },
+  {
+   "id": "S0-S1",
+   "from": "S0",
+   "to": "S1",
+   "frames": 221,
+   "fps": 24,
+   "moving_frames": 209,
+   "duration_s": 9.167,
+   "clips": null,
+   "heading_start": 90.0,
+   "heading_end": 10.58
+  },
+  {
+   "id": "S1-S9",
+   "from": "S1",
+   "to": "S9",
+   "frames": 150,
+   "fps": 24,
+   "moving_frames": 138,
+   "duration_s": 6.208,
+   "clips": null,
+   "heading_start": 71.27,
+   "heading_end": 81.08
+  },
+  {
+   "id": "S1-S3",
+   "from": "S1",
+   "to": "S3",
+   "frames": 157,
+   "fps": 24,
+   "moving_frames": 145,
+   "duration_s": 6.5,
+   "clips": null,
+   "heading_start": -5.95,
+   "heading_end": -7.97
+  },
+  {
+   "id": "S3-S6",
+   "from": "S3",
+   "to": "S6",
+   "frames": 130,
+   "fps": 24,
+   "moving_frames": 118,
+   "duration_s": 5.375,
+   "clips": null,
+   "heading_start": 67.44,
+   "heading_end": 69.51
+  },
+  {
+   "id": "S3-S4",
+   "from": "S3",
+   "to": "S4",
+   "frames": 63,
+   "fps": 24,
+   "moving_frames": 51,
+   "duration_s": 2.583,
+   "clips": null,
+   "heading_start": -87.27,
+   "heading_end": -87.27
+  },
+  {
+   "id": "S4-S5",
+   "from": "S4",
+   "to": "S5",
+   "frames": 275,
+   "fps": 24,
+   "moving_frames": 263,
+   "duration_s": 11.417,
+   "clips": null,
+   "heading_start": 121.54,
+   "heading_end": -48.76
+  },
+  {
+   "id": "S4-S10",
+   "from": "S4",
+   "to": "S10",
+   "frames": 279,
+   "fps": 24,
+   "moving_frames": 267,
+   "duration_s": 11.583,
+   "clips": null,
+   "heading_start": 121.54,
+   "heading_end": -98.08
+  }
+ ],
+ "totals": {
+  "rendered_frames_written": 1709,
+  "rendered_moving_frames": 1601,
+  "rendered_seconds_moving": 66.7
+ }
+}

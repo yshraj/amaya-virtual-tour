@@ -1,0 +1,445 @@
+/*
+ * Redesign (2026-12-03): architecture first. Floating liquid-glass controls over the image: the navigation pill, the view dock, the time
+ * scrubber and the 3D walkthrough action. Reference: the supplied "liquid glass navbar" (blur + saturate + brightness over a cool tint,
+ * an inner rim, a soft outer shadow; on Chromium an SVG refraction filter). Kept restrained: one glass recipe, no glow, no gradients on
+ * chrome. Desktop, laptop and landscape phone (> 760 px, the app's own phone query); a phone keeps the earlier layout. Loaded after system.css, so it overrides it.
+ */
+:root {
+  --glass-fill: rgba(14, 22, 36, 0.42);
+  --glass-rim: rgba(255, 255, 255, 0.30);
+  --glass-edge: rgba(255, 255, 255, 0.16);
+  --glass-shadow: 0 14px 34px -16px rgba(0, 12, 32, 0.6), 0 2px 8px rgba(0, 12, 32, 0.14);
+}
+.glass {
+  background: var(--glass-fill);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25) brightness(1.06); backdrop-filter: blur(14px) saturate(1.25) brightness(1.06);
+  box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow);
+}
+.app :focus-visible { outline-offset: 3px; }
+
+@media (min-width: 761px) {
+  /* ---- navigation pill ---- */
+  .topbar.sn { background: none; padding: 0; display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+  .topbar.sn > * { pointer-events: auto; }
+  .sn-row { height: auto; width: fit-content; max-width: calc(100vw - 48px); margin: 14px auto 0; padding: 7px 8px 7px 26px; gap: 18px; border-radius: 999px;
+    background: var(--glass-fill); -webkit-backdrop-filter: blur(14px) saturate(1.25) brightness(1.06); backdrop-filter: blur(14px) saturate(1.25) brightness(1.06);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); }
+  .sn[data-refract="on"] .sn-row { -webkit-backdrop-filter: url(#amaya-refract) blur(3px) saturate(1.25) brightness(1.06); backdrop-filter: url(#amaya-refract) blur(3px) saturate(1.25) brightness(1.06); }
+  .sn-wordmark { height: 13px; }
+  .sn-brand { padding-right: 4px; }
+  .sn-links { gap: 2px; }
+  .sn-link, .sn-menu-btn { position: relative; border-radius: 999px; min-height: 38px; padding: 0 17px; color: var(--paper-2); text-shadow: none; box-shadow: none; transition: color 160ms var(--ease-out), background-color 200ms var(--ease-out); }
+  .sn-link:hover, .sn-menu-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+  .sn-link[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, 0.2); box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), inset 0 -2px 6px rgba(120, 180, 255, 0.16), 0 4px 12px -6px rgba(0, 40, 90, 0.5); }
+  .sn-end { margin-left: 4px; gap: 4px; }
+  .sn-enquire { border-radius: 999px; min-height: 38px; padding: 0 22px; margin-left: 6px; }
+  .sn-menu { right: 0; top: calc(100% + 12px); border-radius: 18px; background: rgba(14, 22, 36, 0.78); -webkit-backdrop-filter: blur(18px) saturate(1.2); backdrop-filter: blur(18px) saturate(1.2);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), 0 22px 50px -18px rgba(0, 10, 30, 0.7); }
+  .sn .ctx-crumbs { padding: 2px 10px; border-radius: 999px; background: var(--glass-fill); -webkit-backdrop-filter: blur(12px) saturate(1.2); backdrop-filter: blur(12px) saturate(1.2); box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge); }
+  .sn .ctx-crumb { color: rgba(255, 255, 255, 0.82); text-shadow: none; }
+  .sn .ctx { align-self: center; margin: 10px 0 0; justify-content: center; }
+  .sn .ctx-exit { border: 0; border-radius: 999px; padding: 6px 14px; color: #fff; background: var(--glass-fill); -webkit-backdrop-filter: blur(12px) saturate(1.2); backdrop-filter: blur(12px) saturate(1.2); box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge); cursor: pointer; }
+  .sn .ctx-exit:hover { background: rgba(255, 255, 255, 0.2); }
+  .sn .ctx-status { padding: 4px 12px; border-radius: 999px; background: var(--glass-fill); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: rgba(255, 255, 255, 0.9); }
+
+  /* ---- the four sides and the surroundings, always visible ---- */
+  .dock { position: absolute; z-index: 3; right: 24px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 2px; padding: 12px 10px 10px; border-radius: 22px; min-width: 148px; }
+  /* P1 fix TWR-01: Reduce letter-spacing from 0.14em to 0.08em for more premium feel */
+  .dock-h { margin: 0 0 4px; padding: 0 10px; font: 500 11px/1.4 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.62); }
+  /* P1 fix TWR-02: Distinguish hover vs pressed - hover gets bg only, pressed gets bar + bg */
+  .dock-btn { position: relative; display: block; width: 100%; min-height: 38px; padding: 0 14px 0 18px; text-align: left; border: 0; border-radius: 12px; background: none; cursor: pointer;
+    font: 400 15px/1 var(--sans); color: rgba(255, 255, 255, 0.82); transition: color 140ms var(--ease-out), background-color 180ms var(--ease-out); }
+  .dock-btn::before { content: ""; position: absolute; left: 6px; top: 50%; width: 3px; height: 0; border-radius: 2px; background: #fff; transform: translateY(-50%); transition: height 200ms var(--ease-out); }
+  .dock-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.09); }
+  .dock-btn:hover::before { height: 0; }  /* Hover shows background only, no bar */
+  .dock-btn[aria-pressed="true"] { color: #fff; background: rgba(255, 255, 255, 0.16); }
+  .dock-btn[aria-pressed="true"]::before { height: 16px; }  /* Pressed shows both bar and background */
+  .dock-rule { height: 1px; margin: 6px 10px; background: rgba(255, 255, 255, 0.2); }
+
+  /* ---- time of day ---- */
+  .tod { position: absolute; z-index: 3; left: 50%; bottom: 26px; transform: translateX(-50%); width: min(440px, calc(100vw - 48px)); padding: 15px 38px 8px; border-radius: 28px; }
+  .tod.is-off { opacity: 0.55; }
+  .tod-track { position: relative; height: 28px; cursor: pointer; touch-action: none; }
+  .tod.is-off .tod-track { cursor: default; }
+  .tod-note { margin: 0 0 2px; text-align: center; font-size: 11.5px; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.75); }
+  .tod.is-off .tod-bead { display: none; }
+  .tod-sky { position: absolute; left: 0; right: 0; top: 12px; height: 4px; border-radius: 4px;
+    background: linear-gradient(90deg, #f1d49c 0%, #9fc8ee 25%, #f0a460 52%, #5d70b6 76%, #141b38 100%); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); }
+  .tod-fill { display: none; }
+  .tod-bead { position: absolute; top: 3px; width: 22px; height: 22px; margin-left: -11px; padding: 0; border: 0; border-radius: 50%; cursor: grab; background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 10, 30, 0.45), inset 0 0 0 3px rgba(255, 255, 255, 0.55); transition: left 220ms var(--ease-out), transform 140ms var(--ease-out); }
+  .tod-track:active .tod-bead { cursor: grabbing; transform: scale(1.12); transition-duration: 60ms, 140ms; }
+  .tod-labels { position: relative; height: 22px; margin: 2px 0 0; padding: 0; list-style: none; }
+  .tod-labels li { position: absolute; top: 0; transform: translateX(-50%); }
+  .tod-labels button { padding: 4px 6px; border: 0; background: none; cursor: pointer; font: 400 12px/1 var(--sans); white-space: nowrap; color: rgba(255, 255, 255, 0.6); transition: color 140ms var(--ease-out); }
+  .tod-labels button:hover:not(:disabled) { color: #fff; }
+  .tod-labels button[aria-pressed="true"] { color: #fff; font-weight: 500; }
+
+  /* ---- the next step: 3D walkthrough ---- */
+  /* Owner review 2026-12-05: the pill must not sit on the architecture (top centre it covered about 15 % of tower B). It now lives in the free side strip opposite the
+     panel: the towers never reach the outer 300 px of the picture on any of the four sides (measured on the id masks, refinement-r2/exterior). */
+  .walk-cta { position: absolute; z-index: 3; top: calc(var(--sn-stack-bottom, 116px) + 10px); right: 24px; left: auto; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; max-width: 250px; animation: walk-in 380ms var(--ease-out) both; }
+  .app[data-side="right"] .walk-cta { left: 24px; right: auto; align-items: flex-start; }
+  .walk-cta-note { max-width: 250px; text-align: left; }
+  .walk-cta-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 28px 0 20px; border: 0; border-radius: 999px; cursor: pointer; font: 500 16px/1 var(--sans); letter-spacing: 0.01em;
+    color: #1b1610; background: var(--brass); box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5), 0 14px 30px -12px rgba(0, 12, 32, 0.65); transition: background-color 160ms var(--ease-out), transform 140ms var(--ease-out); }
+  .walk-cta-btn:hover { background: var(--brass-hi); transform: translateY(-1px); }
+  /* AUD-06: a tower or floor is chosen but no home yet: the action waits in the glass style and says what is missing (it never picks a home) */
+  .walk-cta.is-wait .walk-cta-btn { color: rgba(255, 255, 255, 0.94); background: var(--glass-fill); -webkit-backdrop-filter: blur(14px) saturate(1.25); backdrop-filter: blur(14px) saturate(1.25);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); }
+  .walk-cta.is-wait .walk-cta-btn:hover { background: rgba(255, 255, 255, 0.24); }
+  .walk-cta-btn:active { transform: translateY(1px); }
+  .walk-cta-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+  .walk-cta-btn svg path { fill: currentColor; stroke: none; }
+  .walk-cta-note { margin: 0; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; color: rgba(255, 255, 255, 0.92); background: var(--glass-fill); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  @keyframes walk-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+}
+
+
+@media (min-width: 761px) {
+  /* ---- one glass language for every panel, selector, dialog and walkthrough control ---- */
+  .app .panel { left: 28px; bottom: 28px; width: var(--panel-w, 340px); border-radius: 24px; background: var(--glass-fill);
+    -webkit-backdrop-filter: blur(16px) saturate(1.25) brightness(1.05); backdrop-filter: blur(16px) saturate(1.25) brightness(1.05);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); }
+  .app .panel-body { padding: 20px 20px 16px; }
+  .app .panel .legal { display: none; }            /* the credit line is drawn once, bottom left (legal-float) */
+  .app .title { font-size: 24px; margin: 0 0 14px; }
+  .app .floor-cell, .app .home-btn, .app .hf-row, .app .tower-btn { border-radius: 12px; border: 0; background: rgba(255, 255, 255, 0.07); color: rgba(255, 255, 255, 0.9);
+    transition: background-color 160ms var(--ease-out), color 140ms var(--ease-out); }
+  .app .floor-cell:hover, .app .home-btn:hover, .app .hf-row:hover:not([disabled]), .app .tower-btn:hover { background: rgba(255, 255, 255, 0.14); }
+  .app .floor-cell.is-on, .app .floor-cell[aria-pressed="true"] { background: rgba(255, 255, 255, 0.24); color: #fff; box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45); }
+  /* NEW-08: the outlook card and its back control are glass like every other surface */
+  .app .ol-block { background: var(--glass-fill); -webkit-backdrop-filter: blur(14px) saturate(1.25) brightness(1.06); backdrop-filter: blur(14px) saturate(1.25) brightness(1.06); border: 0; border-radius: 18px;
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); }
+  .app .ol-back { background: var(--glass-fill); -webkit-backdrop-filter: blur(12px) saturate(1.2); backdrop-filter: blur(12px) saturate(1.2); border: 0; border-radius: 999px; color: #fff;
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge); }
+  /* panel secondary text: --mute is tuned for the dark sheets; on the glass it must hold over a bright sky too (NEW-01) */
+/* P0 fix FAH-02: Strengthen filter group labels in glass panels */
+  .app .panel .hf-group-label { color: rgba(255, 255, 255, 0.92); font-weight: 500; }
+  .app .panel .hf-meta, .app .panel .tower-meta, .app .panel .home-meta, .app .panel .hf-count { color: rgba(255, 255, 255, 0.78); }
+  .app .panel .hf-opt { background: rgba(255, 255, 255, 0.12); color: rgba(255, 255, 255, 0.94); }
+  .app .panel .hf-opt:hover { background: rgba(255, 255, 255, 0.2); }
+/* P0 fix FAH-01: Soften filter chip selected contrast in glass panels (matches system.css change) */
+  .app .panel .hf-opt[aria-pressed="true"] { background: rgba(255, 255, 255, 0.28); color: #fff; font-weight: 500; }
+  .app .btn { border-radius: 999px; border: 0; background: rgba(255, 255, 255, 0.9); color: #14181f; box-shadow: inset 0 1px 1px #fff; }
+  .app .btn:hover { background: #fff; }
+  .app .btn-ghost { background: rgba(255, 255, 255, 0.1); color: #fff; box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.16); }
+  .app .btn-ghost:hover { background: rgba(255, 255, 255, 0.18); }
+  .app .btn-tertiary { background: none; box-shadow: none; color: rgba(255, 255, 255, 0.78); }
+  .app .more-info { margin-top: 10px; }
+  .app .more-info > summary { cursor: pointer; font-size: 13px; color: rgba(255, 255, 255, 0.7); list-style: none; padding: 6px 0; }
+  .app .more-info > summary::-webkit-details-marker { display: none; }
+  .app .more-info > summary::after { content: " +"; }
+  .app .more-info[open] > summary::after { content: " \2212"; }
+  .app .more-info .plan { max-width: 176px; }
+
+  /* the Enquire dialog and the other dialogs */
+  .dialog-scrim { background: rgba(8, 14, 26, 0.42); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .dialog { border: 0; border-radius: 26px; background: rgba(14, 22, 36, 0.62); color: #fff;
+    -webkit-backdrop-filter: blur(22px) saturate(1.25) brightness(1.04); backdrop-filter: blur(22px) saturate(1.25) brightness(1.04);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), 0 30px 70px -24px rgba(0, 10, 30, 0.75); }
+
+  /* walkthrough: the controls and the progress rail use the same recipe */
+  .walk-btn { border: 0; border-radius: 999px; background: var(--glass-fill); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2);
+    box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); }
+  .walk-btn-primary { background: rgba(255, 255, 255, 0.9); color: #14181f; box-shadow: inset 0 1px 1px #fff, var(--glass-shadow); }
+  .walk-rail-fill { background: #fff; }
+}
+
+/* ---- default view: the architecture only ---- */
+.panel[data-quiet] { display: none; }
+.legal-float { position: absolute; z-index: 2; left: 28px; bottom: 22px; margin: 0; font-size: 12px; color: rgba(255, 255, 255, 0.8); text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55); pointer-events: auto; }
+.legal-float.beside-panel { left: auto; right: 28px; }   /* the home panel owns the bottom-left corner; the credit line moves to the bottom-right instead of sitting under it */
+.app[data-side="right"] .legal-float.beside-panel { right: auto; left: 28px; }   /* the panel is on the right: the credit line takes the free bottom-left corner (it was hidden under the floor grid) */
+.legal-float .link { color: inherit; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+@media (max-width: 760px) { .dock, .tod, .walk-cta, .legal-float { display: none; } }
+@media (prefers-reduced-motion: reduce) { .walk-cta { animation: none; } .tod-bead, .dock-btn::before { transition: none; } }
+
+@media (pointer: coarse) and (min-width: 761px) { .dock-btn { min-height: 44px; } .tod-labels button { min-height: 44px; } }
+
+/*
+ * Fix phase (AUD-08, location map legibility). The map is pale, so the standard glass (a 42 % dark tint) turns flat grey and white text
+ * on it is faint. While the location view is open the one shared glass token gets a deeper tint, so the pill, the panel, the crumbs and the
+ * chips all follow it together (no per-component overrides), and the secondary text is raised to near white. The map stays visible
+ * around the panel; only the glass behind text is darker.
+ */
+.app[data-mode="location"], .app[data-overlay="story"] {
+  --glass-fill: rgba(12, 20, 33, 0.80);
+  --glass-edge: rgba(255, 255, 255, 0.22);
+}
+.app[data-mode="location"] .sn-link, .app[data-overlay="story"] .sn-link { color: rgba(255, 255, 255, 0.92); }
+.app[data-mode="location"] .sn-link[aria-current="page"], .app[data-overlay="story"] .sn-link[aria-current="page"] { color: #fff; }
+/* the story layer is z-index 8: the shared navigation stays above it */
+.app[data-overlay="story"] .topbar.sn { z-index: 9; }
+.app[data-mode="location"] .panel, .app[data-mode="location"] .panel .lede, .app[data-mode="location"] .panel p { color: rgba(255, 255, 255, 0.92); }
+.app[data-mode="location"] .panel button:not(.is-on):not([aria-pressed="true"]) { color: rgba(255, 255, 255, 0.94); }
+.app[data-mode="location"] .legal-float { bottom: 76px; padding: 4px 12px; border-radius: 999px; background: var(--glass-fill); color: rgba(255, 255, 255, 0.92); text-shadow: none; }
+
+/* ---- live 3D walk (components/live/LiveWalk.tsx): one stack at the bottom, so the hint and the room chips cannot collide at any width ---- */
+.lw-enter { position: absolute; z-index: 6; right: 20px; top: 76px; display: inline-flex; align-items: baseline; gap: 8px; padding: 9px 16px; border: 0; border-radius: 999px; color: #fff; font: inherit; font-size: 13px; cursor: pointer; }
+.lw-enter i { font-style: normal; font-size: 11px; opacity: 0.72; letter-spacing: 0.04em; }
+.lw-enter:hover, .lw-enter:focus-visible { background: rgba(255, 255, 255, 0.2); }
+.lw { position: absolute; inset: 0; z-index: 5; background: #0d1118; color: #fff; font-family: var(--sans); }
+.lw-stage { position: absolute; inset: 0; }
+.lw-load { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; background: #0d1118; text-align: center; }
+.lw-load p { margin: 0; opacity: 0.88; }
+.lw-load .lw-mark { letter-spacing: 0.3em; opacity: 1; }
+.lw-bar { width: 220px; height: 2px; background: rgba(255, 255, 255, 0.18); } .lw-bar i { display: block; height: 2px; background: #d8b46c; }
+.lw-link { margin-top: 6px; background: none; border: 0; color: #fff; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font: inherit; font-size: 14px; }
+.lw-hint { position: absolute; width: max-content; left: 50%; transform: translateX(-50%); bottom: 74px; margin: 0; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; white-space: nowrap; max-width: calc(100vw - 32px); overflow: hidden; text-overflow: ellipsis; }
+.lw-rooms { position: absolute; width: max-content; left: 50%; transform: translateX(-50%); bottom: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; padding: 6px 8px; border-radius: 26px; max-width: calc(100vw - 32px); }
+/* P1 fix WLK-01: Increase room pill padding from 12px to 14px (not 16px - causes overlap at 900px) */
+/* P1 fix WLK-02: Increase active room indicator contrast from 0.22 to 0.28 */
+.lw-rooms button { background: none; border: 0; color: rgba(255, 255, 255, 0.9); padding: 7px 14px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; }
+.lw-rooms button:hover, .lw-rooms button:focus-visible { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.lw-rooms button[aria-current="true"] { background: rgba(255, 255, 255, 0.28); color: #fff; font-weight: 500; }
+@media (max-width: 1100px) { .lw-hint { white-space: normal; text-align: center; border-radius: 16px; bottom: 96px; } }
+
+/* live 3D orientation: where am I, what is next, the plan, the door in front */
+.lw-where { position: absolute; z-index: 5; left: 20px; bottom: 84px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; max-width: 320px; padding: 10px 14px; border-radius: 14px; color: #fff; font-size: 14px; }
+.lw-where b { font-weight: 600; } .lw-where i { font-style: normal; opacity: .75; font-size: 13px; }
+.lw-where button { all: unset; cursor: pointer; margin-left: auto; font-size: 13px; padding: 2px 8px; border-radius: 10px; background: rgba(255,255,255,.18); }
+.lw-where button:hover, .lw-where button:focus-visible { background: rgba(255,255,255,.32); outline: 2px solid #fff; outline-offset: 1px; }
+.lw-map { position: absolute; z-index: 5; right: 20px; bottom: 84px; width: 200px; height: 230px; padding: 8px; border-radius: 14px; }
+.lw-map polygon { fill: rgba(255,255,255,.55); stroke: none; } .lw-cone { fill: rgba(255,214,150,.65); } .lw-dot { fill: #ffd696; stroke: #fff; stroke-width: .08; }
+.lw-door { all: unset; position: absolute; z-index: 6; left: 50%; bottom: 150px; transform: translateX(-50%); cursor: pointer; padding: 9px 16px; border-radius: 16px; color: #fff; font-size: 15px; }
+.lw-door i { font-style: normal; margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: rgba(255,255,255,.25); font-size: 12px; }
+.lw-door:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 900px) { .lw-map { width: 130px; height: 150px; } .lw-where { max-width: 220px; } }
+/* slow-device message: small, top left under the bar, never over the room chips, the plan or the door button */
+.lw-slow { position: absolute; z-index: 7; left: 20px; top: 104px; max-width: 300px; padding: 12px 14px; border-radius: 14px; color: #fff; font-size: 13.5px; line-height: 1.4; }
+.lw-slow p { margin: 0 0 8px; }
+.lw-slow div { display: flex; flex-wrap: wrap; gap: 6px; }
+.lw-slow button { all: unset; cursor: pointer; font-size: 13px; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.18); }
+.lw-slow button:hover, .lw-slow button:focus-visible { background: rgba(255,255,255,.32); outline: 2px solid #fff; outline-offset: 1px; }
+
+/* ---- polish 2026-12-08 ------------------------------------------------------------------------------------------------------ */
+@media (min-width: 761px) {
+  /* The crumb row at the landing holds only the (hidden) AMAYA crumb, and the status line is empty when nothing moves: neither may draw
+     an empty glass pill (it showed as a stray dash under the navigation). The status stays in the DOM, so the live region keeps working. */
+  .sn .ctx-crumbs:not(:has(li:nth-child(2))) { display: none; }
+  .sn .ctx-status:empty { padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .sn .ctx-status:not(:empty) { animation: pol-pill-in 200ms var(--ease-out) both; }
+}
+@keyframes pol-pill-in { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .sn .ctx-status:not(:empty) { animation: none; } }
+
+/* D6: a selection step (overview -> tower -> home, the finder, Location) enters; the old step is not kept, so focus and the single h1 stay.
+   The floor's home list enters on its own when only the floor changes. Fade and a 6 px rise, 220 ms, ease-out (system.css: a press is
+   answered in 120-240 ms). */
+.app .panel-body { animation: pol-step-in 220ms var(--ease-out) both; }
+.app .panel .homes { animation: pol-step-in 200ms var(--ease-out) both; }
+@keyframes pol-step-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (min-width: 761px) {
+  /* D7: rows answer a hover with their fill only; the text no longer slides sideways (the padding used to change on hover) */
+  .app .towers .tower-btn, .app .home-btn, .app .hf-row { padding-inline: 14px; }
+  .app .towers .tower-btn:hover, .app .home-btn:hover:not(:disabled):not(.is-locked), .app .hf-row:hover:not(:disabled) { padding-inline: 14px; }
+  .app .home-btn.is-recent { padding-left: 14px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.42); }
+  .app .homes { display: grid; gap: 6px; }
+  .app .homes li:first-child .home-btn { border-top: 0; }
+  .app .home-btn { border-bottom: 0; }
+
+  /* D8: the panel is narrowed beside the towers (--panel-w 244-348 px). Below about 330 px a home's name and its level no longer share a
+     line, so "South-east 3 BHK" never breaks inside its type. */
+  .app .panel { container-type: inline-size; container-name: pol-panel; }
+  @container pol-panel (max-width: 330px) {
+    .app .panel .home-btn { flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; }
+    .app .panel .home-name { font-size: 19px; }
+    /* pass 2: tower rows stack the same way, so "Tower A" never breaks between its word and its letter */
+    .app .panel .towers .tower-btn { flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; }
+    .app .panel .tower-name { white-space: nowrap; }
+  }
+
+  /* D9: the legend sits on the same glass as the rows; it gets the same raised secondary colour (it was --mute, faint over a bright sky) */
+  .app .panel .legend, .app .panel .legend-strike { color: rgba(255, 255, 255, 0.78); }
+  .app .panel .legend .dot { background: rgba(255, 255, 255, 0.85); }
+}
+
+/* D10: Skip intro in the shared glass language (it was a grey box from an older style) */
+.opening-skip { border: 0; border-radius: 999px; padding: 0 18px; color: rgba(255, 255, 255, 0.92); font: 500 13.5px/1 var(--sans); letter-spacing: 0.01em;
+  background: var(--glass-fill); -webkit-backdrop-filter: blur(14px) saturate(1.25) brightness(1.06); backdrop-filter: blur(14px) saturate(1.25) brightness(1.06);
+  box-shadow: inset 0 1px 1px var(--glass-rim), inset 0 0 0 1px var(--glass-edge), var(--glass-shadow); transition: background-color 160ms var(--ease-out), color 140ms var(--ease-out); }
+.opening-skip:hover { background: rgba(255, 255, 255, 0.2); color: #fff; }
+@media (min-width: 761px) { .opening-skip { right: 28px; bottom: 26px; } }
+/* D10: the poster frame fades in once decoded */
+.opening-poster { opacity: 0; transition: opacity 420ms var(--ease-out); }
+.opening-poster.is-in { opacity: 1; }
+
+/* D11: after the arrival the interface arrives in order (navigation, then the side controls, then the credit line), all fades, under 400 ms of
+   offset, so a tap that ends the opening never lands on a moving target */
+.app[data-arrival="full"][data-opening="done"] :is(.dock, .tod, .walk-cta) { animation-delay: 110ms; }
+.app[data-arrival="full"][data-opening="done"] :is(.legal-float, .orbit) { animation-delay: 220ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .app .panel-body, .app .panel .homes { animation: none; }
+  .opening-poster { transition: none; }
+  .app[data-arrival="full"][data-opening="done"] :is(.dock, .tod, .walk-cta, .legal-float, .orbit) { animation-delay: 0ms; }
+}
+
+/* Plan entrance (polish 2026-12-08): the plan sheet fades its ground in over 800 ms; the home card underneath used to show through it as a grey
+   block. Under the plan (and the other full overlays) the card steps back with a short fade; it returns the same way when the plan closes. */
+@media (min-width: 761px) {
+  .app .panel { transition: opacity 160ms var(--ease-out); }
+  .app:is([data-overlay="plan"], [data-overlay="tour"], [data-overlay="outlook"]) .panel { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity 160ms var(--ease-out), visibility 0s linear 160ms; }
+  /* what is faded out or covered must also leave the Tab order (visibility does that; opacity alone does not) */
+  .app:is([data-overlay="plan"], [data-overlay="tour"], [data-overlay="outlook"]) :is(.skip-link, .datum-hit),
+  .app[data-overlay="tour"] :is(.legal-float, .orbit) { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) { .app .panel { transition: none; } }
+
+/* Polish pass 2: dialogs (Enquire, Credits) arrive instead of popping: the scrim fades in, the card rises 8 px and settles (260 ms, ease-out).
+   Closing stays instant: an exit is faster than an entrance. A long dialog keeps its actions in reach: the action row sticks to its foot. */
+.dialog-scrim { animation: pol-fade 200ms var(--ease-out) both; }
+.dialog { animation: pol-dialog-in 260ms var(--ease-out) both; overscroll-behavior: contain; }
+@keyframes pol-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pol-dialog-in { from { opacity: 0; transform: translateY(8px) scale(0.985); } to { opacity: 1; transform: none; } }
+.dialog[aria-label="Credits"] > .actions { position: sticky; bottom: -22px; margin: 18px -24px -22px; padding: 14px 24px 20px; background: linear-gradient(to bottom, rgba(14, 22, 36, 0), rgba(14, 22, 36, 0.92) 38%); }
+@media (prefers-reduced-motion: reduce) { .dialog-scrim, .dialog { animation: none; } }
+
+/* Polish pass 2: browser surfaces in the palette: text selection in the warm paper tone, thin scrollbars on the glass and dialog scrollers */
+::selection { background: rgba(236, 230, 219, 0.34); color: #fff; }
+.app .panel-body, .dialog, .story-scroll { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.28) transparent; }
+
+/* Live 3D as the desktop walkthrough (owner decision 2026-12-08).
+   The mode pill (top right, where "Walk in 3D" sits on the panorama) says what this is, a prototype, and keeps the photo walkthrough one click away.
+   The controls strip names every control with key caps; it is full when the walk opens and steps back once the buyer has walked or looked. */
+.lw-mode { position: absolute; z-index: 6; right: 20px; top: 76px; display: inline-flex; align-items: center; gap: 10px; padding: 5px 5px 5px 14px; border-radius: 999px; color: #fff; font-size: 13px; }
+/* 2026-12-13: below about 1610 px the walk's controls sat on the breadcrumb row ("Back to the home" covered "Replay the lift"), so they drop one row there */
+@media (min-width: 761px) and (max-width: 1720px) { .lw .lw-mode { top: 132px; } .lw .lw-soft { top: 182px; } }
+.lw-mode i { font-style: normal; font-size: 11px; letter-spacing: 0.04em; opacity: 0.72; margin-left: 4px; }
+.lw-mode button { all: unset; cursor: pointer; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); font-size: 12.5px; transition: background-color 140ms var(--ease-out); }
+.lw-mode button:hover { background: rgba(255, 255, 255, 0.28); }
+.lw-mode button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.lw-hint { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 16px; padding: 8px 16px; font-size: 12.5px; color: rgba(255, 255, 255, 0.92);
+  transition: opacity 400ms var(--ease-out); }
+.lw-hint span { display: inline-flex; align-items: center; gap: 3px; }
+.lw-hint kbd { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin-right: 1px; border-radius: 5px; font: 500 11px/1 var(--sans);
+  color: #fff; background: rgba(255, 255, 255, 0.18); box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.25); }
+.lw-hint.is-quiet { opacity: 0.55; }
+.lw-hint.is-quiet:hover { opacity: 1; }
+.lw-load-note { font-size: 13px; opacity: 0.75 !important; max-width: 340px; }
+.lw-note { position: absolute; z-index: 6; right: 20px; top: 76px; max-width: 300px; margin: 0; padding: 9px 14px; border-radius: 14px; color: #fff; font-size: 13px; line-height: 1.4; }
+@media (max-width: 1100px) { .lw-hint { border-radius: 16px; max-width: min(640px, calc(100vw - 32px)); } }
+@media (prefers-reduced-motion: reduce) { .lw-hint, .lw-mode button { transition: none; } }
+/* Over a bright interior (white walls, a window) the light glass left white text faint: the two walkthrough switches take a darker tint of the same glass */
+.lw-enter.glass, .lw-mode.glass { background: rgba(16, 22, 32, 0.5); }
+.lw-enter.glass:hover, .lw-enter.glass:focus-visible { background: rgba(16, 22, 32, 0.66); }
+
+/* ---- Sprint 1 (A, D): arrival poster, collapsible controls, mini-plan rooms, breadcrumb tag ---- */
+.lw-load { display: block; place-content: unset; overflow: hidden; transition: opacity 900ms var(--ease-out, ease); }
+.lw-load.is-leaving { opacity: 0; pointer-events: none; }
+.lw-poster { position: absolute; inset: -24px; background-color: #0d1118; background-size: 383% auto; background-repeat: repeat-x; background-position: 83.8% 50%; filter: blur(14px) brightness(0.34) saturate(0.8); transform-origin: 50% 55%; animation: lw-drift 14s ease-out both; }
+.lw-load::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 24, 0.5) 0%, rgba(13, 17, 24, 0) 24%, rgba(13, 17, 24, 0) 50%, rgba(13, 17, 24, 0.82) 100%); }
+.lw-load-card { position: absolute; z-index: 1; left: clamp(24px, 5vw, 72px); bottom: clamp(48px, 9vh, 104px); display: grid; gap: 8px; justify-items: start; text-align: left; max-width: min(540px, calc(100vw - 48px)); }
+.lw-load-card p { margin: 0; }
+.lw-load .lw-home { font-family: var(--serif); font-size: clamp(34px, 4.6vw, 60px); line-height: 1.04; letter-spacing: 0.01em; opacity: 1; }
+.lw-load .lw-home-sub { font-size: 13.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass-hi); opacity: 1; }
+.lw-load .lw-load-line { margin-top: 10px; font-size: 13.5px; opacity: 0.8; }
+.lw-load .lw-bar { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; width: auto; height: 2px; }
+@keyframes lw-drift { from { transform: scale(1); } to { transform: scale(1.045); } }
+@media (prefers-reduced-motion: reduce) { .lw-poster { animation: none; } .lw-load { transition: none; } }
+
+.lw-help { position: absolute; z-index: 6; right: 20px; bottom: 28px; width: 34px; height: 34px; padding: 0; display: grid; place-items: center; border: 0; border-radius: 999px; color: #fff; font: 600 15px/1 var(--sans); cursor: pointer; background: rgba(16, 22, 32, 0.5); }
+.lw-help:hover, .lw-help:focus-visible { background: rgba(16, 22, 32, 0.7); outline: 2px solid #fff; outline-offset: 2px; }
+.lw-hint { animation: lw-in 260ms var(--ease-out, ease) both; }
+@keyframes lw-in { from { opacity: 0; transform: translate(-50%, 6px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .lw-hint { animation: none; } }
+
+.lw-map { width: 250px; height: 280px; }
+@media (max-width: 900px) { .lw-map { width: 150px; height: 170px; } }
+.lw-mroom { cursor: pointer; outline: none; }
+.lw-mroom rect { fill: transparent; stroke: transparent; stroke-width: 0.07; transition: fill 140ms, stroke 140ms; }
+.lw-mroom:hover rect, .lw-mroom:focus-visible rect { fill: rgba(201, 164, 106, 0.3); stroke: var(--brass); }
+.lw-mroom.is-here rect { fill: rgba(201, 164, 106, 0.2); }
+/* P1 fix NEW-05: Mini-plan labels are illegible at small size. Hide by default, show on hover/focus or for the current room.
+   The room name is already shown in the left panel when you're in that room, so the mini-plan works as a wayfinding shape. */
+.lw-mroom text { fill: #fff; stroke: rgba(13, 17, 24, 0.7); stroke-width: 0.16; paint-order: stroke; font-family: var(--sans); font-weight: 500; pointer-events: none; opacity: 0; transition: opacity 140ms ease; }
+.lw-mroom:hover text, .lw-mroom:focus-visible text, .lw-mroom.is-here text { opacity: 1; }
+.ctx-tag { align-self: center; margin-left: 2px; padding: 2px 9px; border-radius: 999px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--brass-hi); background: rgba(255, 255, 255, 0.1); }
+.hf-towers { margin: -2px 0 8px; font-size: 12.5px; letter-spacing: 0.04em; color: rgba(255, 255, 255, 0.82); }
+/* Sprint 1 (D): the photo walkthrough names its first room for a moment */
+.tour2-cap { position: absolute; z-index: 4; left: clamp(24px, 5vw, 72px); bottom: clamp(120px, 18vh, 190px); margin: 0; pointer-events: none; font-family: var(--serif); font-size: clamp(24px, 2.6vw, 34px); letter-spacing: 0.02em; color: #fff; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.55); animation: tour2-cap 2.8s ease both; }
+@keyframes tour2-cap { 0% { opacity: 0; transform: translateY(6px); } 18% { opacity: 1; transform: none; } 72% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tour2-cap { animation: tour2-cap-rm 2.8s step-end both; } @keyframes tour2-cap-rm { 0%, 99% { opacity: 1; } 100% { opacity: 0; } } }
+
+/* ---- Sprint 2: orientation, calm interface, the balcony's way to the view ---- */
+.lw-face { font-size: 13px; opacity: 0.8; }
+.lw-look { position: absolute; z-index: 6; left: 20px; bottom: 190px; padding: 9px 16px; border: 0; border-radius: 999px; color: #fff; font: inherit; font-size: 14px; cursor: pointer; background: rgba(16, 22, 32, 0.5); animation: lw-look-in 320ms var(--ease-out, ease) both; }
+.lw-look:hover, .lw-look:focus-visible { background: rgba(16, 22, 32, 0.72); outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+@keyframes lw-look-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.lw-north path { fill: rgba(255, 255, 255, 0.85); } .lw-north text { fill: #fff; stroke: rgba(13, 17, 24, 0.7); stroke-width: 0.12; paint-order: stroke; font-family: var(--sans); font-weight: 600; }
+/* calm: the secondary controls step back while the buyer only looks; nothing is removed, and the top bar stays */
+.lw-rooms, .lw-map, .lw-where, .lw-hint, .lw-help, .lw-mode, .lw-look { transition: opacity 700ms ease; }
+.lw.is-calm .lw-rooms, .lw.is-calm .lw-map, .lw.is-calm .lw-where, .lw.is-calm .lw-hint, .lw.is-calm .lw-help, .lw.is-calm .lw-mode, .lw.is-calm .lw-look { opacity: 0.16; }
+.lw.is-calm .lw-rooms:focus-within, .lw.is-calm .lw-map:focus-within, .lw.is-calm .lw-where:focus-within, .lw.is-calm .lw-mode:focus-within, .lw.is-calm .lw-look:focus-visible { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lw-rooms, .lw-map, .lw-where, .lw-hint, .lw-help, .lw-mode, .lw-look { transition: none; } .lw-look { animation: none; } .lw-mroom text { transition: none; } }
+
+/* Sprint 3 (3.3): leaving the walk fades it out instead of cutting */
+.lw { transition: opacity 0.24s ease; }
+.lw.is-exiting { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .lw { transition: none; } }
+
+/* Final QA fix: the "Facing ..." word widened the room status panel until it covered the W key of the key hint (hint starts near x = 305 at 1440 wide).
+   The panel stays within 270 px so the facing word wraps onto its own line instead. */
+.lw-where { box-sizing: border-box; max-width: 270px; }
+@media (max-width: 900px) { .lw-where { max-width: 220px; } }
+
+/* ---- Next phase (S1): Sound switch and volume in the live walk. Off by default; a switch with a visible state and a slider. ---- */
+.snd { display: inline-flex; align-items: center; gap: 8px; }
+.lw-mode .snd > button b { font-weight: 600; margin-left: 4px; opacity: 0.85; }
+.lw-mode .snd > button[aria-checked="true"] { background: rgba(255, 255, 255, 0.3); }
+.snd-vol { display: inline-flex; align-items: center; padding-right: 8px; }
+.snd-vol input[type="range"] { width: 84px; height: 24px; accent-color: #e6cc98; cursor: pointer; background: transparent; }
+.snd-vol input[type="range"]:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 6px; }
+
+/* S6: the live walk's canvas takes the keys, so a keyboard user must see that it has focus (a quiet inner ring; none for a mouse click) */
+.lw-stage canvas { outline: none; }
+.lw-stage canvas:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.9); outline-offset: -4px; }
+
+/* ---- Review pass: the 3D loader. A drawing of the home's own walls draws in as the files arrive; the message names the real stage. ---- */
+.lw-load-center { position: absolute; inset: 0; z-index: 1; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 104px 24px 56px; text-align: center; color: #fff; }
+.lw-load-center p, .lw-load-center h2, .lw-load-center ol { margin: 0; }
+.lw-plan { width: min(46vw, 480px); max-height: 38vh; height: auto; margin: 6px 0 10px; overflow: visible; }
+.lw-plan-ghost { fill: none; stroke: rgba(255, 255, 255, 0.16); stroke-width: 0.045; stroke-linejoin: round; }
+.lw-plan-line { fill: none; stroke: var(--brass-hi, #e6cc98); stroke-width: 0.06; stroke-linejoin: round; stroke-dasharray: 1; transition: stroke-dashoffset 600ms linear; }
+.lw-load[data-stage="prepare"] .lw-plan-ghost { animation: lw-breathe 2.8s ease-in-out infinite; }
+@keyframes lw-breathe { 0%, 100% { stroke: rgba(255, 255, 255, 0.12); } 50% { stroke: rgba(255, 255, 255, 0.3); } }
+.lw-load-title { font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 2.7vw, 38px); line-height: 1.15; letter-spacing: 0.005em; max-width: 22ch; }
+.lw-load .lw-load-line { margin-top: 2px; font-size: 14px; opacity: 0.86; font-variant-numeric: tabular-nums; }
+.lw-stages { display: flex; gap: 20px; list-style: none; padding: 0; margin-top: 6px !important; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; }
+.lw-stages li { display: inline-flex; align-items: center; gap: 7px; opacity: 0.38; transition: opacity 300ms ease; }
+.lw-stages li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.lw-stages li.is-done { opacity: 0.8; }
+.lw-stages li.is-on { opacity: 1; color: var(--brass-hi, #e6cc98); }
+.lw-load-center .lw-load-note { font-size: 13px; opacity: 0.78; max-width: 40ch; line-height: 1.45; min-height: 2.9em; }   /* the line's room is kept, so the composition does not jump when it appears */
+.lw-load-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin-top: 4px; }
+.lw-load-btn { font: inherit; font-size: 13.5px; padding: 8px 18px; border-radius: 999px; border: 0; cursor: pointer; background: var(--brass-hi, #e6cc98); color: #231a0b; }
+.lw-load-btn.is-quiet { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.lw-load-btn:hover { filter: brightness(1.08); }
+.lw-load-btn:focus-visible, .lw-load .lw-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .lw-plan-line, .lw-stages li { transition: none; } .lw-load[data-stage="prepare"] .lw-plan-ghost { animation: none; } }
+
+/* Review pass: the controls hint sat under the room card (left) and the mini-plan (right) at desktop widths, clipping both ends. It now wraps inside the space between them. */
+@media (min-width: 1101px) { .lw-hint { white-space: normal; text-align: center; border-radius: 18px; max-width: min(840px, calc(100vw - 600px)); } }
+
+/* DR-4 (owner decision, WCAG 2.2 target size 24 px): only the three controls found under 24 px grow, with the look otherwise unchanged:
+   the five time-of-day labels (text size kept, the touch box grows), the dial bead (22 to 24 px) and the Credits link (text size kept, the box grows). */
+.tod-labels { height: 26px; }
+.tod-labels button { min-height: 24px; display: inline-flex; align-items: center; }
+.tod-bead { top: 2px; width: 24px; height: 24px; margin-left: -12px; }
+.legal-float .link { display: inline-flex; align-items: center; min-height: 24px; min-width: 24px; padding: 0 3px; vertical-align: middle; }
+
+/* Pass 3: the loader's backdrop is a plain warm-dark ground (no photograph to fetch or blur); the walls drawn in the middle are the picture. */
+.lw-poster { background-image: radial-gradient(ellipse 70% 60% at 50% 42%, #1f1c18 0%, #14161b 55%, #0d1118 100%) !important; filter: none; inset: 0; animation: none; }
+
+/* Narrower desktop windows (2026-12-14): the controls strip was centred on the whole window and ran under the room card (left) and the
+   mini-plan (right). Below 1280 px it takes the space between them; the "Controls" button sits there too, clear of the room buttons. */
+@media (min-width: 761px) and (max-width: 1279px) {
+  .lw .lw-hint { left: 302px; right: 282px; width: fit-content; max-width: none; margin: 0 auto; transform: none; bottom: 96px; animation-name: lw-look-in; }
+  .lw button.lw-help.lw-controls { left: 0; right: 0; width: fit-content; margin: 0 auto; bottom: 96px; }
+  .lw .lw-hint ~ .lw-door { bottom: 236px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .lw .lw-hint { left: 252px; right: 182px; }
+}

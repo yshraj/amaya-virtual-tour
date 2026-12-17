@@ -1,0 +1,1538 @@
+{
+ "version": 2,
+ "tour": "duplex",
+ "title": "4 BHK duplex, SBA 5,369 sq ft (both levels)",
+ "source": "amaya-research/screenshots/04-floor-plans/duplex-lower-5369sqft.png and duplex-upper-5369sqft.png (official brochure sheets), printed sizes; zoom crops in duplex_crops/",
+ "frame": {
+  "x": "east",
+  "y": "north",
+  "unit": "m",
+  "heading": "Panorama u=0.5 is east (+x) for every node; look_lon = -deg(atan2(dy,dx)) relative to +x, so positive lon = right = south. Same convention as simplex.json.",
+  "to_site": null
+ },
+ "heights": {
+  "slab_soffit_m": {
+   "v": 3.05,
+   "prov": "A"
+  },
+  "false_ceiling_m": {
+   "v": 2.85,
+   "prov": "A"
+  },
+  "kitchen_ceiling_m": {
+   "v": 2.75,
+   "prov": "A"
+  },
+  "door_m": {
+   "v": 2.4,
+   "prov": "A"
+  },
+  "balustrade_m": {
+   "v": 1.1,
+   "prov": "A"
+  },
+  "eye_m": {
+   "v": 1.5,
+   "prov": "P"
+  },
+  "double_height_void_m": {
+   "v": null,
+   "prov": "not on the sheet or brochure; not asserted"
+  }
+ },
+ "rooms": [
+  {
+   "id": "L-arrival-court",
+   "name": "Arrival court",
+   "printed": "15'6\"X19'0\"",
+   "rect": [
+    1.65,
+    3.81,
+    6.29,
+    9.86
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-private-lift",
+   "name": "Private lift",
+   "printed": "8'6\"X6'6\"",
+   "rect": [
+    3.52,
+    9.86,
+    6.13,
+    11.84
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-vestibule",
+   "name": "Vestibule",
+   "printed": "7'6\"X7'3\"",
+   "rect": [
+    6.35,
+    2.75,
+    8.64,
+    4.96
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-hall",
+   "name": "Hall to bedroom 1 and stair head",
+   "printed": null,
+   "rect": [
+    5.33,
+    2.75,
+    6.35,
+    3.73
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-powder",
+   "name": "Powder",
+   "printed": "7'3\"X4'0\"",
+   "rect": [
+    6.43,
+    5.04,
+    8.66,
+    6.26
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-store",
+   "name": "Store",
+   "printed": "7'3\"X5'0\"",
+   "rect": [
+    6.43,
+    7.36,
+    8.61,
+    8.9
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-duct",
+   "name": "Duct",
+   "printed": null,
+   "rect": [
+    6.43,
+    6.37,
+    8.53,
+    7.28
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-kitchen",
+   "name": "Kitchen",
+   "printed": "11'0\"X16'0\"",
+   "rect": [
+    6.43,
+    9.01,
+    9.12,
+    13.81
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-wash",
+   "name": "Wash",
+   "printed": "12'6\"X5'6\"",
+   "rect": [
+    9.73,
+    10.31,
+    13.6,
+    12.0
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-dining",
+   "name": "Dining",
+   "printed": "16'0\"X12'6\"",
+   "rect": [
+    8.74,
+    6.45,
+    13.6,
+    10.29
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-double-height-balcony",
+   "name": "Double-height balcony",
+   "printed": "9'9\"X8'3\"",
+   "rect": [
+    10.6,
+    3.79,
+    13.56,
+    6.32
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-double-height-living",
+   "name": "Double-height living room",
+   "printed": "18'3\"X14'3\"",
+   "rect": [
+    8.03,
+    -0.61,
+    13.56,
+    3.73
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-bedroom-1",
+   "name": "Bedroom 1",
+   "printed": "17'6\"X12'3\"",
+   "rect": [
+    0.0,
+    0.0,
+    5.33,
+    3.73
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-toilet-1",
+   "name": "Toilet 1",
+   "printed": "11'0\"X6'3\"",
+   "rect": [
+    -0.07,
+    3.76,
+    3.31,
+    5.76
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-balcony-south",
+   "name": "Balcony 17'0\"x3'6\"",
+   "printed": "17'0\"X3'6\"",
+   "rect": [
+    -0.07,
+    -1.17,
+    5.03,
+    -0.11
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "L-stair",
+   "name": "Stair (dog-leg)",
+   "printed": null,
+   "rect": [
+    5.33,
+    -0.69,
+    8.0,
+    2.75
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-arrival-court",
+   "name": "Arrival court (lift lobby)",
+   "printed": "15'6\"X7'9\"",
+   "rect": [
+    1.64,
+    7.54,
+    6.29,
+    9.91
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-servant-room",
+   "name": "Servant room",
+   "printed": "9'3\"X6'0\"",
+   "rect": [
+    3.34,
+    5.79,
+    6.11,
+    7.52
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-toilet-small",
+   "name": "Toilet (5'6\"x5'0\")",
+   "printed": "5'6\"X5'0\"",
+   "rect": [
+    1.69,
+    5.87,
+    3.31,
+    7.52
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-duct",
+   "name": "Duct",
+   "printed": null,
+   "rect": [
+    6.43,
+    6.37,
+    8.53,
+    7.28
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-toilet-4",
+   "name": "Toilet 4",
+   "printed": "7'3\"X5'0\"",
+   "rect": [
+    6.43,
+    7.39,
+    8.67,
+    8.96
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-puja",
+   "name": "Puja",
+   "printed": null,
+   "rect": [
+    6.43,
+    5.6,
+    8.67,
+    6.29
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-toilet-2",
+   "name": "Toilet 2",
+   "printed": "17'6\"X6'3\"",
+   "rect": [
+    -0.07,
+    3.79,
+    5.26,
+    5.79
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-bedroom-2",
+   "name": "Bedroom 2",
+   "printed": "17'6\"X12'3\"",
+   "rect": [
+    -0.07,
+    0.0,
+    5.29,
+    3.79
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-balcony-south",
+   "name": "Balcony 17'0\"x3'6\" (upper)",
+   "printed": "17'0\"X3'6\"",
+   "rect": [
+    -0.07,
+    -1.17,
+    5.15,
+    -0.11
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-bedroom-4",
+   "name": "Bedroom 4",
+   "printed": "11'0\"X16'0\"",
+   "rect": [
+    6.43,
+    8.96,
+    9.74,
+    13.86
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-toilet-3",
+   "name": "Toilet 3",
+   "printed": "12'5\"X5'6\"",
+   "rect": [
+    9.82,
+    10.38,
+    13.68,
+    12.08
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-bedroom-3",
+   "name": "Bedroom 3",
+   "printed": "12'3\"X12'7\"",
+   "rect": [
+    9.82,
+    6.45,
+    13.58,
+    10.31
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-hall",
+   "name": "Upper hall (toilet 4 / bedroom 3 / bedroom 4 SE leg)",
+   "printed": null,
+   "rect": [
+    8.67,
+    5.6,
+    9.74,
+    8.96
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-landing",
+   "name": "Upper landing / gallery",
+   "printed": null,
+   "rect": [
+    5.35,
+    2.83,
+    10.49,
+    5.6
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-stair",
+   "name": "Stair (dog-leg, upper end)",
+   "printed": null,
+   "rect": [
+    5.35,
+    -0.69,
+    7.98,
+    2.75
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-void",
+   "name": "Double-height living below (void)",
+   "printed": "(lower living 18'3\"X14'3\")",
+   "rect": [
+    7.98,
+    -0.61,
+    13.61,
+    3.84
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "U-double-height-balcony-below",
+   "name": "Double-height balcony below (void)",
+   "printed": "(lower DH balcony 9'9\"X8'3\")",
+   "rect": [
+    10.49,
+    3.84,
+    13.61,
+    6.4
+   ],
+   "prov": "S"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "D0",
+   "name": "Arrival court",
+   "room": "L-arrival-court",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    4.9,
+    6.0
+   ],
+   "eye": 1.5,
+   "look_lon": -93.0,
+   "tiles": "media/tour2/duplex/D0",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D1",
+     "dist": 3.65,
+     "lon": 47.6,
+     "via": "entry",
+     "walk_waypoints": [
+      [
+       6.0,
+       4.25
+      ],
+      [
+       6.35,
+       4.2
+      ],
+      [
+       7.85,
+       4.2
+      ],
+      [
+       7.85,
+       3.75
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D1",
+   "name": "Vestibule",
+   "room": "L-vestibule",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    7.36,
+    3.31
+   ],
+   "eye": 1.5,
+   "look_lon": 105.0,
+   "tiles": "media/tour2/duplex/D1",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D0",
+     "dist": 3.65,
+     "lon": -132.4,
+     "via": "entry",
+     "walk_waypoints": [
+      [
+       7.85,
+       3.75
+      ],
+      [
+       7.85,
+       4.2
+      ],
+      [
+       6.35,
+       4.2
+      ],
+      [
+       6.0,
+       4.25
+      ]
+     ]
+    },
+    {
+     "to": "D8",
+     "dist": 6.18,
+     "lon": 166.3,
+     "via": "bed1-hall+hall-vest",
+     "walk_waypoints": [
+      [
+       6.0,
+       3.25
+      ],
+      [
+       5.33,
+       3.25
+      ],
+      [
+       4.9,
+       3.2
+      ],
+      [
+       2.2,
+       3.0
+      ],
+      [
+       1.5,
+       2.9
+      ]
+     ]
+    },
+    {
+     "to": "D2",
+     "dist": 3.51,
+     "lon": 24.2,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       8.4,
+       3.2
+      ],
+      [
+       9.5,
+       2.4
+      ]
+     ]
+    },
+    {
+     "to": "D4",
+     "dist": 3.62,
+     "lon": 100.5,
+     "via": "stair-lower-A",
+     "clip": "media/tour2/duplex/clips/stair-lower-A.mp4",
+     "clip_m": "media/tour2/duplex/clips/stair-lower-A_m.mp4",
+     "poster": "media/tour2/duplex/clips/stair-lower-A.jpg"
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D2",
+   "name": "Double-height living room",
+   "room": "L-double-height-living",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    10.56,
+    1.87
+   ],
+   "eye": 1.5,
+   "look_lon": -155.0,
+   "tiles": "media/tour2/duplex/D2",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D1",
+     "dist": 3.51,
+     "lon": -155.8,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       9.5,
+       2.4
+      ],
+      [
+       8.4,
+       3.2
+      ]
+     ]
+    },
+    {
+     "to": "D3",
+     "dist": 2.01,
+     "lon": 154.7,
+     "via": "same"
+    },
+    {
+     "to": "D7",
+     "dist": 3.34,
+     "lon": -59.4,
+     "via": "glaz-dh-living",
+     "walk_waypoints": [
+      [
+       10.9,
+       2.5
+      ],
+      [
+       11.1,
+       3.4
+      ],
+      [
+       11.2,
+       3.95
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D3",
+   "name": "Double-height living room",
+   "room": "L-double-height-living",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    8.74,
+    1.01
+   ],
+   "eye": 1.5,
+   "look_lon": 6.2,
+   "tiles": "media/tour2/duplex/D3",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D2",
+     "dist": 2.01,
+     "lon": -25.3,
+     "via": "same"
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D4",
+   "name": "Stair (dog-leg)",
+   "room": "L-stair",
+   "level": 0,
+   "z_floor": 1.72,
+   "xy": [
+    6.7,
+    -0.25
+   ],
+   "eye": 1.5,
+   "look_lon": -86.0,
+   "tiles": "media/tour2/duplex/D4",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D1",
+     "dist": 3.62,
+     "lon": -79.5,
+     "via": "stair-lower-A",
+     "clip": "media/tour2/duplex/clips/stair-lower-A-rev.mp4",
+     "clip_m": "media/tour2/duplex/clips/stair-lower-A-rev_m.mp4",
+     "poster": "media/tour2/duplex/clips/stair-lower-A-rev.jpg"
+    },
+    {
+     "to": "D9",
+     "dist": 5.99,
+     "lon": -70.5,
+     "via": "stair-upper-A",
+     "clip": "media/tour2/duplex/clips/stair-upper-A.mp4",
+     "clip_m": "media/tour2/duplex/clips/stair-upper-A_m.mp4",
+     "poster": "media/tour2/duplex/clips/stair-upper-A.jpg"
+    }
+   ],
+   "prov": "A"
+  },
+  {
+   "id": "D5",
+   "name": "Dining",
+   "room": "L-dining",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    11.41,
+    6.77
+   ],
+   "eye": 1.5,
+   "look_lon": -0.0,
+   "tiles": "media/tour2/duplex/D5",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D7",
+     "dist": 2.19,
+     "lon": 67.2,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       12.85,
+       6.8
+      ],
+      [
+       13.15,
+       6.2
+      ],
+      [
+       13.15,
+       5.3
+      ]
+     ]
+    },
+    {
+     "to": "D6",
+     "dist": 4.99,
+     "lon": -131.6,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       9.3,
+       6.86
+      ],
+      [
+       9.3,
+       9.6
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D6",
+   "name": "Kitchen",
+   "room": "L-kitchen",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    8.1,
+    10.5
+   ],
+   "eye": 1.5,
+   "look_lon": 38,
+   "tiles": "media/tour2/duplex/D6",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D5",
+     "dist": 4.99,
+     "lon": 48.4,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       9.3,
+       9.6
+      ],
+      [
+       9.3,
+       6.86
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D7",
+   "name": "Double-height balcony",
+   "room": "L-double-height-balcony",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    12.26,
+    4.75
+   ],
+   "eye": 1.5,
+   "look_lon": -30.0,
+   "tiles": "media/tour2/duplex/D7",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D2",
+     "dist": 3.34,
+     "lon": 120.6,
+     "via": "glaz-dh-living",
+     "walk_waypoints": [
+      [
+       11.2,
+       3.95
+      ],
+      [
+       11.1,
+       3.4
+      ],
+      [
+       10.9,
+       2.5
+      ]
+     ]
+    },
+    {
+     "to": "D5",
+     "dist": 2.19,
+     "lon": -112.8,
+     "via": "open",
+     "walk_waypoints": [
+      [
+       13.15,
+       5.3
+      ],
+      [
+       13.15,
+       6.2
+      ],
+      [
+       12.85,
+       6.8
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D8",
+   "name": "Bedroom 1",
+   "room": "L-bedroom-1",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    1.35,
+    1.85
+   ],
+   "eye": 1.5,
+   "look_lon": 90.0,
+   "tiles": "media/tour2/duplex/D8",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D1",
+     "dist": 6.18,
+     "lon": -13.7,
+     "via": "bed1-hall+hall-vest",
+     "walk_waypoints": [
+      [
+       1.5,
+       2.9
+      ],
+      [
+       2.2,
+       3.0
+      ],
+      [
+       4.9,
+       3.2
+      ],
+      [
+       5.33,
+       3.25
+      ],
+      [
+       6.0,
+       3.25
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D9",
+   "name": "Upper landing / gallery",
+   "room": "U-landing",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    8.7,
+    5.4
+   ],
+   "eye": 1.5,
+   "look_lon": 90.0,
+   "tiles": "media/tour2/duplex/D9",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D4",
+     "dist": 5.99,
+     "lon": 109.5,
+     "via": "stair-upper-A",
+     "clip": "media/tour2/duplex/clips/stair-upper-A-rev.mp4",
+     "clip_m": "media/tour2/duplex/clips/stair-upper-A-rev_m.mp4",
+     "poster": "media/tour2/duplex/clips/stair-upper-A-rev.jpg"
+    },
+    {
+     "to": "D10",
+     "dist": 8.23,
+     "lon": 154.4,
+     "via": "bedroom2-landing",
+     "walk_waypoints": [
+      [
+       7.0,
+       4.2
+      ],
+      [
+       6.45,
+       3.6
+      ],
+      [
+       5.6,
+       3.24
+      ],
+      [
+       5.29,
+       3.24
+      ],
+      [
+       4.6,
+       3.2
+      ],
+      [
+       2.2,
+       3.1
+      ],
+      [
+       1.5,
+       3.0
+      ]
+     ]
+    },
+    {
+     "to": "D12",
+     "dist": 4.4,
+     "lon": -25.6,
+     "via": "bedroom3-hall",
+     "walk_waypoints": [
+      [
+       9.3,
+       5.4
+      ],
+      [
+       9.2,
+       6.9
+      ],
+      [
+       9.74,
+       6.93
+      ],
+      [
+       11.2,
+       7.0
+      ]
+     ]
+    },
+    {
+     "to": "D13",
+     "dist": 4.0,
+     "lon": -90.0,
+     "via": "bedroom4-hall",
+     "walk_waypoints": [
+      [
+       9.3,
+       5.4
+      ],
+      [
+       9.25,
+       6.3
+      ],
+      [
+       9.2,
+       8.96
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D10",
+   "name": "Bedroom 2",
+   "room": "U-bedroom-2",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    1.28,
+    1.85
+   ],
+   "eye": 1.5,
+   "look_lon": 90.0,
+   "tiles": "media/tour2/duplex/D10",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D9",
+     "dist": 8.23,
+     "lon": -25.6,
+     "via": "bedroom2-landing",
+     "walk_waypoints": [
+      [
+       1.5,
+       3.0
+      ],
+      [
+       2.2,
+       3.1
+      ],
+      [
+       4.6,
+       3.2
+      ],
+      [
+       5.29,
+       3.24
+      ],
+      [
+       5.6,
+       3.24
+      ],
+      [
+       6.45,
+       3.6
+      ],
+      [
+       7.0,
+       4.2
+      ]
+     ]
+    },
+    {
+     "to": "D11",
+     "dist": 3.2,
+     "lon": -58.9,
+     "via": "toilet2-bed2",
+     "walk_waypoints": [
+      [
+       1.5,
+       3.0
+      ],
+      [
+       2.2,
+       3.1
+      ],
+      [
+       3.42,
+       3.5
+      ],
+      [
+       3.42,
+       3.79
+      ],
+      [
+       3.2,
+       4.2
+      ]
+     ]
+    },
+    {
+     "to": "D14",
+     "dist": 2.79,
+     "lon": 63.2,
+     "via": "glaz-bed2-balcony",
+     "walk_waypoints": [
+      [
+       1.27,
+       1.2
+      ],
+      [
+       1.27,
+       0.35
+      ],
+      [
+       1.27,
+       -0.3
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D11",
+   "name": "Toilet 2",
+   "room": "U-toilet-2",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    2.93,
+    4.59
+   ],
+   "eye": 1.5,
+   "look_lon": -155.2,
+   "tiles": "media/tour2/duplex/D11",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D10",
+     "dist": 3.2,
+     "lon": 121.1,
+     "via": "toilet2-bed2",
+     "walk_waypoints": [
+      [
+       3.2,
+       4.2
+      ],
+      [
+       3.42,
+       3.79
+      ],
+      [
+       3.42,
+       3.5
+      ],
+      [
+       2.2,
+       3.1
+      ],
+      [
+       1.5,
+       3.0
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D12",
+   "name": "Bedroom 3",
+   "room": "U-bedroom-3",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    12.67,
+    7.3
+   ],
+   "eye": 1.5,
+   "look_lon": -139.9,
+   "tiles": "media/tour2/duplex/D12",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D9",
+     "dist": 4.4,
+     "lon": 154.4,
+     "via": "bedroom3-hall",
+     "walk_waypoints": [
+      [
+       11.2,
+       7.0
+      ],
+      [
+       9.74,
+       6.93
+      ],
+      [
+       9.2,
+       6.9
+      ],
+      [
+       9.3,
+       5.4
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D13",
+   "name": "Bedroom 4",
+   "room": "U-bedroom-4",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    8.7,
+    9.4
+   ],
+   "eye": 1.5,
+   "look_lon": -124.7,
+   "tiles": "media/tour2/duplex/D13",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D9",
+     "dist": 4.0,
+     "lon": 90.0,
+     "via": "bedroom4-hall",
+     "walk_waypoints": [
+      [
+       9.2,
+       8.96
+      ],
+      [
+       9.25,
+       6.3
+      ],
+      [
+       9.3,
+       5.4
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "D14",
+   "name": "Balcony 17'0\"x3'6\" (upper)",
+   "room": "U-balcony-south",
+   "level": 1,
+   "z_floor": 3.445,
+   "xy": [
+    2.54,
+    -0.64
+   ],
+   "eye": 1.5,
+   "look_lon": 90.0,
+   "tiles": "media/tour2/duplex/D14",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "D10",
+     "dist": 2.79,
+     "lon": -116.8,
+     "via": "glaz-bed2-balcony",
+     "walk_waypoints": [
+      [
+       1.27,
+       -0.3
+      ],
+      [
+       1.27,
+       0.35
+      ],
+      [
+       1.27,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  }
+ ],
+ "aliases": {
+  "lower-arrival-court": "D0",
+  "lower-vestibule": "D1",
+  "lower-dining": "D5",
+  "lower-kitchen": "D6",
+  "lower-double-height-balcony": "D7",
+  "lower-double-height-living-room": "D2",
+  "lower-bedroom-1": "D8",
+  "upper-landing": "D9",
+  "upper-bedroom-4": "D13",
+  "upper-bedroom-3": "D12",
+  "upper-toilet-2": "D11",
+  "upper-bedroom-2": "D10",
+  "upper-balcony": "D14"
+ },
+ "dollhouse": {
+  "image": "media/tour2/duplex/dollhouse.webp",
+  "size": [
+   2560,
+   1440
+  ],
+  "cut": "both",
+  "nodes": {
+   "D0": [
+    0.5182,
+    0.476
+   ],
+   "D1": [
+    0.4338,
+    0.581
+   ],
+   "D2": [
+    0.3816,
+    0.732
+   ],
+   "D3": [
+    0.3576,
+    0.644
+   ],
+   "D4": [
+    0.3166,
+    0.49
+   ],
+   "D5": [
+    0.5467,
+    0.7751
+   ],
+   "D6": [
+    0.6636,
+    0.6144
+   ],
+   "D7": [
+    0.4775,
+    0.8197
+   ],
+   "D8": [
+    0.44,
+    0.4477
+   ],
+   "D9": [
+    0.5,
+    0.5157
+   ],
+   "D10": [
+    0.4234,
+    0.297
+   ],
+   "D11": [
+    0.4745,
+    0.2667
+   ],
+   "D12": [
+    0.5658,
+    0.6258
+   ],
+   "D13": [
+    0.7582,
+    0.5253
+   ],
+   "D14": [
+    0.3111,
+    0.2516
+   ]
+  },
+  "rooms": {
+   "L-arrival-court": [
+    0.5428,
+    0.442
+   ],
+   "L-private-lift": [
+    0.6649,
+    0.4764
+   ],
+   "L-vestibule": [
+    0.4511,
+    0.5905
+   ],
+   "L-hall": [
+    0.4335,
+    0.5186
+   ],
+   "L-powder": [
+    0.5079,
+    0.5928
+   ],
+   "L-store": [
+    0.5865,
+    0.5916
+   ],
+   "L-duct": [
+    0.5451,
+    0.5898
+   ],
+   "L-kitchen": [
+    0.6913,
+    0.6031
+   ],
+   "L-wash": [
+    0.6966,
+    0.7916
+   ],
+   "L-dining": [
+    0.6005,
+    0.7661
+   ],
+   "L-double-height-balcony": [
+    0.4881,
+    0.8134
+   ],
+   "L-double-height-living": [
+    0.3709,
+    0.7471
+   ],
+   "L-bedroom-1": [
+    0.3967,
+    0.3913
+   ],
+   "L-toilet-1": [
+    0.4816,
+    0.3522
+   ],
+   "L-balcony-south": [
+    0.3241,
+    0.3843
+   ],
+   "L-stair": [
+    0.3636,
+    0.5539
+   ],
+   "U-arrival-court": [
+    0.6064,
+    0.3117
+   ],
+   "U-servant-room": [
+    0.5407,
+    0.3427
+   ],
+   "U-toilet-small": [
+    0.5404,
+    0.2542
+   ],
+   "U-duct": [
+    0.5486,
+    0.4625
+   ],
+   "U-toilet-4": [
+    0.5948,
+    0.4657
+   ],
+   "U-puja": [
+    0.5186,
+    0.4657
+   ],
+   "U-toilet-2": [
+    0.4809,
+    0.2578
+   ],
+   "U-bedroom-2": [
+    0.3905,
+    0.2584
+   ],
+   "U-balcony-south": [
+    0.3115,
+    0.2557
+   ],
+   "U-bedroom-4": [
+    0.7073,
+    0.4905
+   ],
+   "U-toilet-3": [
+    0.7162,
+    0.6749
+   ],
+   "U-bedroom-3": [
+    0.6104,
+    0.6722
+   ],
+   "U-hall": [
+    0.5663,
+    0.5441
+   ],
+   "U-landing": [
+    0.4592,
+    0.4828
+   ],
+   "U-stair": [
+    0.3532,
+    0.4258
+   ],
+   "U-void": [
+    0.3623,
+    0.6242
+   ],
+   "U-double-height-balcony-below": [
+    0.4896,
+    0.6912
+   ]
+  },
+  "camera": {
+   "loc": [
+    29.94,
+    5.4,
+    29.3
+   ],
+   "lens": 42.0
+  }
+ },
+ "assumptions": [
+  "A: ceilings, door heights, wall thicknesses",
+  "MEASURED (CGI, +-0.035 m): floor-to-floor 3.445 m, not an assumption (discrepancy log D-04, D-19)",
+  "A: glazing and balcony openings are not drawn; sliding glazing assumed where balconies open",
+  "A: stair direction reading, tread count, and the dog-leg links",
+  "A: openings with no wall gap drawn (hall-vest, bedroom4-hall, nook)",
+  "A: double-height void height not stated",
+  "P: every fitting not drawn on the sheet, and every node position"
+ ],
+ "credits": [
+  "Modern Sofa by 3dimentionalben, CC BY 4.0",
+  "Dining Chair by Heliona, CC BY 4.0",
+  "Modern Bed by Ngngan, CC BY 4.0",
+  "Modern bed by ArchVibe 3D, CC BY 4.0",
+  "Modern Nightstand by Blaz Mraz, CC BY 4.0"
+ ]
+}

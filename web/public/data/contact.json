@@ -1,0 +1,5 @@
+{
+  "_note": "Enquiry routes (D-10: prefilled WhatsApp or email, no server). Both are PENDING: the owner must supply them. Put the WhatsApp number with country code, for example \"+91 98765 43210\", and the sales email address. While a value is null the site shows the route as pending and renders no link for it.",
+  "whatsapp": null,
+  "email": null
+}

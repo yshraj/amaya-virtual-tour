@@ -1,0 +1,1695 @@
+{
+ "home": "duplex",
+ "title": "4 BHK duplex, SBA 5,369 sq ft (both levels)",
+ "source": "amaya-research/screenshots/04-floor-plans/duplex-lower-5369sqft.png and duplex-upper-5369sqft.png (official brochure sheets), printed sizes; zoom crops in duplex_crops/",
+ "frame": "local metres: +x east, +y north, +z up; origin = SW interior corner of Bedroom 1 (lower). Both levels share this frame (upper sheet shifted 0.30 m). Panorama centre faces +x for every node, as in simplex.json.",
+ "scale": {
+  "px_per_m_full_res": 194.1,
+  "full_res_px": [
+   4752,
+   3328
+  ],
+  "display_px": [
+   2296,
+   1608
+  ],
+  "origin_full_res_px": [
+   1014,
+   2908
+  ],
+  "upper_shift_full_res_px": [
+   58.5,
+   0
+  ],
+  "formula": "local x = (px + sx - 1014)/194.1 ; local y = (2908 - (py + sy))/194.1 ; px = display_px x 4752/2296"
+ },
+ "levels": {
+  "lower": {
+   "z_floor_m": 0.0,
+   "name": "Lower (entry)"
+  },
+  "upper": {
+   "z_floor_m": 3.445,
+   "name": "Upper",
+   "prov": "MEASURED (CGI, +-0.035 m): floor-to-floor 3.445 m (arch-location-open/01_ARCHITECTURE_FACTS.md row 3)"
+  }
+ },
+ "heights": {
+  "slab_soffit_m": {
+   "v": 3.05,
+   "prov": "A"
+  },
+  "false_ceiling_m": {
+   "v": 2.85,
+   "prov": "A"
+  },
+  "kitchen_ceiling_m": {
+   "v": 2.75,
+   "prov": "A"
+  },
+  "door_m": {
+   "v": 2.4,
+   "prov": "A"
+  },
+  "balustrade_m": {
+   "v": 1.1,
+   "prov": "A"
+  },
+  "eye_m": {
+   "v": 1.5,
+   "prov": "P"
+  },
+  "double_height_void_m": {
+   "v": null,
+   "prov": "not on the sheet or brochure; not asserted"
+  }
+ },
+ "provenance_key": {
+  "S": "read from the official sheet",
+  "A": "assumption (value given)",
+  "P": "our design proposal"
+ },
+ "rooms": [
+  {
+   "id": "L-arrival-court",
+   "name": "Arrival court",
+   "level": "lower",
+   "printed": "15'6\"X19'0\"",
+   "rect": [
+    1.65,
+    3.81,
+    6.29,
+    9.86
+   ],
+   "prov": "S",
+   "note": "L-shape: toilet 1 and the wardrobe block cut out (cutout); bounding depth 6.05 m vs 5.79 printed (C5)",
+   "printed_m": [
+    4.72,
+    5.79
+   ],
+   "cutout": [
+    1.65,
+    3.81,
+    3.31,
+    5.81
+   ]
+  },
+  {
+   "id": "L-private-lift",
+   "name": "Private lift",
+   "level": "lower",
+   "printed": "8'6\"X6'6\"",
+   "rect": [
+    3.52,
+    9.86,
+    6.13,
+    11.84
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    2.59,
+    1.98
+   ]
+  },
+  {
+   "id": "L-vestibule",
+   "name": "Vestibule",
+   "level": "lower",
+   "printed": "7'6\"X7'3\"",
+   "rect": [
+    6.35,
+    2.75,
+    8.64,
+    4.96
+   ],
+   "prov": "S",
+   "note": "printed size reproduced with the nook 1243-1300 x 1055-1147 counted here",
+   "printed_m": [
+    2.29,
+    2.21
+   ]
+  },
+  {
+   "id": "L-hall",
+   "name": "Hall to bedroom 1 and stair head",
+   "level": "lower",
+   "printed": null,
+   "rect": [
+    5.33,
+    2.75,
+    6.35,
+    3.73
+   ],
+   "prov": "S",
+   "note": "strip between bedroom-1 east wall and the vestibule; unlabelled (C6)"
+  },
+  {
+   "id": "L-powder",
+   "name": "Powder",
+   "level": "lower",
+   "printed": "7'3\"X4'0\"",
+   "rect": [
+    6.43,
+    5.04,
+    8.66,
+    6.26
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    2.21,
+    1.22
+   ]
+  },
+  {
+   "id": "L-store",
+   "name": "Store",
+   "level": "lower",
+   "printed": "7'3\"X5'0\"",
+   "rect": [
+    6.43,
+    7.36,
+    8.61,
+    8.9
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    2.21,
+    1.52
+   ]
+  },
+  {
+   "id": "L-duct",
+   "name": "Duct",
+   "level": "lower",
+   "printed": null,
+   "rect": [
+    6.43,
+    6.37,
+    8.53,
+    7.28
+   ],
+   "prov": "S",
+   "note": "unprinted"
+  },
+  {
+   "id": "L-kitchen",
+   "name": "Kitchen",
+   "level": "lower",
+   "printed": "11'0\"X16'0\"",
+   "rect": [
+    6.43,
+    9.01,
+    9.12,
+    13.81
+   ],
+   "prov": "S",
+   "note": "depth 4.80 m vs 4.88 printed; width 2.69 m vs 3.35 printed (C4)",
+   "printed_m": [
+    3.35,
+    4.88
+   ]
+  },
+  {
+   "id": "L-wash",
+   "name": "Wash",
+   "level": "lower",
+   "printed": "12'6\"X5'6\"",
+   "rect": [
+    9.73,
+    10.31,
+    13.6,
+    12.0
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    3.81,
+    1.68
+   ]
+  },
+  {
+   "id": "L-dining",
+   "name": "Dining",
+   "level": "lower",
+   "printed": "16'0\"X12'6\"",
+   "rect": [
+    8.74,
+    6.45,
+    13.6,
+    10.29
+   ],
+   "prov": "S",
+   "note": "printed width reproduced with the kitchen corner (1310-1345 x 440-560) as cutout",
+   "printed_m": [
+    4.88,
+    3.81
+   ],
+   "cutout": [
+    8.74,
+    9.01,
+    9.12,
+    10.29
+   ]
+  },
+  {
+   "id": "L-double-height-balcony",
+   "name": "Double-height balcony",
+   "level": "lower",
+   "printed": "9'9\"X8'3\"",
+   "rect": [
+    10.6,
+    3.79,
+    13.56,
+    6.32
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    2.97,
+    2.51
+   ]
+  },
+  {
+   "id": "L-double-height-living",
+   "name": "Double-height living room",
+   "level": "lower",
+   "printed": "18'3\"X14'3\"",
+   "rect": [
+    8.03,
+    -0.61,
+    13.56,
+    3.73
+   ],
+   "prov": "S",
+   "note": "bounding rect; the nook 1243-1300 x 1055-1147 is the vestibule (cutout)",
+   "printed_m": [
+    5.56,
+    4.34
+   ],
+   "cutout": [
+    8.03,
+    2.75,
+    8.64,
+    3.73
+   ],
+   "void": true
+  },
+  {
+   "id": "L-bedroom-1",
+   "name": "Bedroom 1",
+   "level": "lower",
+   "printed": "17'6\"X12'3\"",
+   "rect": [
+    0.0,
+    0.0,
+    5.33,
+    3.73
+   ],
+   "prov": "S",
+   "note": "printed width includes the wardrobe strip",
+   "printed_m": [
+    5.33,
+    3.73
+   ]
+  },
+  {
+   "id": "L-toilet-1",
+   "name": "Toilet 1",
+   "level": "lower",
+   "printed": "11'0\"X6'3\"",
+   "rect": [
+    -0.07,
+    3.76,
+    3.31,
+    5.76
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    3.35,
+    1.91
+   ]
+  },
+  {
+   "id": "L-balcony-south",
+   "name": "Balcony 17'0\"x3'6\"",
+   "level": "lower",
+   "printed": "17'0\"X3'6\"",
+   "rect": [
+    -0.07,
+    -1.17,
+    5.03,
+    -0.11
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    5.18,
+    1.07
+   ]
+  },
+  {
+   "id": "L-stair",
+   "name": "Stair (dog-leg)",
+   "level": "lower",
+   "printed": null,
+   "rect": [
+    5.33,
+    -0.69,
+    8.0,
+    2.75
+   ],
+   "prov": "S",
+   "note": "two flights side by side with a central well; turn landing at the SOUTH end (zoom crop); tread count A"
+  },
+  {
+   "id": "U-arrival-court",
+   "name": "Arrival court (lift lobby)",
+   "level": "upper",
+   "printed": "15'6\"X7'9\"",
+   "rect": [
+    1.64,
+    7.54,
+    6.29,
+    9.91
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    4.72,
+    2.36
+   ]
+  },
+  {
+   "id": "U-servant-room",
+   "name": "Servant room",
+   "level": "upper",
+   "printed": "9'3\"X6'0\"",
+   "rect": [
+    3.34,
+    5.79,
+    6.11,
+    7.52
+   ],
+   "prov": "S",
+   "note": "door assumed from the upper court side (arc at display 955-1035, 695-780)",
+   "printed_m": [
+    2.82,
+    1.83
+   ]
+  },
+  {
+   "id": "U-toilet-small",
+   "name": "Toilet (5'6\"x5'0\")",
+   "level": "upper",
+   "printed": "5'6\"X5'0\"",
+   "rect": [
+    1.69,
+    5.87,
+    3.31,
+    7.52
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    1.68,
+    1.52
+   ]
+  },
+  {
+   "id": "U-duct",
+   "name": "Duct",
+   "level": "upper",
+   "printed": null,
+   "rect": [
+    6.43,
+    6.37,
+    8.53,
+    7.28
+   ],
+   "prov": "S",
+   "note": ""
+  },
+  {
+   "id": "U-toilet-4",
+   "name": "Toilet 4",
+   "level": "upper",
+   "printed": "7'3\"X5'0\"",
+   "rect": [
+    6.43,
+    7.39,
+    8.67,
+    8.96
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    2.21,
+    1.52
+   ]
+  },
+  {
+   "id": "U-puja",
+   "name": "Puja",
+   "level": "upper",
+   "printed": null,
+   "rect": [
+    6.43,
+    5.6,
+    8.67,
+    6.29
+   ],
+   "prov": "S",
+   "note": ""
+  },
+  {
+   "id": "U-toilet-2",
+   "name": "Toilet 2",
+   "level": "upper",
+   "printed": "17'6\"X6'3\"",
+   "rect": [
+    -0.07,
+    3.79,
+    5.26,
+    5.79
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    5.33,
+    1.91
+   ]
+  },
+  {
+   "id": "U-bedroom-2",
+   "name": "Bedroom 2",
+   "level": "upper",
+   "printed": "17'6\"X12'3\"",
+   "rect": [
+    -0.07,
+    0.0,
+    5.29,
+    3.79
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    5.33,
+    3.73
+   ]
+  },
+  {
+   "id": "U-balcony-south",
+   "name": "Balcony 17'0\"x3'6\" (upper)",
+   "level": "upper",
+   "printed": "17'0\"X3'6\"",
+   "rect": [
+    -0.07,
+    -1.17,
+    5.15,
+    -0.11
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    5.18,
+    1.07
+   ]
+  },
+  {
+   "id": "U-bedroom-4",
+   "name": "Bedroom 4",
+   "level": "upper",
+   "printed": "11'0\"X16'0\"",
+   "rect": [
+    6.43,
+    8.96,
+    9.74,
+    13.86
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    3.35,
+    4.88
+   ]
+  },
+  {
+   "id": "U-toilet-3",
+   "name": "Toilet 3",
+   "level": "upper",
+   "printed": "12'5\"X5'6\"",
+   "rect": [
+    9.82,
+    10.38,
+    13.68,
+    12.08
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    3.78,
+    1.68
+   ]
+  },
+  {
+   "id": "U-bedroom-3",
+   "name": "Bedroom 3",
+   "level": "upper",
+   "printed": "12'3\"X12'7\"",
+   "rect": [
+    9.82,
+    6.45,
+    13.58,
+    10.31
+   ],
+   "prov": "S",
+   "note": "",
+   "printed_m": [
+    3.73,
+    3.84
+   ]
+  },
+  {
+   "id": "U-hall",
+   "name": "Upper hall (toilet 4 / bedroom 3 / bedroom 4 SE leg)",
+   "level": "upper",
+   "printed": null,
+   "rect": [
+    8.67,
+    5.6,
+    9.74,
+    8.96
+   ],
+   "prov": "S",
+   "note": "strip between toilet 4, bedroom 3, bedroom 4 and the landing; unlabelled"
+  },
+  {
+   "id": "U-landing",
+   "name": "Upper landing / gallery",
+   "level": "upper",
+   "printed": null,
+   "rect": [
+    5.35,
+    2.83,
+    10.49,
+    5.6
+   ],
+   "prov": "S",
+   "note": ""
+  },
+  {
+   "id": "U-stair",
+   "name": "Stair (dog-leg, upper end)",
+   "level": "upper",
+   "printed": null,
+   "rect": [
+    5.35,
+    -0.69,
+    7.98,
+    2.75
+   ],
+   "prov": "S",
+   "note": ""
+  },
+  {
+   "id": "U-void",
+   "name": "Double-height living below (void)",
+   "level": "upper",
+   "printed": "(lower living 18'3\"X14'3\")",
+   "rect": [
+    7.98,
+    -0.61,
+    13.61,
+    3.84
+   ],
+   "prov": "S",
+   "note": "open to the lower double-height living; no slab",
+   "void": true
+  },
+  {
+   "id": "U-double-height-balcony-below",
+   "name": "Double-height balcony below (void)",
+   "level": "upper",
+   "printed": "(lower DH balcony 9'9\"X8'3\")",
+   "rect": [
+    10.49,
+    3.84,
+    13.61,
+    6.4
+   ],
+   "prov": "S",
+   "note": "",
+   "void": true
+  }
+ ],
+ "doors": [
+  {
+   "id": "entry",
+   "level": "lower",
+   "axis": "x",
+   "at": 6.35,
+   "span": [
+    3.89,
+    4.91
+   ],
+   "hinge": "south end",
+   "swing_into": "L-vestibule",
+   "state_in_render": "open 92 deg",
+   "prov": "S (arc at display 1085-1190, 945-1040; ~0.95 m, A)"
+  },
+  {
+   "id": "bed1-hall",
+   "level": "lower",
+   "axis": "x",
+   "at": 5.33,
+   "span": [
+    2.85,
+    3.65
+   ],
+   "hinge": "north end",
+   "swing_into": "L-bedroom-1",
+   "state_in_render": "open 92 deg",
+   "prov": "S (arc: closed leaf on the east wall, open leaf into the room; corrected)"
+  },
+  {
+   "id": "hall-vest",
+   "level": "lower",
+   "axis": "x",
+   "at": 6.35,
+   "span": [
+    2.75,
+    3.73
+   ],
+   "swing": "none (open)",
+   "state_in_render": "open",
+   "prov": "A: no wall gap drawn; open passage assumed"
+  },
+  {
+   "id": "powder-vest",
+   "level": "lower",
+   "axis": "y",
+   "at": 5.04,
+   "span": [
+    7.94,
+    8.64
+   ],
+   "swing_into": "L-powder",
+   "state_in_render": "closed",
+   "prov": "S (arc, approximate); not a graph link"
+  },
+  {
+   "id": "bedroom2-landing",
+   "level": "upper",
+   "axis": "x",
+   "at": 5.29,
+   "span": [
+    2.83,
+    3.65
+   ],
+   "hinge": "north end",
+   "swing_into": "U-bedroom-2",
+   "state_in_render": "open 92 deg",
+   "prov": "S (arc, hinge north)"
+  },
+  {
+   "id": "toilet2-bed2",
+   "level": "upper",
+   "axis": "y",
+   "at": 3.79,
+   "span": [
+    3.07,
+    3.77
+   ],
+   "hinge": "east end",
+   "swing_into": "U-toilet-2",
+   "state_in_render": "open 92 deg",
+   "prov": "S (arc, approximate)"
+  },
+  {
+   "id": "bedroom3-hall",
+   "level": "upper",
+   "axis": "x",
+   "at": 9.74,
+   "span": [
+    6.5,
+    7.36
+   ],
+   "hinge": "south end",
+   "swing_into": "U-bedroom-3",
+   "state_in_render": "open 92 deg",
+   "prov": "S (arc)"
+  },
+  {
+   "id": "bedroom4-hall",
+   "level": "upper",
+   "axis": "y",
+   "at": 8.96,
+   "span": [
+    8.67,
+    9.74
+   ],
+   "swing": "none (open)",
+   "state_in_render": "open",
+   "prov": "A: open passage at the bedroom-4 south leg (C3)"
+  },
+  {
+   "id": "stair-lower-A",
+   "level": "lower",
+   "axis": null,
+   "at": null,
+   "span": null,
+   "prov": "A: dog-leg link (east flight)"
+  },
+  {
+   "id": "stair-upper-A",
+   "level": "upper",
+   "axis": null,
+   "at": null,
+   "span": null,
+   "prov": "A: dog-leg link (west flight)"
+  },
+  {
+   "id": "landing-hall",
+   "level": "upper",
+   "axis": "y",
+   "at": 5.6,
+   "span": [
+    8.67,
+    9.74
+   ],
+   "hinge": null,
+   "swing": "none (open)",
+   "swing_into": null,
+   "state_in_render": "open",
+   "prov": "A: open passage between the upper landing and the upper hall (scene OPEN_PAIRS: U-landing/U-hall, no leaf). Needed by the D9-D12 and D9-D13 walks (P8 third-room fix)."
+  },
+  {
+   "id": "puja-hall-notch",
+   "level": "upper",
+   "axis": "x",
+   "at": 8.67,
+   "span": [
+    5.6,
+    5.82
+   ],
+   "hinge": null,
+   "swing": "none (open)",
+   "swing_into": null,
+   "state_in_render": "open",
+   "prov": "P8 architectural compromise (approved 2026-12-01): the puja/hall partition is shortened by 0.22 m at its south end (y 5.60-5.82), so the D9 hub clears the corner by 0.42 m. The lintel is the cut in the wall; no leaf."
+  }
+ ],
+ "glazing": [
+  {
+   "id": "glaz-bed1-balcony",
+   "level": "lower",
+   "wall": "bedroom 1 S (balcony)",
+   "prov": "A"
+  },
+  {
+   "id": "glaz-bed2-balcony",
+   "level": "upper",
+   "wall": "bedroom 2 S (balcony)",
+   "prov": "A",
+   "state_in_render": "retracted sliding glazing, slot x 0.75-2.25 on the wall line y -0.055 (rooms_duplex.py SLIDERS, P8 O-1 approved 2026-12-01); panel parked on the west end, 0.05 m inside the room",
+   "p8_note": "2026-12-01: O-1 approved. Arm-chair pair moved from x 0.90/1.60, y 0.42 to x 3.40/4.10, y -0.62 (balcony). D10-D14 is now a walk (docs/amaya-p8/interior/duplex/FIXES.md)."
+  },
+  {
+   "id": "glaz-dh-living",
+   "level": "lower",
+   "wall": "double-height living E and S walls",
+   "prov": "A",
+   "state_in_render": "open passage (rooms_duplex.py OPEN_PAIRS); no glass in the render",
+   "p8_note": "2026-12-01 audit item 15: the sheet/shell record is glazing, the scene is an open passage. Decision: keep the scene open (approved look); the D2-D7 walk passes it at 0.25 m from the balcony wall corner (walk-duplex.json)."
+  },
+  {
+   "id": "glaz-dh-balcony",
+   "level": "lower",
+   "wall": "double-height balcony E wall",
+   "prov": "A"
+  }
+ ],
+ "fixtures": {
+  "lower": [
+   {
+    "id": "bed-bedroom1",
+    "box": [
+     3.09,
+     0.69,
+     5.01,
+     2.29
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "chairs-bedroom1",
+    "box": [
+     0.75,
+     0.14,
+     2.35,
+     0.64
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom1-left",
+    "box": [
+     0.0,
+     0.91,
+     0.62,
+     3.73
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom1-right",
+    "box": [
+     4.59,
+     0.16,
+     5.33,
+     2.83
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "dining-table",
+    "box": [
+     10.16,
+     7.86,
+     12.64,
+     8.85
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "dining-chairs",
+    "box": [
+     9.92,
+     7.52,
+     12.9,
+     9.12
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "dh-sofa-L",
+    "box": [
+     11.25,
+     2.88,
+     13.49,
+     3.59
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "dh-sofa-long",
+    "box": [
+     12.74,
+     0.48,
+     13.41,
+     3.41
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "dh-coffee-tables",
+    "box": [
+     11.44,
+     0.91,
+     12.33,
+     2.51
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "dh-sofa-floor",
+    "box": [
+     10.4,
+     -0.45,
+     12.58,
+     0.29
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "dh-planter-pot",
+    "box": [
+     12.74,
+     -0.66,
+     13.63,
+     0.24
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "dh-balcony-table-chairs",
+    "box": [
+     10.56,
+     5.71,
+     11.89,
+     6.19
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "toilet1-wc",
+    "box": [
+     1.17,
+     3.89,
+     1.55,
+     4.43
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "kitchen-hob-strip",
+    "box": [
+     6.43,
+     11.3,
+     7.04,
+     11.94
+    ],
+    "kind": "low",
+    "prov": "S"
+   }
+  ],
+  "upper": [
+   {
+    "id": "bed-bedroom4",
+    "box": [
+     6.43,
+     10.4,
+     8.35,
+     12.16
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom4-south",
+    "box": [
+     6.43,
+     9.04,
+     7.9,
+     9.62
+    ],
+    "kind": "tall",
+    "prov": "S",
+    "p8_note": "P8 journey: shortened to x 7.90 (scene wardrobe_b call rooms_duplex.py)"
+   },
+   {
+    "id": "chairs-bedroom4",
+    "box": [
+     7.34,
+     13.28,
+     8.89,
+     13.76
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom4-east",
+    "box": [
+     9.42,
+     10.4,
+     9.74,
+     12.16
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "bed-bedroom3",
+    "box": [
+     9.85,
+     8.05,
+     11.76,
+     9.7
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom3",
+    "box": [
+     13.24,
+     8.05,
+     13.49,
+     9.7
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "bed-bedroom2",
+    "box": [
+     3.07,
+     0.69,
+     5.05,
+     2.29
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "chairs-bedroom2",
+    "box": [
+     0.73,
+     0.14,
+     2.33,
+     0.69
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom2-left",
+    "box": [
+     0.04,
+     0.8,
+     0.62,
+     3.73
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "wardrobe-bedroom2-right",
+    "box": [
+     4.65,
+     0.69,
+     5.29,
+     2.83
+    ],
+    "kind": "tall",
+    "prov": "S"
+   },
+   {
+    "id": "toilet2-vanity",
+    "box": [
+     2.01,
+     5.17,
+     3.02,
+     5.49
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "toilet2-wc",
+    "box": [
+     1.32,
+     5.01,
+     1.64,
+     5.49
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "landing-reading-chairs",
+    "box": [
+     5.53,
+     3.79,
+     6.06,
+     5.33
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "puja-unit",
+    "box": [
+     6.7,
+     5.87,
+     8.3,
+     6.24
+    ],
+    "kind": "low",
+    "prov": "S"
+   },
+   {
+    "id": "void-planter",
+    "box": [
+     12.75,
+     -0.64,
+     13.65,
+     0.27
+    ],
+    "kind": "tall",
+    "prov": "S"
+   }
+  ]
+ },
+ "stair": {
+  "id": "stair",
+  "levels": "lower<->upper",
+  "lower_rect": [
+   5.33,
+   -0.69,
+   8.0,
+   2.75
+  ],
+  "upper_rect": [
+   5.35,
+   -0.69,
+   7.98,
+   2.75
+  ],
+  "type": "dog-leg: two flights side by side with a central well (dashed X)",
+  "turn_landing": "south end (zoom crop lower_stair_zoom.jpg)",
+  "foot_and_head": "north end of each flight (A)",
+  "direction": "lower UP label and upper DN label both at the north end; both arrows point south: read as the east flight rising from the north foot down to the south landing, the west flight back north to the upper head (A, C1)",
+  "rise_m": 3.445,
+  "prov": "S footprint and turn landing; A direction reading and tread count"
+ },
+ "void": {
+  "id": "void",
+  "spans": [
+   "L-double-height-living",
+   "L-double-height-balcony"
+  ],
+  "lower_rect": [
+   8.03,
+   -0.61,
+   13.56,
+   3.73
+  ],
+  "upper_void_rect": [
+   7.98,
+   -0.61,
+   13.61,
+   3.84
+  ],
+  "upper_balcony_rect": [
+   10.49,
+   3.84,
+   13.61,
+   6.4
+  ],
+  "height_m": null,
+  "prov": "S footprint; height not asserted"
+ },
+ "to_site": null,
+ "tolerances": {
+  "room_m": 0.15,
+  "door_m": 0.15,
+  "node_m": 0.1,
+  "note": "display-scale reads +-0.05 m; boundary tests use 0.15 m"
+ },
+ "nodes": [
+  {
+   "id": "D0",
+   "level": "lower",
+   "room": "L-arrival-court",
+   "xy": [
+    4.9,
+    6.0
+   ],
+   "look_at": [
+    4.743,
+    8.9959
+   ],
+   "look_lon": -93.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "court, facing the entry door",
+   "p8_note": "arrival: the first stop faces the private lift door (shell L-private-lift, lift door at (4.70, 9.86)); the arrival court is the foyer (critique P8-C3)"
+  },
+  {
+   "id": "D1",
+   "level": "lower",
+   "room": "L-vestibule",
+   "xy": [
+    7.36,
+    3.31
+   ],
+   "look_at": [
+    6.5835,
+    0.4122
+   ],
+   "look_lon": 105.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "vestibule, looking into the double-height living",
+   "p8_note": "P8 journey 2026-12-01: look chosen for clearance (choose_views_duplex.py)"
+  },
+  {
+   "id": "D2",
+   "level": "lower",
+   "room": "L-double-height-living",
+   "xy": [
+    10.56,
+    1.87
+   ],
+   "look_at": [
+    7.8411,
+    3.1379
+   ],
+   "look_lon": -155.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "seating group, looking to the east glass",
+   "p8_note": "P8 journey 2026-12-01: look chosen for clearance (choose_views_duplex.py)"
+  },
+  {
+   "id": "D3",
+   "level": "lower",
+   "room": "L-double-height-living",
+   "xy": [
+    8.74,
+    1.01
+   ],
+   "look_at": [
+    15.7301,
+    0.2506
+   ],
+   "look_lon": 6.2,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "living corner; looks across to the upper landing (through the void)"
+  },
+  {
+   "id": "D4",
+   "level": "lower",
+   "room": "L-stair",
+   "xy": [
+    6.7,
+    -0.25
+   ],
+   "look_at": [
+    7.0,
+    4.0
+   ],
+   "look_lon": -86.0,
+   "z_floor_m": 1.72,
+   "prov": "A",
+   "note": "dog-leg turn landing at the SOUTH end, mid-height (z 1.72 A); looks north up the flights"
+  },
+  {
+   "id": "D5",
+   "level": "lower",
+   "room": "L-dining",
+   "xy": [
+    11.41,
+    6.77
+   ],
+   "look_at": [
+    14.41,
+    6.77
+   ],
+   "look_lon": 0.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "dining, from the glass edge towards the kitchen",
+   "p8_note": "P8 journey 2026-12-01: look chosen for clearance (choose_views_duplex.py)"
+  },
+  {
+   "id": "D6",
+   "level": "lower",
+   "room": "L-kitchen",
+   "xy": [
+    8.1,
+    10.5
+   ],
+   "look_at": [
+    6.72,
+    11.57
+   ],
+   "look_lon": -142.2,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "kitchen, looking at the hob wall (C4)"
+  },
+  {
+   "id": "D7",
+   "level": "lower",
+   "room": "L-double-height-balcony",
+   "xy": [
+    12.26,
+    4.75
+   ],
+   "look_at": [
+    14.8581,
+    6.25
+   ],
+   "look_lon": -30.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "double-height balcony, looking out to the view",
+   "p8_note": "P8 journey 2026-12-01: look chosen for clearance (choose_views_duplex.py)"
+  },
+  {
+   "id": "D8",
+   "level": "lower",
+   "room": "L-bedroom-1",
+   "xy": [
+    1.35,
+    1.85
+   ],
+   "look_at": [
+    1.35,
+    -1.15
+   ],
+   "look_lon": 90.0,
+   "z_floor_m": 0.0,
+   "prov": "P",
+   "note": "bedroom 1, facing the balcony doors (R1 2026-12-08: the bed is behind the headboard wall from this side)",
+   "p8_note": "bedroom 1 vantage from the south-west corner facing the bed (was 4.2,3.4 with the wall 0.33 m away; critique P8-C2)"
+  },
+  {
+   "id": "D9",
+   "level": "upper",
+   "room": "U-landing",
+   "xy": [
+    8.7,
+    5.4
+   ],
+   "look_at": [
+    8.7,
+    2.4
+   ],
+   "look_lon": 90.0,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "landing at the void edge, looking down into the double-height living",
+   "p8_note": "looks south over the double-height void to the living glazing (signature view; critique P8-C1)"
+  },
+  {
+   "id": "D10",
+   "level": "upper",
+   "room": "U-bedroom-2",
+   "xy": [
+    1.28,
+    1.85
+   ],
+   "look_at": [
+    1.28,
+    -1.15
+   ],
+   "look_lon": 90.0,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "bedroom 2, facing the balcony doors (R1 2026-12-08: the bed is behind the headboard wall from this side)",
+   "p8_note": "P8 journey 2026-12-01: moved to a bedroom vantage that frames the whole bed (choose_views_duplex.py)"
+  },
+  {
+   "id": "D11",
+   "level": "upper",
+   "room": "U-toilet-2",
+   "xy": [
+    2.93,
+    4.59
+   ],
+   "look_at": [
+    1.5,
+    5.25
+   ],
+   "look_lon": -155.2,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "toilet 2, facing the WC (WP-S1 W-D11: camera 0.40 m ESE of the previous node, heading centred on the WC; WC corners 16/16 in the viewer window; was xy (2.54, 4.69), look -90)"
+  },
+  {
+   "id": "D12",
+   "level": "upper",
+   "room": "U-bedroom-3",
+   "xy": [
+    12.67,
+    7.3
+   ],
+   "look_at": [
+    10.3752,
+    9.2324
+   ],
+   "look_lon": -139.9,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "bedroom 3, facing the bed",
+   "p8_note": "P8 journey 2026-12-01: moved to a bedroom vantage that frames the whole bed (choose_views_duplex.py)"
+  },
+  {
+   "id": "D13",
+   "level": "upper",
+   "room": "U-bedroom-4",
+   "xy": [
+    8.7,
+    9.4
+   ],
+   "look_at": [
+    6.9937,
+    11.8675
+   ],
+   "look_lon": -124.7,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "bedroom 4, facing the bed",
+   "p8_note": "P8 journey 2026-12-01: moved to the passage side of bedroom 4 (0.65 m from the south wardrobe), bed in view 2.7 m away"
+  },
+  {
+   "id": "D14",
+   "level": "upper",
+   "room": "U-balcony-south",
+   "xy": [
+    2.54,
+    -0.64
+   ],
+   "look_at": [
+    2.54,
+    -2.29
+   ],
+   "look_lon": 90.0,
+   "z_floor_m": 3.445,
+   "prov": "P",
+   "note": "upper balcony off bedroom 2, facing south"
+  }
+ ],
+ "node_rules": [
+  "P: eye height 1.5 m; stand in the walking space",
+  "P: >=0.65 m from tall furniture (incl. wardrobes), >=0.35 m from low furniture, not inside a door swing arc (radius = door width, swing side)",
+  "P: not inside a cutout; no node on a rug edge or a passage",
+  "P: neighbouring nodes 2-3 m apart where possible; cross-room walks up to 9 m are allowed where a door joins them",
+  "P: linking doors open at 92 deg in the render"
+ ],
+ "heading_contract": "Panorama u=0.5 is east (+x) for every node; look_lon = -deg(atan2(dy,dx)) relative to +x, so positive lon = right = south. Same convention as simplex.json.",
+ "graph": [
+  [
+   "D0",
+   "D1"
+  ],
+  [
+   "D1",
+   "D8"
+  ],
+  [
+   "D1",
+   "D2"
+  ],
+  [
+   "D2",
+   "D3"
+  ],
+  [
+   "D1",
+   "D4"
+  ],
+  [
+   "D4",
+   "D9"
+  ],
+  [
+   "D2",
+   "D7"
+  ],
+  [
+   "D7",
+   "D5"
+  ],
+  [
+   "D5",
+   "D6"
+  ],
+  [
+   "D9",
+   "D10"
+  ],
+  [
+   "D10",
+   "D11"
+  ],
+  [
+   "D9",
+   "D12"
+  ],
+  [
+   "D9",
+   "D13"
+  ],
+  [
+   "D10",
+   "D14"
+  ]
+ ],
+ "graph_via": {
+  "D0-D1": "entry",
+  "D1-D8": "bed1-hall+hall-vest",
+  "D1-D2": "open",
+  "D2-D3": "same",
+  "D1-D4": "stair-lower-A",
+  "D4-D9": "stair-upper-A",
+  "D2-D7": "glaz-dh-living",
+  "D7-D5": "open",
+  "D5-D6": "open",
+  "D9-D10": "bedroom2-landing",
+  "D10-D11": "toilet2-bed2",
+  "D9-D12": "bedroom3-hall",
+  "D9-D13": "bedroom4-hall",
+  "D10-D14": "glaz-bed2-balcony"
+ },
+ "graph_via_desc": {
+  "D0-D1": "entry",
+  "D1-D8": "bed1-hall + hall-vest (A)",
+  "D1-D2": "open nook (vestibule-living, no door drawn)",
+  "D2-D3": "same room",
+  "D1-D4": "stair east flight (A)",
+  "D4-D9": "stair west flight (A)",
+  "D2-D7": "double-height glazing (A)",
+  "D7-D5": "open (A)",
+  "D5-D6": "open (A)",
+  "D9-D10": "bedroom-2 door",
+  "D10-D11": "toilet-2 door",
+  "D9-D12": "bedroom-3 door (via hall)",
+  "D9-D13": "bedroom-4 south-leg passage (A)",
+  "D10-D14": "bedroom-2 south glazing (A)"
+ },
+ "graph_note": "each edge passes the named opening(s) (within 0.6 m of the segment) or joins touching rooms; 'open' edges are touching rooms; stair edges join the stair to the rooms at its ends",
+ "aliases": {
+  "lower-arrival-court": "D0",
+  "lower-vestibule": "D1",
+  "lower-dining": "D5",
+  "lower-kitchen": "D6",
+  "lower-double-height-balcony": "D7",
+  "lower-double-height-living-room": "D2",
+  "lower-bedroom-1": "D8",
+  "upper-landing": "D9",
+  "upper-bedroom-4": "D13",
+  "upper-bedroom-3": "D12",
+  "upper-toilet-2": "D11",
+  "upper-bedroom-2": "D10",
+  "upper-balcony": "D14"
+ },
+ "aliases_note": "13 of the 22 old duplex tour ids (web/public/data/tours/duplex.json) kept: each maps to a node whose room is that room. WP-D1 (2026-11-28): the other 9 are REMOVED, not pointed at another room, because their room has no viewpoint (the G-7 note applies): lower-powder, lower-toilet-1, lower-balcony, upper-arrival-court, upper-toilet-3, upper-toilet-4, upper-servant-room, upper-servant-toilet, upper-puja. lower-bedroom-1 -> D8 and upper-balcony -> D14 are as before.",
+ "assumptions": [
+  "A: ceilings, door heights, wall thicknesses",
+  "MEASURED (CGI, +-0.035 m): floor-to-floor 3.445 m, not an assumption (discrepancy log D-04, D-19)",
+  "A: glazing and balcony openings are not drawn; sliding glazing assumed where balconies open",
+  "A: stair direction reading, tread count, and the dog-leg links",
+  "A: openings with no wall gap drawn (hall-vest, bedroom4-hall, nook)",
+  "A: double-height void height not stated",
+  "P: every fitting not drawn on the sheet, and every node position"
+ ],
+ "conflicts": [
+  "C1 stair direction: read as the east flight rising from the north foot to the south turn landing (zoom crop); UP/DN labels and the north ends are S, the rest A",
+  "C2 vestibule vs living: nook 1243-1300 x 1055-1147 is counted in the vestibule (printed 2.29 m) and cut out of the living room (bounding 5.53 m matches printed)",
+  "C3 upper bedroom-4 door: the arc at display 1290-1370, 605-690 lies east of toilet 4's wall; modelled as an open passage at the bedroom-4 south leg; re-read at higher zoom",
+  "C4 kitchen width 2.69 m vs printed 3.35 m (depth 4.80 vs 4.88 matches); dining reproduced with cutout",
+  "C5 lower arrival court: L-shape, bounding depth 6.05 vs printed 5.79",
+  "C6 hall strip (lower, display 990-1085 x 1055-1147) unlabelled; treated as the link from bedroom 1 to the vestibule"
+ ],
+ "graph_waypoints": {
+  "D9-D10": [
+   [
+    7.0,
+    4.2
+   ],
+   [
+    6.45,
+    3.6
+   ],
+   [
+    5.6,
+    3.24
+   ],
+   [
+    5.29,
+    3.24
+   ],
+   [
+    4.6,
+    3.2
+   ],
+   [
+    2.2,
+    3.1
+   ],
+   [
+    1.5,
+    3.0
+   ]
+  ],
+  "D10-D11": [
+   [
+    3.42,
+    3.5
+   ],
+   [
+    3.42,
+    3.79
+   ],
+   [
+    3.2,
+    4.2
+   ]
+  ],
+  "D9-D12": [
+   [
+    9.3,
+    5.4
+   ],
+   [
+    9.2,
+    6.9
+   ],
+   [
+    9.74,
+    6.93
+   ],
+   [
+    11.2,
+    7.0
+   ]
+  ],
+  "D9-D13": [
+   [
+    9.3,
+    5.4
+   ],
+   [
+    9.25,
+    6.3
+   ],
+   [
+    9.2,
+    8.96
+   ]
+  ]
+ }
+}

@@ -1,0 +1,5388 @@
+{
+ "rows": [
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S0",
+   "x": -4.3,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 1175,
+   "seen": 0,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1175,
+     "seen": 0,
+     "at": [
+      0.06527777777777778,
+      0.040000000000000036
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 28166,
+   "seen": 1,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 28165,
+     "seen": 0,
+     "at": [
+      0.3125,
+      0.2644444444444445
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 104375,
+   "seen": 6579,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 104374,
+     "seen": 6578,
+     "at": [
+      0.2152777777777778,
+      0.3211111111111111
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 66988,
+   "seen": 5694,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 66988,
+     "seen": 5694,
+     "at": [
+      0.4361111111111111,
+      0.41222222222222227
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 49557,
+   "seen": 2807,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 49556,
+     "seen": 2806,
+     "at": [
+      0.65,
+      0.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 60874,
+   "seen": 225,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 60874,
+     "seen": 225,
+     "at": [
+      0.15625,
+      0.21333333333333337
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 17220,
+   "seen": 1201,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 17217,
+     "seen": 1198,
+     "at": [
+      0.39444444444444443,
+      0.3655555555555555
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 118454,
+   "seen": 4425,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 118452,
+     "seen": 4423,
+     "at": [
+      0.5902777777777778,
+      0.37222222222222223
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 23,
+   "seen": 23,
+   "pairs": [
+    {
+     "a": "b1_tvunit|oak_h",
+     "b": "b2_tbl|travertine",
+     "px": 23,
+     "seen": 23,
+     "at": [
+      0.1375,
+      0.17222222222222228
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 104009,
+   "seen": 2165,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 104007,
+     "seen": 2163,
+     "at": [
+      0.4951388888888889,
+      0.2533333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 34565,
+   "seen": 0,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 34565,
+     "seen": 0,
+     "at": [
+      0.6708333333333333,
+      0.19777777777777783
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S1",
+   "x": -1.2,
+   "y": 3.7,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 28939,
+   "seen": 0,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 28939,
+     "seen": 0,
+     "at": [
+      0,
+      0.3088888888888889
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 6928,
+   "seen": 153,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 6925,
+     "seen": 150,
+     "at": [
+      0.10486111111111111,
+      0.15333333333333332
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 5,
+   "seen": 5,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 27654,
+   "seen": 303,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 27653,
+     "seen": 302,
+     "at": [
+      0.1625,
+      0.5755555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 10514,
+   "seen": 1,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 10513,
+     "seen": 0,
+     "at": [
+      0.4236111111111111,
+      0.23444444444444446
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 58294,
+   "seen": 177,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 58294,
+     "seen": 177,
+     "at": [
+      0.4340277777777778,
+      0.6366666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 9598,
+   "seen": 10,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 9598,
+     "seen": 10,
+     "at": [
+      0.6826388888888889,
+      0.2188888888888889
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 66334,
+   "seen": 158,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 66334,
+     "seen": 158,
+     "at": [
+      0.60625,
+      0.6211111111111112
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 5350,
+   "seen": 476,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 5348,
+     "seen": 474,
+     "at": [
+      0.9409722222222222,
+      0.12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 4,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 1051,
+   "seen": 0,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1051,
+     "seen": 0,
+     "at": [
+      0.8923611111111112,
+      0.5355555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 4,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S2",
+   "x": 0.95,
+   "y": 2.3,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 4,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 18826,
+   "seen": 400,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 18787,
+     "seen": 361,
+     "at": [
+      0.18472222222222223,
+      0.3011111111111111
+     ]
+    },
+    {
+     "a": "console_gap|pocket",
+     "b": "door_entry|walnut_vx",
+     "px": 36,
+     "seen": 36,
+     "at": [
+      0.55,
+      0.6866666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 3,
+   "seen": 3,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 11255,
+   "seen": 279,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 11254,
+     "seen": 278,
+     "at": [
+      0.16666666666666666,
+      0.6955555555555555
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 8591,
+   "seen": 157,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 8588,
+     "seen": 154,
+     "at": [
+      0.3763888888888889,
+      0.3355555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 8069,
+   "seen": 159,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 8066,
+     "seen": 156,
+     "at": [
+      0.3729166666666667,
+      0.7322222222222222
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 789,
+   "seen": 68,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 786,
+     "seen": 65,
+     "at": [
+      0.68125,
+      0.3244444444444444
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 11036,
+   "seen": 227,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 11035,
+     "seen": 226,
+     "at": [
+      0.625,
+      0.731111111111111
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 2256,
+   "seen": 55,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 2253,
+     "seen": 52,
+     "at": [
+      0.8819444444444444,
+      0.21999999999999997
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 4,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 12072,
+   "seen": 485,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 12069,
+     "seen": 482,
+     "at": [
+      0.9569444444444445,
+      0.6722222222222223
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S3",
+   "x": 3.45,
+   "y": 4.15,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 3,
+   "seen": 3,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 111,
+   "seen": 6,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 105,
+     "seen": 0,
+     "at": [
+      0.04722222222222222,
+      0.27888888888888885
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 1910,
+   "seen": 4,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1906,
+     "seen": 0,
+     "at": [
+      0.04861111111111111,
+      0.6755555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 7003,
+   "seen": 138,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 7002,
+     "seen": 137,
+     "at": [
+      0.2972222222222222,
+      0.33666666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 5,
+   "seen": 5,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 4679,
+   "seen": 54,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 4674,
+     "seen": 49,
+     "at": [
+      0.2923611111111111,
+      0.7344444444444445
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 3251,
+   "seen": 54,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 3246,
+     "seen": 49,
+     "at": [
+      0.5513888888888889,
+      0.3488888888888889
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 645,
+   "seen": 5,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 641,
+     "seen": 1,
+     "at": [
+      0.5555555555555556,
+      0.7444444444444445
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 8111,
+   "seen": 164,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 8111,
+     "seen": 164,
+     "at": [
+      0.8236111111111111,
+      0.30666666666666664
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 5196,
+   "seen": 435,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 5195,
+     "seen": 434,
+     "at": [
+      0.84375,
+      0.7111111111111111
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S4",
+   "x": 3.5,
+   "y": 5.2,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 1893,
+   "seen": 14,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1890,
+     "seen": 11,
+     "at": [
+      0.26666666666666666,
+      0.34444444444444444
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 2299,
+   "seen": 48,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 2298,
+     "seen": 47,
+     "at": [
+      0.2951388888888889,
+      0.7566666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 293,
+   "seen": 4,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 291,
+     "seen": 2,
+     "at": [
+      0.55,
+      0.3666666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 5,
+   "seen": 5,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 366,
+   "seen": 37,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 365,
+     "seen": 36,
+     "at": [
+      0.5458333333333333,
+      0.7655555555555555
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 5118,
+   "seen": 131,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 5117,
+     "seen": 130,
+     "at": [
+      0.725,
+      0.3355555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 3,
+   "seen": 3,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 5,
+   "seen": 3,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S5",
+   "x": 2.95,
+   "y": 8.6,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 5,
+   "seen": 5,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 1794,
+   "seen": 3,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1791,
+     "seen": 0,
+     "at": [
+      0.1111111111111111,
+      0.3277777777777777
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 4914,
+   "seen": 12,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 4914,
+     "seen": 12,
+     "at": [
+      0.0875,
+      0.7333333333333334
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 1265,
+   "seen": 13,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1265,
+     "seen": 13,
+     "at": [
+      0.3923611111111111,
+      0.37111111111111106
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 419,
+   "seen": 6,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 406,
+     "seen": 0,
+     "at": [
+      0.4,
+      0.7722222222222223
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 4691,
+   "seen": 14,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 4690,
+     "seen": 13,
+     "at": [
+      0.6326388888888889,
+      0.3666666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 5,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 5084,
+   "seen": 12,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 5079,
+     "seen": 8,
+     "at": [
+      0.6388888888888888,
+      0.768888888888889
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 250,
+   "seen": 0,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 250,
+     "seen": 0,
+     "at": [
+      0.9798611111111111,
+      0.31000000000000005
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 4,
+   "seen": 4,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 1100,
+   "seen": 30,
+   "pairs": [
+    {
+     "a": "bal_soffit|ceiling_paint",
+     "b": "sheetfix_ceiling_rest|ceiling_paint",
+     "px": 1093,
+     "seen": 25,
+     "at": [
+      0.9930555555555556,
+      0.7144444444444444
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S6",
+   "x": 4.98,
+   "y": 1.1,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S7",
+   "x": -7.4,
+   "y": 1.9,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 3,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 3,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S8",
+   "x": -7.6,
+   "y": 4.75,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S9",
+   "x": -1.05,
+   "y": -0.4,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 2,
+   "seen": 2,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 0,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 0,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 0,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 30,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 30,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 30,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 60,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 60,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 60,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 90,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 90,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 90,
+   "pitch": 30,
+   "ties": 1941,
+   "seen": 1941,
+   "pairs": [
+    {
+     "a": "b1_head_s|plaster",
+     "b": "sheetfix_ensuite_wall|plaster",
+     "px": 1940,
+     "seen": 1940,
+     "at": [
+      0.17777777777777778,
+      0.10333333333333339
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 120,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 120,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 120,
+   "pitch": 30,
+   "ties": 3181,
+   "seen": 3181,
+   "pairs": [
+    {
+     "a": "b1_head_s|plaster",
+     "b": "sheetfix_ensuite_wall|plaster",
+     "px": 3181,
+     "seen": 3181,
+     "at": [
+      0.26666666666666666,
+      0.40222222222222226
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 150,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 150,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 150,
+   "pitch": 30,
+   "ties": 7469,
+   "seen": 7443,
+   "pairs": [
+    {
+     "a": "b1_head_s|plaster",
+     "b": "sheetfix_ensuite_wall|plaster",
+     "px": 7469,
+     "seen": 7443,
+     "at": [
+      0.48125,
+      0.7755555555555556
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 180,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 180,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 180,
+   "pitch": 30,
+   "ties": 1654,
+   "seen": 1652,
+   "pairs": [
+    {
+     "a": "b1_head_s|plaster",
+     "b": "sheetfix_ensuite_wall|plaster",
+     "px": 1654,
+     "seen": 1652,
+     "at": [
+      0.6715277777777777,
+      0.23333333333333328
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 210,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 210,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 210,
+   "pitch": 30,
+   "ties": 297,
+   "seen": 297,
+   "pairs": [
+    {
+     "a": "b1_head_s|plaster",
+     "b": "sheetfix_ensuite_wall|plaster",
+     "px": 297,
+     "seen": 297,
+     "at": [
+      0.9284722222222223,
+      0.06000000000000005
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 240,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 240,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 240,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 270,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 270,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 270,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 300,
+   "pitch": 0,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 300,
+   "pitch": -30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 300,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 330,
+   "pitch": 0,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 330,
+   "pitch": -30,
+   "ties": 1,
+   "seen": 1,
+   "pairs": []
+  },
+  {
+   "id": "S10",
+   "x": 0.2,
+   "y": 10,
+   "yaw": 330,
+   "pitch": 30,
+   "ties": 0,
+   "seen": 0,
+   "pairs": []
+  }
+ ],
+ "list": [
+  {
+   "pair": "bal_soffit|ceiling_paint ~ sheetfix_ceiling_rest|ceiling_paint",
+   "px": 933197,
+   "seen": 27263,
+   "views": 48,
+   "maxPx": 118452,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 240,
+    "pitch": 30,
+    "at": [
+     0.5902777777777778,
+     0.37222222222222223
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ sheetfix_ensuite_wall|plaster",
+   "px": 14541,
+   "seen": 14513,
+   "views": 5,
+   "maxPx": 7469,
+   "worst": {
+    "id": "S10",
+    "x": 0.2,
+    "y": 10,
+    "yaw": 150,
+    "pitch": 30,
+    "at": [
+     0.48125,
+     0.7755555555555556
+    ]
+   }
+  },
+  {
+   "pair": "candle_h|bronze ~ ring_led|lamp",
+   "px": 50,
+   "seen": 50,
+   "views": 0,
+   "maxPx": 5,
+   "worst": {
+    "id": "S4",
+    "x": 3.5,
+    "y": 5.2,
+    "yaw": 60,
+    "pitch": 0,
+    "at": [
+     0.3875,
+     0.2533333333333333
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ bal_soffit|ceiling_paint",
+   "px": 45,
+   "seen": 44,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 300,
+    "pitch": 0,
+    "at": [
+     0.19166666666666668,
+     0.37111111111111106
+    ]
+   }
+  },
+  {
+   "pair": "console_gap|pocket ~ door_entry|walnut_vx",
+   "px": 39,
+   "seen": 39,
+   "views": 1,
+   "maxPx": 36,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 60,
+    "pitch": 0,
+    "at": [
+     0.55,
+     0.6866666666666666
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ door_entry|walnut_vx",
+   "px": 33,
+   "seen": 21,
+   "views": 0,
+   "maxPx": 8,
+   "worst": {
+    "id": "S6",
+    "x": 4.98,
+    "y": 1.1,
+    "yaw": 60,
+    "pitch": 30,
+    "at": [
+     0.1,
+     0.8388888888888889
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ head|frame",
+   "px": 30,
+   "seen": 28,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 330,
+    "pitch": 30,
+    "at": [
+     0.9013888888888889,
+     0.9877777777777778
+    ]
+   }
+  },
+  {
+   "pair": "b1_tvunit|oak_h ~ b2_tbl|travertine",
+   "px": 23,
+   "seen": 23,
+   "views": 1,
+   "maxPx": 23,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 270,
+    "pitch": -30,
+    "at": [
+     0.1375,
+     0.17222222222222228
+    ]
+   }
+  },
+  {
+   "pair": "art_frame|oak_vx ~ console_gap|pocket",
+   "px": 15,
+   "seen": 15,
+   "views": 0,
+   "maxPx": 3,
+   "worst": {
+    "id": "S5",
+    "x": 2.95,
+    "y": 8.6,
+    "yaw": 180,
+    "pitch": -30,
+    "at": [
+     0.8784722222222222,
+     0.1711111111111111
+    ]
+   }
+  },
+  {
+   "pair": "bal_soffit|ceiling_paint ~ t2_cove|cove_t2",
+   "px": 13,
+   "seen": 6,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S8",
+    "x": -7.6,
+    "y": 4.75,
+    "yaw": 60,
+    "pitch": 30,
+    "at": [
+     0.6541666666666667,
+     0.3533333333333334
+    ]
+   }
+  },
+  {
+   "pair": "court_slot|slot ~ dl_trim|black_metal",
+   "px": 9,
+   "seen": 9,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 150,
+    "pitch": 30,
+    "at": [
+     0.2298611111111111,
+     0.15000000000000002
+    ]
+   }
+  },
+  {
+   "pair": "bal_soffit|ceiling_paint ~ dl_trim|black_metal",
+   "px": 9,
+   "seen": 9,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 240,
+    "pitch": 0,
+    "at": [
+     0.17916666666666667,
+     0.12888888888888894
+    ]
+   }
+  },
+  {
+   "pair": "bal_soffit|ceiling_paint ~ court_slot|slot",
+   "px": 7,
+   "seen": 7,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 60,
+    "pitch": 0,
+    "at": [
+     0.9645833333333333,
+     0.24777777777777776
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ sheetfix_ceiling_rest|ceiling_paint",
+   "px": 6,
+   "seen": 6,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 210,
+    "pitch": 30,
+    "at": [
+     0.5111111111111111,
+     0.2944444444444444
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ bal_soffit|ceiling_paint",
+   "px": 6,
+   "seen": 6,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 330,
+    "pitch": 0,
+    "at": [
+     0.3451388888888889,
+     0.65
+    ]
+   }
+  },
+  {
+   "pair": "art_frame|oak_vx ~ art|art",
+   "px": 5,
+   "seen": 5,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.6256944444444444,
+     0.04777777777777781
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ leaf:door_bed2|oak_vx",
+   "px": 4,
+   "seen": 4,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.09791666666666667,
+     0.4922222222222222
+    ]
+   }
+  },
+  {
+   "pair": "Cube007_1|boucle_probe ~ Cube007|modern_arm_chair_01_legs_probe",
+   "px": 3,
+   "seen": 3,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S1",
+    "x": -1.2,
+    "y": 3.7,
+    "yaw": 240,
+    "pitch": -30,
+    "at": [
+     0.5340277777777778,
+     0.27888888888888885
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ leaf:door_entry|walnut_vx",
+   "px": 3,
+   "seen": 3,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.1951388888888889,
+     0.4355555555555556
+    ]
+   }
+  },
+  {
+   "pair": "art_frame|oak_vx ~ b1_head_s|plaster",
+   "px": 3,
+   "seen": 3,
+   "views": 0,
+   "maxPx": 2,
+   "worst": {
+    "id": "S4",
+    "x": 3.5,
+    "y": 5.2,
+    "yaw": 0,
+    "pitch": 30,
+    "at": [
+     0.3680555555555556,
+     0.9944444444444445
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ head|frame",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 0,
+    "pitch": -30,
+    "at": [
+     0.9361111111111111,
+     0.43999999999999995
+    ]
+   }
+  },
+  {
+   "pair": "art_frame|oak_vx ~ b2_tbl|travertine",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 30,
+    "pitch": 0,
+    "at": [
+     0.8069444444444445,
+     0.78
+    ]
+   }
+  },
+  {
+   "pair": "modern_coffee_table_01|modern_coffee_table_01_probe ~ rug|rug",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 150,
+    "pitch": -30,
+    "at": [
+     0.56875,
+     0.44999999999999996
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ leaf:door_bed1|oak_vx",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S5",
+    "x": 2.95,
+    "y": 8.6,
+    "yaw": 150,
+    "pitch": 0,
+    "at": [
+     0.5277777777777778,
+     0.6522222222222223
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ rug|rug",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S5",
+    "x": 2.95,
+    "y": 8.6,
+    "yaw": 150,
+    "pitch": -30,
+    "at": [
+     0.15833333333333333,
+     0.37
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ console_gap|pocket",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S5",
+    "x": 2.95,
+    "y": 8.6,
+    "yaw": 240,
+    "pitch": -30,
+    "at": [
+     0.225,
+     0.8466666666666667
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ sheetfix_planter_plant|calathea_orbifolia_01_probe",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S6",
+    "x": 4.98,
+    "y": 1.1,
+    "yaw": 120,
+    "pitch": -30,
+    "at": [
+     0.5416666666666666,
+     0.15333333333333332
+    ]
+   }
+  },
+  {
+   "pair": "Cube007|modern_arm_chair_01_legs_probe ~ b2_tbl|travertine",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S7",
+    "x": -7.4,
+    "y": 1.9,
+    "yaw": 120,
+    "pitch": -30,
+    "at": [
+     0.035416666666666666,
+     0.8822222222222222
+    ]
+   }
+  },
+  {
+   "pair": "Cube007|modern_arm_chair_01_legs_probe ~ b1_head_s|plaster",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S10",
+    "x": 0.2,
+    "y": 10,
+    "yaw": 0,
+    "pitch": -30,
+    "at": [
+     0.4111111111111111,
+     0.35444444444444445
+    ]
+   }
+  },
+  {
+   "pair": "Object418_Material_#31_0|Material_31_probe ~ rug|rug",
+   "px": 2,
+   "seen": 2,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S10",
+    "x": 0.2,
+    "y": 10,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.5986111111111111,
+     0.5211111111111111
+    ]
+   }
+  },
+  {
+   "pair": "leaf:door_entry|bronze ~ leaf:door_entry|walnut_vx",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S0",
+    "x": -4.3,
+    "y": 8.6,
+    "yaw": 240,
+    "pitch": -30,
+    "at": [
+     0.9513888888888888,
+     0.1544444444444445
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ candle_h|bronze",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S0",
+    "x": -4.3,
+    "y": 8.6,
+    "yaw": 240,
+    "pitch": 30,
+    "at": [
+     0.5472222222222223,
+     0.6888888888888889
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ pachira_aquatica_01_leaves_d|pachira_aquatica_01_leaves_probe",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S2",
+    "x": 0.95,
+    "y": 2.3,
+    "yaw": 120,
+    "pitch": -30,
+    "at": [
+     0.17777777777777778,
+     0.5311111111111111
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ defaultMaterial012|modern_chair_probe",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.4638888888888889,
+     0.8966666666666667
+    ]
+   }
+  },
+  {
+   "pair": "defaultMaterial005|1002_probe ~ defaultMaterial|1004_probe",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 150,
+    "pitch": 0,
+    "at": [
+     0.23125,
+     0.8200000000000001
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ b2_tbl|travertine",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S3",
+    "x": 3.45,
+    "y": 4.15,
+    "yaw": 150,
+    "pitch": 0,
+    "at": [
+     0.5604166666666667,
+     0.69
+    ]
+   }
+  },
+  {
+   "pair": "defaultMaterial001|1001 ~ rug|rug",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S4",
+    "x": 3.5,
+    "y": 5.2,
+    "yaw": 240,
+    "pitch": -30,
+    "at": [
+     0.9444444444444444,
+     0.8933333333333333
+    ]
+   }
+  },
+  {
+   "pair": "calathea_orbifolia_01_a|calathea_orbifolia_01_probe ~ door_entry|walnut_vx",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S6",
+    "x": 4.98,
+    "y": 1.1,
+    "yaw": 90,
+    "pitch": 0,
+    "at": [
+     0.48125,
+     0.6011111111111112
+    ]
+   }
+  },
+  {
+   "pair": "court_planter|ceramic_dark ~ court_soil|soil",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S6",
+    "x": 4.98,
+    "y": 1.1,
+    "yaw": 90,
+    "pitch": -30,
+    "at": [
+     0.28541666666666665,
+     0.2644444444444445
+    ]
+   }
+  },
+  {
+   "pair": "Cube007|modern_arm_chair_01_legs_probe ~ rug|rug",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S6",
+    "x": 4.98,
+    "y": 1.1,
+    "yaw": 120,
+    "pitch": -30,
+    "at": [
+     0.75,
+     0.6577777777777778
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ sheetfix_bed2_strip|plaster",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S7",
+    "x": -7.4,
+    "y": 1.9,
+    "yaw": 30,
+    "pitch": -30,
+    "at": [
+     0.6541666666666667,
+     0.6766666666666667
+    ]
+   }
+  },
+  {
+   "pair": "bal_soffit|ceiling_paint ~ sheetfix_bed2_strip|plaster",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S7",
+    "x": -7.4,
+    "y": 1.9,
+    "yaw": 60,
+    "pitch": 30,
+    "at": [
+     0.9347222222222222,
+     0.17000000000000004
+    ]
+   }
+  },
+  {
+   "pair": "frame001_framelegs_0|framelegs ~ rug|rug",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S7",
+    "x": -7.4,
+    "y": 1.9,
+    "yaw": 270,
+    "pitch": 0,
+    "at": [
+     0.38472222222222224,
+     0.8677777777777778
+    ]
+   }
+  },
+  {
+   "pair": "b2_tbl|travertine ~ sheetfix_niche_wall|travertine",
+   "px": 1,
+   "seen": 0,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S8",
+    "x": -7.6,
+    "y": 4.75,
+    "yaw": 120,
+    "pitch": 30,
+    "at": [
+     0.5395833333333333,
+     0.6088888888888888
+    ]
+   }
+  },
+  {
+   "pair": "b1_head_s|plaster ~ sheetfix_ens_wall|plaster",
+   "px": 1,
+   "seen": 1,
+   "views": 0,
+   "maxPx": 1,
+   "worst": {
+    "id": "S10",
+    "x": 0.2,
+    "y": 10,
+    "yaw": 180,
+    "pitch": -30,
+    "at": [
+     0.5715277777777777,
+     0.28888888888888886
+    ]
+   }
+  }
+ ],
+ "logs": [
+  "HTTP 404 http://127.0.0.1:4311/media/orbit/L0_fwd.mp4",
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "HTTP 404 http://127.0.0.1:4311/media/orbit/L3_rev.mp4",
+  "HTTP 404 http://127.0.0.1:4311/renders/H1d_id.png",
+  "HTTP 404 http://127.0.0.1:4311/renders/OL1_id.png",
+  "HTTP 404 http://127.0.0.1:4311/renders/OL3_id.png"
+ ]
+}

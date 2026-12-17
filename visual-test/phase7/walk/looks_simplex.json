@@ -1,0 +1,465 @@
+{
+ "S0": {
+  "chosen": {
+   "label": "lift door",
+   "lon": -90.4,
+   "visible": true,
+   "ok": false,
+   "score": -11.82,
+   "wall_fill": 0.455,
+   "near_fill": 0.0,
+   "c0": 1.46,
+   "c0_kind": "furniture",
+   "openness": 1.63
+  },
+  "candidates": [
+   {
+    "label": "lift door",
+    "lon": -90.4,
+    "visible": true,
+    "ok": false,
+    "score": -11.82,
+    "wall_fill": 0.455,
+    "near_fill": 0.0,
+    "c0": 1.46,
+    "c0_kind": "furniture",
+    "openness": 1.63
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.455,
+   "near_fill": 0.0,
+   "c0": 1.46,
+   "c0_kind": "furniture",
+   "openness": 1.63
+  },
+  "journey": null,
+  "node_room": "arrival-court",
+  "tour_look": -90.0,
+  "why": "private lift door dead ahead: the arrival"
+ },
+ "S1": {
+  "chosen": {
+   "label": "living interior",
+   "lon": -4.5,
+   "visible": true,
+   "ok": true,
+   "score": 110.36,
+   "wall_fill": 0.091,
+   "near_fill": 0.0,
+   "c0": 6.79,
+   "c0_kind": "furniture",
+   "openness": 5.93
+  },
+  "candidates": [
+   {
+    "label": "living interior",
+    "lon": -4.5,
+    "visible": true,
+    "ok": true,
+    "score": 110.36,
+    "wall_fill": 0.091,
+    "near_fill": 0.0,
+    "c0": 6.79,
+    "c0_kind": "furniture",
+    "openness": 5.93
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 6.79,
+   "c0_kind": "furniture",
+   "openness": 6.44
+  },
+  "journey": null,
+  "node_room": "vestibule",
+  "tour_look": 1.4,
+  "why": "vestibule: the arch into the living room"
+ },
+ "S3": {
+  "chosen": {
+   "label": "sofa a",
+   "lon": 130.8,
+   "visible": true,
+   "ok": true,
+   "score": 114.0,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 4.23,
+   "c0_kind": "furniture",
+   "openness": 5.21
+  },
+  "candidates": [
+   {
+    "label": "sofa a",
+    "lon": 130.8,
+    "visible": true,
+    "ok": true,
+    "score": 114.0,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 4.23,
+    "c0_kind": "furniture",
+    "openness": 5.21
+   },
+   {
+    "label": "coffee table",
+    "lon": 121.1,
+    "visible": true,
+    "ok": true,
+    "score": 114.0,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 4.58,
+    "c0_kind": "furniture",
+    "openness": 5.23
+   },
+   {
+    "label": "TV wall",
+    "lon": 140.1,
+    "visible": true,
+    "ok": true,
+    "score": 114.0,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 4.11,
+    "c0_kind": "furniture",
+    "openness": 5.34
+   },
+   {
+    "label": "south glazing",
+    "lon": 107.5,
+    "visible": true,
+    "ok": true,
+    "score": 114.0,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 5.83,
+    "c0_kind": "furniture",
+    "openness": 5.46
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 5.04,
+   "c0_kind": "furniture",
+   "openness": 4.69
+  },
+  "journey": null,
+  "node_room": "living-dining",
+  "tour_look": 166.6,
+  "why": "living room: sofa group, TV wall and the south glazing"
+ },
+ "S4": {
+  "chosen": {
+   "label": "lounge chair",
+   "lon": 38.7,
+   "visible": true,
+   "ok": true,
+   "score": 109.5,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 2.5,
+   "c0_kind": "furniture",
+   "openness": 3.35
+  },
+  "candidates": [
+   {
+    "label": "dining table",
+    "lon": -170.5,
+    "visible": false,
+    "ok": false,
+    "score": -59.81,
+    "wall_fill": 0.0,
+    "near_fill": 0.212,
+    "c0": 0.97,
+    "c0_kind": "furniture",
+    "openness": 3.05
+   },
+   {
+    "label": "lounge chair",
+    "lon": 38.7,
+    "visible": true,
+    "ok": true,
+    "score": 109.5,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 2.5,
+    "c0_kind": "furniture",
+    "openness": 3.35
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 4.9,
+   "c0_kind": "furniture",
+   "openness": 5.12
+  },
+  "journey": null,
+  "node_room": "living-dining",
+  "tour_look": 69.8,
+  "why": "dining: table with the living room behind",
+  "owner_2026_12_02": {
+   "look_lon": -170.0,
+   "candidate": "dining table (planner -170.5, rejected on near fill 0.212, c0 0.97 m)",
+   "decision": "owner: the Dining chapter must show the dining table; scan visual-test/phase7/walk per review docs/amaya-p8/interior/review/journey-pause-2026-12-02/scan-S4-fine/sheet.jpg",
+   "previous_journey_look": 38.7
+  }
+ },
+ "S5": {
+  "chosen": {
+   "label": "cooktop",
+   "lon": 5.2,
+   "visible": true,
+   "ok": true,
+   "score": 106.5,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 1.5,
+   "c0_kind": "furniture",
+   "openness": 1.83
+  },
+  "candidates": [
+   {
+    "label": "sink",
+    "lon": -23.9,
+    "visible": true,
+    "ok": true,
+    "score": 94.29,
+    "wall_fill": 0.333,
+    "near_fill": 0.0,
+    "c0": 1.87,
+    "c0_kind": "furniture",
+    "openness": 1.82
+   },
+   {
+    "label": "cooktop",
+    "lon": 5.2,
+    "visible": true,
+    "ok": true,
+    "score": 106.5,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 1.5,
+    "c0_kind": "furniture",
+    "openness": 1.83
+   },
+   {
+    "label": "kitchen window",
+    "lon": -19.7,
+    "visible": true,
+    "ok": true,
+    "score": 97.2,
+    "wall_fill": 0.273,
+    "near_fill": 0.0,
+    "c0": 2.04,
+    "c0_kind": "furniture",
+    "openness": 1.84
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 8.0,
+   "c0_kind": "open",
+   "openness": 4.73
+  },
+  "journey": null,
+  "node_room": "kitchen",
+  "tour_look": 85,
+  "why": "kitchen: sink and window run"
+ },
+ "S6": {
+  "open_view": {
+   "lon": -125.0,
+   "metrics": {
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 4.74,
+    "c0_kind": "furniture",
+    "openness": 6.74
+   }
+  },
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.061,
+   "c0": 5.03,
+   "c0_kind": "furniture",
+   "openness": 4.58
+  },
+  "node_room": "balcony-east",
+  "tour_look": -90.0,
+  "why": "balcony: open view past the rail"
+ },
+ "S7": {
+  "chosen": {
+   "label": "bed 2",
+   "lon": 15.3,
+   "visible": true,
+   "ok": true,
+   "score": 112.38,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 3.46,
+   "c0_kind": "wall",
+   "openness": 4.47
+  },
+  "candidates": [
+   {
+    "label": "bed 2",
+    "lon": 15.3,
+    "visible": true,
+    "ok": true,
+    "score": 112.38,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 3.46,
+    "c0_kind": "wall",
+    "openness": 4.47
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 3.46,
+   "c0_kind": "wall",
+   "openness": 4.47
+  },
+  "journey": null,
+  "node_room": "bedroom-2",
+  "tour_look": 15.3,
+  "why": "bedroom 2: bed with window"
+ },
+ "S8": {
+  "chosen": {
+   "label": "basin",
+   "lon": -126.9,
+   "visible": true,
+   "ok": false,
+   "score": 5.33,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 1.11,
+   "c0_kind": "furniture",
+   "openness": 1.41
+  },
+  "candidates": [
+   {
+    "label": "WC",
+    "lon": 113.9,
+    "visible": true,
+    "ok": false,
+    "score": -41.03,
+    "wall_fill": 0.091,
+    "near_fill": 0.697,
+    "c0": 0.81,
+    "c0_kind": "furniture",
+    "openness": 1.04
+   },
+   {
+    "label": "basin",
+    "lon": -126.9,
+    "visible": true,
+    "ok": false,
+    "score": 5.33,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 1.11,
+    "c0_kind": "furniture",
+    "openness": 1.41
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.091,
+   "near_fill": 0.727,
+   "c0": 0.81,
+   "c0_kind": "furniture",
+   "openness": 1.01
+  },
+  "journey": null,
+  "node_room": "toilet-2",
+  "tour_look": 112.0,
+  "why": "toilet 2: WC and basin"
+ },
+ "S9": {
+  "chosen": {
+   "label": "bed 1",
+   "lon": -152.5,
+   "visible": true,
+   "ok": true,
+   "score": 109.86,
+   "wall_fill": 0.03,
+   "near_fill": 0.0,
+   "c0": 3.02,
+   "c0_kind": "wall",
+   "openness": 2.96
+  },
+  "candidates": [
+   {
+    "label": "bed 1",
+    "lon": -152.5,
+    "visible": true,
+    "ok": true,
+    "score": 109.86,
+    "wall_fill": 0.03,
+    "near_fill": 0.0,
+    "c0": 3.02,
+    "c0_kind": "wall",
+    "openness": 2.96
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.03,
+   "near_fill": 0.0,
+   "c0": 3.02,
+   "c0_kind": "wall",
+   "openness": 2.96
+  },
+  "journey": null,
+  "node_room": "bedroom-1",
+  "tour_look": -152.5,
+  "why": "bedroom 1: bed"
+ },
+ "S10": {
+  "chosen": {
+   "label": "bed 3",
+   "lon": -137.1,
+   "visible": true,
+   "ok": true,
+   "score": 112.47,
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 3.49,
+   "c0_kind": "wall",
+   "openness": 3.79
+  },
+  "candidates": [
+   {
+    "label": "bed 3",
+    "lon": -137.1,
+    "visible": true,
+    "ok": true,
+    "score": 112.47,
+    "wall_fill": 0.0,
+    "near_fill": 0.0,
+    "c0": 3.49,
+    "c0_kind": "wall",
+    "openness": 3.79
+   }
+  ],
+  "tour": {
+   "wall_fill": 0.0,
+   "near_fill": 0.0,
+   "c0": 3.42,
+   "c0_kind": "wall",
+   "openness": 3.76
+  },
+  "journey": null,
+  "node_room": "bedroom-3",
+  "tour_look": -138.5,
+  "why": "bedroom 3: bed"
+ }
+}

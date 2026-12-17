@@ -1,0 +1,57 @@
+[
+ {
+  "link": "S0-S1",
+  "frames": 221,
+  "used": true
+ },
+ {
+  "link": "S0-S7",
+  "frames": 312,
+  "used": true
+ },
+ {
+  "link": "S1-S3",
+  "frames": 157,
+  "used": true
+ },
+ {
+  "link": "S1-S9",
+  "frames": 150,
+  "used": true
+ },
+ {
+  "link": "S2-S3",
+  "frames": 135,
+  "used": false
+ },
+ {
+  "link": "S2-S6",
+  "frames": 224,
+  "used": false
+ },
+ {
+  "link": "S3-S4",
+  "frames": 63,
+  "used": true
+ },
+ {
+  "link": "S3-S6",
+  "frames": 130,
+  "used": false
+ },
+ {
+  "link": "S4-S10",
+  "frames": 279,
+  "used": true
+ },
+ {
+  "link": "S4-S5",
+  "frames": 275,
+  "used": true
+ },
+ {
+  "link": "S7-S8",
+  "frames": 122,
+  "used": true
+ }
+]

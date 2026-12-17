@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "skills": {
+    "3d-virtual-tour": {
+      "source": "MengTo/Skills",
+      "commit": "a5b1d3d28bd72b206a28e4a76b653792fc7b4859",
+      "sourceType": "github",
+      "skillPath": "agent-skills/3d/3d-virtual-tour/SKILL.md",
+      "computedHash": "4505ab619699b0f5158bb01a9cf8c611d82eced4c9b38dca74409fe6d1358e97",
+      "installMode": "copy"
+    },
+    "archviz": {
+      "source": "arjun988/blender-skills",
+      "commit": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/archviz/SKILL.md",
+      "computedHash": "427d3221cdb459756c0fb0b8fdf677680b0e09a4d38429fbec99c73850f21f4d",
+      "installMode": "copy"
+    },
+    "blender-lighting-lookdev": {
+      "source": "EL4CTEO/blender-skills",
+      "commit": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "sourceType": "github",
+      "skillPath": "skills/blender-lighting-lookdev/SKILL.md",
+      "computedHash": "5f14103ab16b673dcd44af6843b71fb3fe0d038ae044747f11ae44e167ec5aa7",
+      "installMode": "copy"
+    },
+    "blender-pbr-materials": {
+      "source": "EL4CTEO/blender-skills",
+      "commit": "1a1cc6c49312f9f370aae86f52b7b907f29c94f6",
+      "sourceType": "github",
+      "skillPath": "skills/blender-pbr-materials/SKILL.md",
+      "computedHash": "f804f0c120eb17790c7c981af17d204c923d59cf07002651fc1c0f4dcb256bbd",
+      "installMode": "copy"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c"
+    },
+    "interior-design-expert": {
+      "source": "curiositech/some_claude_skills",
+      "commit": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/interior-design-expert/SKILL.md",
+      "computedHash": "97f4fd5e505aa5f77e4d132b446d400265ba4aae64daeb9d81b35c03dbfecf37",
+      "installMode": "copy"
+    },
+    "set-dressing": {
+      "source": "arjun988/blender-skills",
+      "commit": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/set-dressing/SKILL.md",
+      "computedHash": "fdd87b1574f3e751d18a004e66a1090521de7495e71642ce2cb8ea70ebbf2c6c",
+      "installMode": "copy"
+    }
+  }
+}

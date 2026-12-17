@@ -1,0 +1,44 @@
+{
+ "camera": "BALC_P",
+ "image": {
+  "hero": "renders/BALC_P.webp",
+  "heroSmall": "renders/BALC_P_720.webp",
+  "id": "renders/BALC_P_id.png"
+ },
+ "orientation": "portrait",
+ "size": [
+  1080,
+  2340
+ ],
+ "renderSize": [
+  1080,
+  2340
+ ],
+ "position": [
+  60.0,
+  62.0,
+  29.999998092651367
+ ],
+ "quaternion": [
+  1.0266202374564467e-15,
+  0.8651480078697205,
+  -3.7816818121427787e-08,
+  0.5015166997909546
+ ],
+ "lensMm": 134.81500244140625,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": -0.1431579887866974,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1gallery",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

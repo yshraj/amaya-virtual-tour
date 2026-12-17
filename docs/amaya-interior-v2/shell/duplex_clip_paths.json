@@ -1,0 +1,228 @@
+{
+ "home": "duplex",
+ "frame": "shell frame (+x east, +y north, +z up); panorama u=0.5 faces +x for every node",
+ "eye_m": 1.5,
+ "status": "DATA ONLY: clip cameras are not rendered in I-4 (lead to render after the simplex queue)",
+ "clips": {
+  "stair_walkthrough": {
+   "nodes": [
+    "D1",
+    "D4",
+    "D9"
+   ],
+   "edges": [
+    "D1-D4",
+    "D4-D9"
+   ],
+   "note": "vestibule -> stair east flight (A) -> turn landing D4 (camera z 3.22) -> stair west flight (A) -> upper landing D9"
+  },
+  "front_door_arrival": {
+   "nodes": [
+    "D0",
+    "D1"
+   ],
+   "edges": [
+    "D0-D1"
+   ],
+   "note": "arrival court -> entry door (open 92 deg, hinge south end) -> vestibule"
+  }
+ },
+ "nodes": {
+  "D0": {
+   "level": "lower",
+   "room": "L-arrival-court",
+   "xy": [
+    4.9,
+    6.0
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": 47.8,
+   "prov": "P"
+  },
+  "D1": {
+   "level": "lower",
+   "room": "L-vestibule",
+   "xy": [
+    7.36,
+    3.31
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": 30.0,
+   "prov": "P"
+  },
+  "D2": {
+   "level": "lower",
+   "room": "L-double-height-living",
+   "xy": [
+    10.56,
+    1.87
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": -6.1,
+   "prov": "P"
+  },
+  "D3": {
+   "level": "lower",
+   "room": "L-double-height-living",
+   "xy": [
+    8.74,
+    1.01
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": 6.2,
+   "prov": "P"
+  },
+  "D4": {
+   "level": "lower",
+   "room": "L-stair",
+   "xy": [
+    6.7,
+    -0.25
+   ],
+   "z_floor_m": 1.7225,
+   "z_cam_m": 3.2225,
+   "look_lon": -86.0,
+   "prov": "A"
+  },
+  "D5": {
+   "level": "lower",
+   "room": "L-dining",
+   "xy": [
+    11.41,
+    6.77
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": -134.1,
+   "prov": "P"
+  },
+  "D6": {
+   "level": "lower",
+   "room": "L-kitchen",
+   "xy": [
+    8.1,
+    10.5
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": -142.2,
+   "prov": "P"
+  },
+  "D7": {
+   "level": "lower",
+   "room": "L-double-height-balcony",
+   "xy": [
+    12.26,
+    4.75
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": 90.0,
+   "prov": "P"
+  },
+  "D8": {
+   "level": "lower",
+   "room": "L-bedroom-1",
+   "xy": [
+    4.2,
+    3.4
+   ],
+   "z_floor_m": 0.0,
+   "z_cam_m": 1.5,
+   "look_lon": 112.8,
+   "prov": "P"
+  },
+  "D9": {
+   "level": "upper",
+   "room": "U-landing",
+   "xy": [
+    8.7,
+    5.4
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": 168.4,
+   "prov": "P"
+  },
+  "D10": {
+   "level": "upper",
+   "room": "U-bedroom-2",
+   "xy": [
+    3.7,
+    3.0
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": 104.9,
+   "prov": "P"
+  },
+  "D11": {
+   "level": "upper",
+   "room": "U-toilet-2",
+   "xy": [
+    2.93,
+    4.59
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": -155.2,
+   "prov": "P"
+  },
+  "D12": {
+   "level": "upper",
+   "room": "U-bedroom-3",
+   "xy": [
+    10.9,
+    7.2
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": -90.0,
+   "prov": "P"
+  },
+  "D13": {
+   "level": "upper",
+   "room": "U-bedroom-4",
+   "xy": [
+    8.9,
+    12.75
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": 136.0,
+   "prov": "P"
+  },
+  "D14": {
+   "level": "upper",
+   "room": "U-balcony-south",
+   "xy": [
+    2.54,
+    -0.64
+   ],
+   "z_floor_m": 3.445,
+   "z_cam_m": 4.945,
+   "look_lon": 90.0,
+   "prov": "P"
+  }
+ },
+ "edges": {
+  "D-0---D-1": "entry",
+  "D-1---D-8": "bed1-hall+hall-vest",
+  "D-1---D-2": "open",
+  "D-2---D-3": "same",
+  "D-1---D-4": "stair-lower-A",
+  "D-4---D-9": "stair-upper-A",
+  "D-2---D-7": "glaz-dh-living",
+  "D-7---D-5": "open",
+  "D-5---D-6": "open",
+  "D-9---D-1-0": "bedroom2-landing",
+  "D-1-0---D-1-1": "toilet2-bed2",
+  "D-9---D-1-2": "bedroom3-hall",
+  "D-9---D-1-3": "bedroom4-hall",
+  "D-1-0---D-1-4": "glaz-bed2-balcony"
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "version": 2,
+ "home": "duplex",
+ "route": "12 walkable links; stairs are clips (stair-lower-A, stair-upper-A)",
+ "status": "BUILT 2026-12-02 by visual-test/phase7/walk/build_walk.py: journey v2 (15 chapters), 14 used segments (4 existing stair clips), 10 pose walks, rendered and encoded afterwards (2026-12-03, files under media/tour2/duplex/walk). Unused segments removed.",
+ "eye_m": 1.5,
+ "speed_mps_max": 1.0,
+ "accel_mps2": 0.6,
+ "fps": 24,
+ "vfov_deg": 70,
+ "turn_max_dps": 45.0,
+ "lookahead_m": 1.6,
+ "reverse": "scrubbing backwards plays this clip in reverse; the camera still faces the forward direction",
+ "blocked": {},
+ "segments": [
+  {
+   "id": "D0-D1",
+   "level": "lower",
+   "from": "D0",
+   "to": "D1",
+   "frames": 174,
+   "fps": 24,
+   "moving_frames": 161,
+   "duration_s": 7.25,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D0-D1_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D0-D1_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -93.0,
+   "heading_end": 105.0,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D0-D1.json"
+  },
+  {
+   "id": "D1-D2",
+   "level": "lower",
+   "from": "D1",
+   "to": "D2",
+   "frames": 140,
+   "fps": 24,
+   "moving_frames": 126,
+   "duration_s": 5.833,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D1-D2_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D1-D2_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 105.0,
+   "heading_end": 6.9,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D1-D2.json"
+  },
+  {
+   "id": "D2-D7",
+   "level": "lower",
+   "from": "D2",
+   "to": "D7",
+   "frames": 138,
+   "fps": 24,
+   "moving_frames": 125,
+   "duration_s": 5.75,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D2-D7_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D2-D7_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 6.9,
+   "heading_end": -30.0,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D2-D7.json"
+  },
+  {
+   "id": "D7-D5",
+   "level": "lower",
+   "from": "D7",
+   "to": "D5",
+   "frames": 151,
+   "fps": 24,
+   "moving_frames": 138,
+   "duration_s": 6.292,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D7-D5_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D7-D5_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -30.0,
+   "heading_end": -90.4,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D7-D5.json"
+  },
+  {
+   "id": "D5-D6",
+   "level": "lower",
+   "from": "D5",
+   "to": "D6",
+   "frames": 206,
+   "fps": 24,
+   "moving_frames": 193,
+   "duration_s": 8.583,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D5-D6_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D5-D6_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -90.4,
+   "heading_end": -91.2,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D5-D6.json"
+  },
+  {
+   "id": "D1-D8",
+   "level": "lower",
+   "from": "D1",
+   "to": "D8",
+   "frames": 227,
+   "fps": 24,
+   "moving_frames": 213,
+   "duration_s": 9.458,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D1-D8_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D1-D8_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 105.0,
+   "heading_end": 90.0,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D1-D8.json"
+  },
+  {
+   "id": "D1-D4",
+   "level": "lower",
+   "from": "D1",
+   "to": "D4",
+   "frames": 121,
+   "fps": 24,
+   "moving_frames": 121,
+   "clip_source": "tour link D1>D4 clip (stair-lower-A.mp4); existing, not re-rendered",
+   "heading_start": 105.0,
+   "heading_end": -86.0,
+   "clips": null
+  },
+  {
+   "id": "D4-D9",
+   "level": "lower",
+   "from": "D4",
+   "to": "D9",
+   "frames": 160,
+   "fps": 24,
+   "moving_frames": 160,
+   "clip_source": "tour link D4>D9 clip (stair-upper-A.mp4); existing, not re-rendered",
+   "heading_start": -86.0,
+   "heading_end": 90.0,
+   "clips": null
+  },
+  {
+   "id": "D9-D10",
+   "level": "upper",
+   "from": "D9",
+   "to": "D10",
+   "frames": 276,
+   "fps": 24,
+   "moving_frames": 263,
+   "duration_s": 11.5,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D9-D10_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D9-D10_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 90.0,
+   "heading_end": 90.0,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D9-D10.json"
+  },
+  {
+   "id": "D10-D14",
+   "level": "upper",
+   "from": "D10",
+   "to": "D14",
+   "frames": 137,
+   "fps": 24,
+   "moving_frames": 123,
+   "duration_s": 5.708,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D10-D14_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D10-D14_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 90.0,
+   "heading_end": 90.0,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D10-D14.json"
+  },
+  {
+   "id": "D9-D12",
+   "level": "upper",
+   "from": "D9",
+   "to": "D12",
+   "frames": 188,
+   "fps": 24,
+   "moving_frames": 175,
+   "duration_s": 7.833,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D9-D12_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D9-D12_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 90.0,
+   "heading_end": -139.9,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D9-D12.json"
+  },
+  {
+   "id": "D9-D13",
+   "level": "upper",
+   "from": "D9",
+   "to": "D13",
+   "frames": 169,
+   "fps": 24,
+   "moving_frames": 156,
+   "duration_s": 7.042,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/duplex/walk/D9-D13_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/duplex/walk/D9-D13_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 90.0,
+   "heading_end": -124.7,
+   "poses_ref": "visual-test/phase7/walk/out/duplex/poses_D9-D13.json"
+  },
+  {
+   "id": "D9-D4",
+   "level": "upper",
+   "from": "D9",
+   "to": "D4",
+   "frames": 160,
+   "fps": 24,
+   "moving_frames": 160,
+   "clip_source": "tour link D9>D4 clip (stair-upper-A-rev.mp4); existing, not re-rendered",
+   "heading_start": 90.0,
+   "heading_end": -86.0,
+   "clips": null
+  },
+  {
+   "id": "D4-D1",
+   "level": "lower",
+   "from": "D4",
+   "to": "D1",
+   "frames": 121,
+   "fps": 24,
+   "moving_frames": 121,
+   "clip_source": "tour link D4>D1 clip (stair-lower-A-rev.mp4); existing, not re-rendered",
+   "heading_start": -86.0,
+   "heading_end": 105.0,
+   "clips": null
+  }
+ ],
+ "frame_totals": {
+  "segments": 14,
+  "rendered_walks": 10,
+  "rendered_frames": 1806,
+  "rendered_moving_frames": 1673,
+  "stair_clip_frames": 562,
+  "render_hours_at_9_1_s": 4.57,
+  "track_frames_all": 2357
+ },
+ "journey": {
+  "id": "duplex-scroll-v2",
+  "order_note": "Arrival and private lift; vestibule; double-height living room; double-height balcony; dining; kitchen; bedroom 1; up the stair; upper landing; bedroom 2; upper balcony; bedroom 3; bedroom 4; down the stair; back to the vestibule. Toilet 2 (upper) is left out: no look in its room clears the frame (look_planner.py), so it is not a stop.",
+  "chapters": [
+   {
+    "id": "arrival",
+    "label": "Arrival court",
+    "room": "L-arrival-court",
+    "beats": [
+     {
+      "kind": "stop",
+      "node": "D0",
+      "look_lon": -93.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "vestibule",
+    "label": "Entrance vestibule",
+    "room": "L-vestibule",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D0-D1"
+     },
+     {
+      "kind": "stop",
+      "node": "D1",
+      "look_lon": 105.0,
+      "dwell_s": 2.0
+     }
+    ]
+   },
+   {
+    "id": "living",
+    "label": "Double-height living room",
+    "room": "L-double-height-living",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D1-D2"
+     },
+     {
+      "kind": "stop",
+      "node": "D2",
+      "look_lon": 6.9,
+      "dwell_s": 4.0,
+      "look_override": {
+       "tour_look": -155.0,
+       "reason": "tour look -155 frames the vestibule wall (70 % wall in frame); the coffee table and sofas at 6.9 are clear (c0 2.0 m)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "balcony-lower",
+    "label": "Double-height balcony",
+    "room": "L-double-height-balcony",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D2-D7"
+     },
+     {
+      "kind": "stop",
+      "node": "D7",
+      "look_lon": -30.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "dining",
+    "label": "Dining",
+    "room": "L-dining",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D7-D5"
+     },
+     {
+      "kind": "stop",
+      "node": "D5",
+      "look_lon": -90.4,
+      "dwell_s": 3.0,
+      "look_override": {
+       "tour_look": -0.0,
+       "reason": "tour look 0 frames the wall (58 % wall); the dining table at -90.4 is clear (c0 3.5 m)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kitchen",
+    "label": "Kitchen",
+    "room": "L-kitchen",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D5-D6"
+     },
+     {
+      "kind": "stop",
+      "node": "D6",
+      "look_lon": -91.2,
+      "dwell_s": 3.0,
+      "look_override": {
+       "tour_look": 38,
+       "reason": "tour look 38 frames the wall (42 % wall, 18 % within 1 m); the back counter run at -91.2 is clear (c0 3.2 m, 24 % wall in frame)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "bedroom-1",
+    "label": "Bedroom 1",
+    "room": "L-bedroom-1",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D1-D8"
+     },
+     {
+      "kind": "stop",
+      "node": "D8",
+      "look_lon": 90.0,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "stair-up",
+    "label": "Staircase",
+    "room": "L-stair",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D1-D4"
+     },
+     {
+      "kind": "stop",
+      "node": "D4",
+      "look_lon": -86.0,
+      "dwell_s": 2.0
+     }
+    ]
+   },
+   {
+    "id": "upper-landing",
+    "label": "Upper landing",
+    "room": "U-landing",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D4-D9"
+     },
+     {
+      "kind": "stop",
+      "node": "D9",
+      "look_lon": 90.0,
+      "dwell_s": 2.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-2",
+    "label": "Bedroom 2",
+    "room": "U-bedroom-2",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D9-D10"
+     },
+     {
+      "kind": "stop",
+      "node": "D10",
+      "look_lon": 90.0,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "balcony-upper",
+    "label": "Upper balcony",
+    "room": "U-balcony-south",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D10-D14"
+     },
+     {
+      "kind": "stop",
+      "node": "D14",
+      "look_lon": 90.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-3",
+    "label": "Bedroom 3",
+    "room": "U-bedroom-3",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D9-D12"
+     },
+     {
+      "kind": "stop",
+      "node": "D12",
+      "look_lon": -139.9,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-4",
+    "label": "Bedroom 4",
+    "room": "U-bedroom-4",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D9-D13"
+     },
+     {
+      "kind": "stop",
+      "node": "D13",
+      "look_lon": -124.7,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "stair-down",
+    "label": "Staircase",
+    "room": "L-stair",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D9-D4"
+     },
+     {
+      "kind": "stop",
+      "node": "D4",
+      "look_lon": -86.0,
+      "dwell_s": 1.5
+     }
+    ]
+   },
+   {
+    "id": "return",
+    "label": "Entrance vestibule",
+    "room": "L-vestibule",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "D4-D1"
+     },
+     {
+      "kind": "stop",
+      "node": "D1",
+      "look_lon": 105.0,
+      "dwell_s": 3.0
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "Stairs stay clips (existing renders, not re-rendered here).",
+  "D10-D14 is a walk through the retracted slider (slot x 0.75-2.25); the arm chairs moved to the balcony (O-1 approved).",
+  "Holds are 0.25 s. Stationary frames (holds and turn-in-place tails) are listed but are not rendered: the panorama serves them (O-4).",
+  "Heading at the end of each walk is the destination node look, so the hand-over to its panorama is continuous (honest none)."
+ ]
+}

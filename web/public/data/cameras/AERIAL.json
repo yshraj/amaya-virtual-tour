@@ -1,0 +1,42 @@
+{
+ "camera": "AERIAL",
+ "image": {
+  "hero": "renders/AERIAL.webp",
+  "heroSmall": "renders/AERIAL_1600.webp",
+  "id": "renders/AERIAL_id.png"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  3840,
+  2160
+ ],
+ "position": [
+  520.0,
+  300.0000305175781,
+  470.0
+ ],
+ "quaternion": [
+  -0.1646335870027542,
+  0.40110883116722107,
+  0.0735277310013771,
+  0.8981097936630249
+ ],
+ "lensMm": 42.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.0,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "p3final3",
+  "sceneFingerprint": "fdf1368052f4c3979ca7",
+  "cameraSource": "visual-test/phase3/build_p3.py cam()",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

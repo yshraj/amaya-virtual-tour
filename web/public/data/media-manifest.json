@@ -1,0 +1,922 @@
+{
+  "schema": 1,
+  "source": "web/public/media (read from disk)",
+  "method": "clip bytes: fs.stat; width, height, duration: ffprobe when installed; stills summed per folder",
+  "priorities": {
+    "arrival": "first-visit descent; not fetched on landing under ?p7media (DR-X1 fallback: fade)",
+    "intent": "fetched only after a buyer action, or a hover on the control that uses it",
+    "walkthrough": "fetched only when the walkthrough is open"
+  },
+  "clips": [
+    {
+      "path": "/media/aerial/approach.mp4",
+      "bytes": 5318851,
+      "kind": "aerial",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1600,
+      "height": 900,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/arrive/L_arrive.mp4",
+      "bytes": 3454275,
+      "kind": "arrival",
+      "priority": "arrival",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 4.75
+    },
+    {
+      "path": "/media/arrive/P_arrive.mp4",
+      "bytes": 2487891,
+      "kind": "arrival",
+      "priority": "arrival",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 4.75
+    },
+    {
+      "path": "/media/fly/L_BALC_fwd.mp4",
+      "bytes": 2065009,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_BALC_rev.mp4",
+      "bytes": 2110307,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_loc0_fwd.mp4",
+      "bytes": 3133597,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc0_rev.mp4",
+      "bytes": 2894567,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc1_fwd.mp4",
+      "bytes": 2912237,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc1_rev.mp4",
+      "bytes": 2799781,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc2_fwd.mp4",
+      "bytes": 2882248,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc2_rev.mp4",
+      "bytes": 2814197,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc3_fwd.mp4",
+      "bytes": 2815241,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_loc3_rev.mp4",
+      "bytes": 2700338,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/L_LOOKUP_fwd.mp4",
+      "bytes": 1923986,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_LOOKUP_rev.mp4",
+      "bytes": 1992391,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_NBHD_fwd.mp4",
+      "bytes": 1902265,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_NBHD_rev.mp4",
+      "bytes": 1926151,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_SGHWY_fwd.mp4",
+      "bytes": 1876935,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_SGHWY_rev.mp4",
+      "bytes": 1931204,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/L_TOP_fwd.mp4",
+      "bytes": 2857254,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.04
+    },
+    {
+      "path": "/media/fly/L_TOP_rev.mp4",
+      "bytes": 2744457,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 3.04
+    },
+    {
+      "path": "/media/fly/P_BALC_P_fwd.mp4",
+      "bytes": 1281753,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_BALC_P_rev.mp4",
+      "bytes": 1393726,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_loc0_fwd.mp4",
+      "bytes": 2205649,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc0_rev.mp4",
+      "bytes": 2151037,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc1_fwd.mp4",
+      "bytes": 2109101,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc1_rev.mp4",
+      "bytes": 2043441,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc2_fwd.mp4",
+      "bytes": 2026654,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc2_rev.mp4",
+      "bytes": 1983495,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc3_fwd.mp4",
+      "bytes": 2086061,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_loc3_rev.mp4",
+      "bytes": 2019131,
+      "kind": "location",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.54
+    },
+    {
+      "path": "/media/fly/P_LOOKUP_P_fwd.mp4",
+      "bytes": 1507719,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_LOOKUP_P_rev.mp4",
+      "bytes": 1556764,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_NBHD_P_fwd.mp4",
+      "bytes": 1420773,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_NBHD_P_rev.mp4",
+      "bytes": 1413782,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_SGHWY_P_fwd.mp4",
+      "bytes": 1240592,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_SGHWY_P_rev.mp4",
+      "bytes": 1292852,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.54
+    },
+    {
+      "path": "/media/fly/P_TOP_P_fwd.mp4",
+      "bytes": 1830524,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.04
+    },
+    {
+      "path": "/media/fly/P_TOP_P_rev.mp4",
+      "bytes": 1855581,
+      "kind": "gallery",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 3.04
+    },
+    {
+      "path": "/media/gallery/SGHWY_live.mp4",
+      "bytes": 2660360,
+      "kind": "other",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/orbit/L0_fwd.mp4",
+      "bytes": 2371010,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L0_rev.mp4",
+      "bytes": 2367092,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L1_fwd.mp4",
+      "bytes": 2446270,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L1_rev.mp4",
+      "bytes": 2457032,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L2_fwd.mp4",
+      "bytes": 2507972,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L2_rev.mp4",
+      "bytes": 2524268,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L3_fwd.mp4",
+      "bytes": 2380804,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/L3_rev.mp4",
+      "bytes": 2370647,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "720p",
+      "variant": "desktop",
+      "width": 1280,
+      "height": 720,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P0_fwd.mp4",
+      "bytes": 1759460,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P0_rev.mp4",
+      "bytes": 1817819,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P1_fwd.mp4",
+      "bytes": 1631305,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P1_rev.mp4",
+      "bytes": 1654774,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P2_fwd.mp4",
+      "bytes": 1725566,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P2_rev.mp4",
+      "bytes": 1729783,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P3_fwd.mp4",
+      "bytes": 1890233,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/orbit/P3_rev.mp4",
+      "bytes": 1839653,
+      "kind": "turn",
+      "priority": "intent",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 540,
+      "height": 1170,
+      "durationS": 2.58
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-lower-A_m.mp4",
+      "bytes": 1029000,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "720p",
+      "variant": "mobile",
+      "width": 1280,
+      "height": 720,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-lower-A-rev_m.mp4",
+      "bytes": 1014052,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "720p",
+      "variant": "mobile",
+      "width": 1280,
+      "height": 720,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-lower-A-rev.mp4",
+      "bytes": 3622010,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-lower-A.mp4",
+      "bytes": 3643617,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "durationS": 5.04
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-upper-A_m.mp4",
+      "bytes": 1366578,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "720p",
+      "variant": "mobile",
+      "width": 1280,
+      "height": 720,
+      "durationS": 6.67
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-upper-A-rev_m.mp4",
+      "bytes": 1220981,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "720p",
+      "variant": "mobile",
+      "width": 1280,
+      "height": 720,
+      "durationS": 6.67
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-upper-A-rev.mp4",
+      "bytes": 4129992,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "durationS": 6.67
+    },
+    {
+      "path": "/media/tour2/duplex/clips/stair-upper-A.mp4",
+      "bytes": 4429831,
+      "kind": "walkthrough",
+      "priority": "walkthrough",
+      "tier": "1080p",
+      "variant": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "durationS": 6.67
+    }
+  ],
+  "stills": [
+    {
+      "folder": "/media/highlight_p7/sdf",
+      "files": 11,
+      "bytes": 799841
+    },
+    {
+      "folder": "/media/outlook",
+      "files": 24,
+      "bytes": 7066508
+    },
+    {
+      "folder": "/media/tour2/duplex",
+      "files": 1,
+      "bytes": 80070
+    },
+    {
+      "folder": "/media/tour2/duplex/clips",
+      "files": 4,
+      "bytes": 447848
+    },
+    {
+      "folder": "/media/tour2/duplex/D0",
+      "files": 130,
+      "bytes": 461868
+    },
+    {
+      "folder": "/media/tour2/duplex/D1",
+      "files": 130,
+      "bytes": 484194
+    },
+    {
+      "folder": "/media/tour2/duplex/D10",
+      "files": 130,
+      "bytes": 511542
+    },
+    {
+      "folder": "/media/tour2/duplex/D11",
+      "files": 130,
+      "bytes": 297880
+    },
+    {
+      "folder": "/media/tour2/duplex/D12",
+      "files": 130,
+      "bytes": 440400
+    },
+    {
+      "folder": "/media/tour2/duplex/D13",
+      "files": 130,
+      "bytes": 414422
+    },
+    {
+      "folder": "/media/tour2/duplex/D14",
+      "files": 130,
+      "bytes": 1043166
+    },
+    {
+      "folder": "/media/tour2/duplex/D2",
+      "files": 130,
+      "bytes": 829474
+    },
+    {
+      "folder": "/media/tour2/duplex/D3",
+      "files": 130,
+      "bytes": 706866
+    },
+    {
+      "folder": "/media/tour2/duplex/D4",
+      "files": 130,
+      "bytes": 323872
+    },
+    {
+      "folder": "/media/tour2/duplex/D5",
+      "files": 130,
+      "bytes": 587958
+    },
+    {
+      "folder": "/media/tour2/duplex/D6",
+      "files": 130,
+      "bytes": 440332
+    },
+    {
+      "folder": "/media/tour2/duplex/D7",
+      "files": 130,
+      "bytes": 731668
+    },
+    {
+      "folder": "/media/tour2/duplex/D8",
+      "files": 130,
+      "bytes": 419394
+    },
+    {
+      "folder": "/media/tour2/duplex/D9",
+      "files": 130,
+      "bytes": 453066
+    },
+    {
+      "folder": "/media/tour2/simplex",
+      "files": 1,
+      "bytes": 111250
+    },
+    {
+      "folder": "/media/tour2/simplex/S0",
+      "files": 130,
+      "bytes": 589708
+    },
+    {
+      "folder": "/media/tour2/simplex/S1",
+      "files": 130,
+      "bytes": 626816
+    },
+    {
+      "folder": "/media/tour2/simplex/S10",
+      "files": 130,
+      "bytes": 517270
+    },
+    {
+      "folder": "/media/tour2/simplex/S2",
+      "files": 130,
+      "bytes": 1060902
+    },
+    {
+      "folder": "/media/tour2/simplex/S2/evening",
+      "files": 130,
+      "bytes": 897282
+    },
+    {
+      "folder": "/media/tour2/simplex/S3",
+      "files": 130,
+      "bytes": 990288
+    },
+    {
+      "folder": "/media/tour2/simplex/S3/evening",
+      "files": 130,
+      "bytes": 902408
+    },
+    {
+      "folder": "/media/tour2/simplex/S4",
+      "files": 130,
+      "bytes": 904114
+    },
+    {
+      "folder": "/media/tour2/simplex/S4/evening",
+      "files": 130,
+      "bytes": 822280
+    },
+    {
+      "folder": "/media/tour2/simplex/S5",
+      "files": 130,
+      "bytes": 647998
+    },
+    {
+      "folder": "/media/tour2/simplex/S6",
+      "files": 130,
+      "bytes": 1008324
+    },
+    {
+      "folder": "/media/tour2/simplex/S7",
+      "files": 130,
+      "bytes": 551026
+    },
+    {
+      "folder": "/media/tour2/simplex/S8",
+      "files": 130,
+      "bytes": 414298
+    },
+    {
+      "folder": "/media/tour2/simplex/S9",
+      "files": 130,
+      "bytes": 491096
+    },
+    {
+      "folder": "/media/tours/duplex",
+      "files": 44,
+      "bytes": 1873152
+    },
+    {
+      "folder": "/media/tours/simplex",
+      "files": 24,
+      "bytes": 1121340
+    }
+  ],
+  "totals": {
+    "clips": {
+      "count": 64,
+      "bytes": 143551926
+    },
+    "stills": {
+      "files": 3879,
+      "bytes": 30069921
+    },
+    "byPriority": {
+      "intent": {
+        "clips": 54,
+        "bytes": 117153699
+      },
+      "arrival": {
+        "clips": 2,
+        "bytes": 5942166
+      },
+      "walkthrough": {
+        "clips": 8,
+        "bytes": 20456061
+      }
+    }
+  }
+}

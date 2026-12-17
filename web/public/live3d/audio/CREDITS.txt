@@ -1,0 +1,7 @@
+Sound recordings used in the live walk. All are Creative Commons 0 (public domain dedication); no attribution is required, listed here as the record of source.
+Sources seen on freesound.org on 2026-12-10 (licence text 'Creative Commons 0'); the HQ preview MP3 of each was used, cut and normalised.
+step_stone   : 260120 'Footsteps, Tile, Slippers, Slow Pace' by SpliceSound  https://freesound.org/s/260120/
+step_deck    : 170506 'Footsteps, Tile, Male Sneakers, Slow Pace' by SpliceSound  https://freesound.org/s/170506/
+step_rug     : 260116 'Footsteps, Rug, Slippers, Slow Pace' by SpliceSound  https://freesound.org/s/260116/
+door_open/close : 608372 'Interior Door Opening Closing' by Breezy2000uk  https://freesound.org/s/608372/
+bed_exterior : 369417 'cidade_do_17' (distant city) by _vk, heard only on the balcony  https://freesound.org/s/369417/

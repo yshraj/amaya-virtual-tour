@@ -1,0 +1,221 @@
+/*
+ * AMAYA design system, "drawing set, quieter" (sprint 2026-12-04). Loaded last, so it is the single source of truth for chrome:
+ * the navigation, the Views menu, the panel and its rows, the buttons, Find a home, Enquire and the phone sheet.
+ *
+ * Rules
+ *  - The architecture leads. Chrome sits on a scrim, never in boxes: rows with hairlines, not cards in frames.
+ *  - Brass marks one thing: Enquire. Selection and "you are here" are stone (fill or underline). Focus is glass-blue.
+ *  - Type: Source Serif 4 for names and titles (20 px and up), Figtree for everything else. Nothing under 13 px.
+ *  - Targets are 40 px with a mouse and 44 px on touch.
+ *  - Motion answers a press (120-240 ms, ease-out). Reduced motion removes it.
+ */
+:root {
+  --fs-body: 15px;
+  --fs-caption: 13px;
+  --fs-fine: 13px;
+  --scrim: rgba(12, 14, 18, 0.86);
+  --rule: rgba(236, 230, 219, 0.14);
+  --focus: var(--glass-tone);
+  --nav-h: 56px;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.app :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* ------------------------------------------------------------------ navigation */
+.topbar.sn { display: block; padding: 0 28px; background: linear-gradient(to bottom, rgba(10, 11, 13, 0.82), rgba(10, 11, 13, 0.42) 62%, rgba(10, 11, 13, 0)); }
+.sn-row { display: flex; align-items: center; gap: 36px; height: var(--nav-h); padding-top: 6px; }
+.sn-brand { background: none; border: 0; padding: 0; min-height: 40px; display: inline-flex; align-items: center; cursor: pointer; color: #fff; filter: drop-shadow(0 1px 8px rgba(0, 0, 0, 0.35)); }
+.sn-wordmark { height: 14px; width: auto; display: block; }
+.sn-links { display: flex; gap: 2px; }
+.sn-link { background: none; border: 0; border-radius: 0; padding: 0 14px; min-height: 40px; cursor: pointer; font: 400 15px/1 var(--sans); letter-spacing: 0.01em;
+  color: var(--paper-2); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5); box-shadow: inset 0 -1px 0 transparent; transition: color 140ms var(--ease-out), box-shadow 140ms var(--ease-out); }
+.sn-link:hover { color: var(--paper); }
+.sn-link[aria-current="page"] { color: var(--paper); box-shadow: inset 0 -1px 0 var(--paper); }
+.sn-end { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.sn-menu-wrap { position: relative; }
+.sn-menu-btn { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; padding: 0 12px; min-height: 40px; cursor: pointer; font: 400 15px/1 var(--sans); color: var(--paper-2);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5); transition: color 140ms var(--ease-out); }
+.sn-menu-btn:hover, .sn-menu-btn[aria-expanded="true"] { color: var(--paper); }
+.sn-menu-btn svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transition: transform 160ms var(--ease-out); }
+.sn-menu-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.sn-enquire { border: 0; border-radius: 2px; padding: 0 22px; min-height: 40px; cursor: pointer; font: 500 15px/1 var(--sans); letter-spacing: 0.01em; color: #1b1610; background: var(--brass);
+  transition: background-color 140ms var(--ease-out), transform 120ms var(--ease-out); }
+.sn-enquire:hover { background: var(--brass-hi); }
+.sn-enquire:active { transform: translateY(1px); }
+.sn-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 8; width: min(300px, calc(100vw - 32px)); max-height: calc(100dvh - 96px); overflow-y: auto; padding: 6px 0; border-radius: 3px;
+  background: #0f1115; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4); animation: sn-in 160ms var(--ease-out) both; }
+@keyframes sn-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.topbar.sn:has(.sn-menu) { z-index: 9; }   /* the open menu sits above the panel, the camera widgets and the sheet */
+.sn-menu-sec + .sn-menu-sec { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--rule); }
+.sn-menu-h { margin: 0; padding: 10px 18px 4px; font: 400 13px/1.3 var(--sans); color: var(--mute); }
+.sn-menu button { display: block; width: 100%; min-height: 42px; padding: 0 18px; text-align: left; border: 0; background: none; cursor: pointer; font: 400 15px/1 var(--sans); color: var(--paper-2); box-shadow: inset 2px 0 0 transparent;
+  transition: color 120ms var(--ease-out), background-color 120ms var(--ease-out); }
+/* P1 fix VDM-02: Increase active menu item indicator from 2px to 3px */
+/* P1 fix VDM-03: Increase hover background from 0.06 to 0.09 for clearer feedback */
+.sn-menu button:hover { color: var(--paper); background: rgba(236, 230, 219, 0.09); }
+.sn-menu button[aria-pressed="true"] { color: var(--paper); box-shadow: inset 3px 0 0 var(--paper); }
+.sn-menu-row { display: flex; flex-wrap: wrap; padding: 0 10px 6px; }
+.sn-menu-row .sn-menu-h { flex: 0 0 100%; padding-left: 8px; }
+.sn-menu-row button { width: auto; min-height: 38px; padding: 0 10px; box-shadow: none; }
+.sn-menu-row button[aria-pressed="true"] { box-shadow: inset 0 -1px 0 var(--paper); }
+.sn-menu-note { margin: 0; padding: 6px 18px 10px; font-size: 13px; color: var(--mute); }
+
+/* the context row: where you are, one quiet line under the bar. The first crumb repeats the wordmark, so it is not drawn. */
+.sn .ctx { margin: 0; padding-bottom: 4px; gap: 10px; font-size: 14px; }
+.sn .ctx-crumbs li:first-child { display: none; }
+.sn .ctx-crumbs li:nth-child(2) .ctx-sep { display: none; }
+.sn .ctx-crumb { padding: 4px 4px; min-height: 36px; color: var(--paper-2); }
+.sn .ctx-crumb:hover { color: var(--paper); box-shadow: none; text-decoration: underline; text-underline-offset: 4px; }
+.sn .ctx-crumb[aria-current="page"] { color: var(--paper); text-decoration: none; }
+.sn .ctx-status { font-size: 13px; color: var(--paper-2); }
+
+/* ------------------------------------------------------------------ the panel */
+.app .panel { left: 28px; bottom: 28px; width: 372px; max-height: calc(100dvh - 124px); border: 0; border-radius: 3px; background: var(--scrim);
+  backdrop-filter: blur(20px) saturate(1.05); -webkit-backdrop-filter: blur(20px) saturate(1.05); box-shadow: 0 22px 60px rgba(0, 0, 0, 0.36); }
+.app[data-side="right"] .panel { left: auto; right: 28px; }
+.app .panel-body { padding: 26px 26px 18px; }
+.app .title { font: 400 26px/1.15 var(--serif); letter-spacing: -0.005em; margin: 0 0 8px; text-wrap: balance; }
+.app .lede { margin: 0 0 20px; font-size: 15px; line-height: 1.55; color: var(--paper-2); max-width: 36ch; text-wrap: pretty; }
+.app .muted { color: var(--mute); }
+.app .legal { padding: 12px 26px 14px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--mute); }
+.app .link { color: var(--paper-2); }
+.app .link:hover { color: var(--paper); }
+
+/* rows: towers and homes. Hairlines, no frames; the whole row is the target. */
+.app .towers, .app .homes, .app .hf-list { display: block; margin: 0; padding: 0; list-style: none; }
+.app .towers .tower-btn, .app .home-btn, .app .hf-row { display: flex; width: 100%; flex-direction: row; justify-content: space-between; align-items: baseline; gap: 16px; min-height: 58px; padding: 14px 4px; text-align: left;
+  border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: none; cursor: pointer; color: var(--paper); transition: background-color 140ms var(--ease-out), padding 140ms var(--ease-out); }
+.app .towers li:first-child .tower-btn, .app .homes li:first-child .home-btn, .app .hf-list li:first-child .hf-row { border-top: 1px solid var(--rule); }
+.app .towers .tower-btn:hover, .app .home-btn:hover:not(:disabled):not(.is-locked), .app .hf-row:hover:not(:disabled) { background: rgba(236, 230, 219, 0.06); padding-inline: 10px; }
+.app .tower-name, .app .home-name, .app .hf-name { font: 400 20px/1.2 var(--serif); }
+.app .tower-meta, .app .home-meta, .app .hf-meta { font: 400 13px/1.3 var(--sans); color: var(--mute); white-space: nowrap; }
+.app .hf-row { flex-direction: column; align-items: flex-start; gap: 3px; }
+.app .home-btn.is-recent { box-shadow: inset 2px 0 0 var(--paper); padding-left: 12px; }
+.app .home-btn.is-locked, .app .hf-row:disabled { cursor: default; opacity: 1; border-style: solid; }
+.app .home-btn.is-locked .home-name, .app .hf-row:disabled .hf-name { color: var(--mute); }
+.app .home-btn.is-locked .home-meta, .app .hf-row:disabled .hf-meta { color: var(--mute); }
+.app .count { margin: 18px 0 6px; font-size: 13px; color: var(--mute); }
+
+/* floors: a quiet numbered strip. Stone fill = chosen. */
+.app .floor-grid { gap: 4px; margin: 4px 0 10px; }
+.app .floor-cell { min-height: 38px; aspect-ratio: auto; border: 0; border-radius: 2px; background: rgba(236, 230, 219, 0.06); color: var(--paper-2); font: 400 14px/1 var(--sans); transition: background-color 120ms var(--ease-out), color 120ms var(--ease-out); }
+.app .floor-cell:hover { background: rgba(236, 230, 219, 0.16); color: var(--paper); }
+.app .floor-cell.is-on { background: var(--paper); color: var(--ink); }
+.app .floor-cell.is-unavailable { background: none; color: var(--mute); text-decoration: line-through; text-decoration-thickness: 1px; }
+.app .floor-cell.has-tag::after { background: var(--paper-2); top: 6px; right: 6px; }
+.app .floor-cell.is-on.has-tag::after { background: var(--ink); }
+.app .legend { margin: 2px 0 6px; font-size: 13px; color: var(--mute); display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.app .legend-strike { text-decoration: line-through; text-decoration-thickness: 1px; color: var(--mute); }
+.app .legend .dot { background: var(--paper-2); }
+
+/* buttons: stone-filled primary, outlined secondary, text tertiary. Brass belongs to Enquire alone. */
+.app .btn { min-height: 44px; padding: 0 20px; border: 1px solid var(--paper); border-radius: 2px; background: var(--paper); color: var(--ink); font: 500 15px/1 var(--sans); letter-spacing: 0.01em; cursor: pointer;
+  transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out), transform 120ms var(--ease-out); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.app .btn:hover { background: #fff; border-color: #fff; }
+.app .btn:active { transform: translateY(1px); box-shadow: none; }
+.app .btn-ghost { background: transparent; color: var(--paper); border-color: rgba(236, 230, 219, 0.4); }
+.app .btn-ghost:hover { background: rgba(236, 230, 219, 0.08); border-color: var(--paper); }
+.app .btn-tertiary { flex: 1 1 100%; justify-content: flex-start; min-height: 40px; padding: 0; border: 0; background: none; color: var(--paper-2); font-weight: 400; }
+.app .btn-tertiary:hover { background: none; color: var(--paper); text-decoration: underline; text-underline-offset: 4px; }
+.app .btn:disabled, .app .btn[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.app .actions { gap: 10px; }
+.app .seg-btn { border: 0; background: rgba(236, 230, 219, 0.06); min-height: 44px; font-size: 14px; }
+.app .seg-btn.is-on { background: var(--paper); color: var(--ink); }
+.app .facts { gap: 8px 18px; font-size: 14px; margin-bottom: 14px; }
+.app .fineprint, .app .how, .app .note { font-size: 13px; }
+.app .note { border-left-color: var(--rule); color: var(--paper-2); }
+.app .tone-interpreted, .app .tone-conflict { color: var(--paper-2); }
+
+/* ------------------------------------------------------------------ Find a home */
+.hf-filters { display: grid; gap: 12px; margin: 4px 0 6px; }
+.hf-group { display: grid; gap: 6px; }
+/* P0 fix FAH-02: Strengthen filter group labels for better hierarchy */
+.hf-group-label { font-size: 14px; color: var(--paper-2); font-weight: 500; }
+.hf-options { display: flex; flex-wrap: wrap; gap: 6px; }
+/* P0 fix FAH-01: Soften selected/unselected contrast (was 100% vs 6%, now ~20% vs 6% = 3:1 ratio) */
+.hf-opt { min-height: 36px; padding: 0 12px; border: 0; border-radius: 4px; background: rgba(236, 230, 219, 0.06); color: var(--paper-2); font: 400 14px/1 var(--sans); cursor: pointer; transition: background-color 120ms var(--ease-out), color 120ms var(--ease-out); }
+.hf-opt:hover { background: rgba(236, 230, 219, 0.14); color: var(--paper); }
+/* Selected state uses softer fill instead of full white - maintains hierarchy without harsh jump */
+.hf-opt[aria-pressed="true"] { background: rgba(236, 230, 219, 0.22); color: var(--paper); font-weight: 500; }
+.hf-count { margin: 16px 0 6px; font-size: 13px; color: var(--paper-2); }
+.hf-empty { margin: 18px 0; color: var(--paper-2); }
+.hf-more { margin: 10px 0 0; padding: 12px 0; width: 100%; border: 0; background: none; color: var(--paper-2); font: 400 14px/1 var(--sans); cursor: pointer; text-align: left; }
+.hf-more:hover { color: var(--paper); text-decoration: underline; text-underline-offset: 4px; }
+.app .panel:has(.hf) { max-height: calc(100dvh - 124px); }
+
+/* ------------------------------------------------------------------ Enquire */
+.dialog.enquire { max-width: 460px; }
+.enquire h2 { font: 400 26px/1.2 var(--serif); margin: 0 0 6px; }
+.enquire .enq-home { margin: 0 0 18px; font: 400 20px/1.3 var(--serif); }
+.enquire .enq-ref { display: block; margin-top: 2px; font: 400 13px/1.4 var(--sans); color: var(--mute); }
+.enquire .enq-label { margin: 0 0 6px; font-size: 13px; color: var(--mute); }
+/* P1 fix ENQ-03: Strengthen quote border from 2px to 3px with subtle brass tint */
+.enquire .enq-message { margin: 0 0 20px; padding: 12px 0 12px 14px; border-left: 3px solid rgba(201, 164, 106, 0.4); font-size: 15px; line-height: 1.55; color: var(--paper); }
+/* P1 fix ENQ-02: Style Close as ghost button for better balance with Copy message */
+.enquire .enq-actions .enq-close { flex: 0 0 auto; margin-left: auto; min-height: 44px; padding: 0 20px; background: transparent; border: 1px solid rgba(236, 230, 219, 0.3); border-radius: 999px; color: var(--paper); cursor: pointer; transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out); }
+.enquire .enq-actions .enq-close:hover { background: rgba(236, 230, 219, 0.08); border-color: var(--paper); }
+.enquire .enq-pending { margin: 16px 0 0; font-size: 13px; line-height: 1.5; color: var(--paper-2); }
+.dialog-scrim { background: rgba(10, 11, 13, 0.62); }
+/* P0 fix ENQ-01: Match modal border-radius with glass system (was 3px, now 18px) */
+.dialog { border: 0; border-radius: 18px; background: var(--ink-2); }
+
+/* ------------------------------------------------------------------ the camera widgets, quieter */
+.app .orbit { right: 28px; bottom: 28px; }
+.app[data-side="right"] .orbit { right: auto; left: 28px; }
+.app .orbit-bar { background: rgba(12, 14, 18, 0.62); border: 0; }
+.app .kp-disc { fill: rgba(12, 14, 18, 0.62); stroke: rgba(236, 230, 219, 0.22); }
+.app .landing-hint { display: none; }
+
+/* ------------------------------------------------------------------ phone: the picture first, one sheet under it */
+@media (max-width: 760px) {
+  .topbar.sn { padding: 0 14px; }
+  .sn-row { gap: 4px; height: 52px; padding-top: 4px; }
+  .sn-brand { min-width: 44px; min-height: 44px; }
+  .sn-wordmark { height: 12px; }
+  .sn-end { gap: 0; }
+  .sn-link, .sn-menu-btn { min-height: 44px; padding: 0 10px; font-size: 15px; }
+  .sn-enquire { min-height: 44px; padding: 0 16px; margin-left: 4px; }
+  .sn-menu { position: fixed; left: 12px; right: 12px; top: 60px; width: auto; }
+  .sn .ctx { flex: 0 0 100%; }
+/* P0 fix MOB-01: Reduce mobile panel height to show more architecture (was 40dvh, now 36dvh) */
+  .app .panel { left: 0; right: 0; width: auto; bottom: 0; max-height: 36dvh; border-radius: 12px 12px 0 0; background: var(--scrim); }
+  .app[data-sheet="peek"] .panel { max-height: 31dvh; }
+  .app .panel-body { padding: 0 20px 14px; }
+/* P1 fix MOB-03: Apply text-wrap: balance for better title wrapping */
+  .app .title { font-size: 22px; margin: 0 0 6px; text-wrap: balance; }
+  .app .lede { margin-bottom: 12px; font-size: 15px; }
+  .app .towers .tower-btn, .app .home-btn, .app .hf-row { min-height: 52px; padding: 10px 2px; }
+  .app .floor-cell { min-height: 44px; min-width: 44px; }
+  .app .legal { padding: 10px 20px calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .app .panel:has(.hf) { max-height: 62dvh; }
+  .hf-filters { gap: 2px; margin: 0 -20px; }
+  .hf-group { grid-template-columns: 50px 1fr; align-items: center; gap: 0; padding-left: 20px; }
+  .hf-options { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 20px; }
+  .hf-options::-webkit-scrollbar { display: none; }
+  .hf-opt { flex: none; min-height: 44px; }
+  .hf-count, .hf-list, .hf-more, .hf-empty { margin-left: 0; }
+  .app .orbit, .app[data-side="right"] .orbit { left: 50%; right: auto; }
+}
+@media (pointer: coarse) { .hf-opt { min-height: 44px; } .sn-menu button { min-height: 46px; } }
+@media (prefers-reduced-motion: reduce) {
+  .sn-menu { animation: none; }
+  .sn-link, .sn-menu-btn, .sn-menu-btn svg, .sn-enquire, .app .btn, .app .towers .tower-btn, .app .home-btn, .app .hf-row, .app .floor-cell, .hf-opt { transition: none; }
+}
+
+/* the home card: actions first, then a small plan and one honest line */
+.app .panel-body.is-home .actions { margin: 0 0 16px; }
+.app .panel-body.is-home .actions .btn:not(.btn-tertiary) { flex: 1 1 100%; }
+.app .panel-body.is-home .actions .btn.btn-ghost:not(.btn-tertiary) { flex: 1 1 calc(50% - 5px); font-size: 14px; padding: 0 8px; }
+.app .panel .plan { max-width: 168px; margin: 4px auto 6px; }
+.app .layout-line { margin: 0 0 8px; font-size: 13px; color: var(--paper-2); }
+.app .sv-status { margin: 8px 0; }
+.app .sv-now { font-size: 14px; }
+.app .sv-k { color: var(--paper); font-weight: 500; }
+/* headings that script moves focus to (tabindex -1) are not controls: no ring on them */
+.app :is(h1, h2, h3)[tabindex="-1"]:focus { outline: none; }
+
+/* the night caption stays on screen while Night is chosen (the legal honesty line that used to sit under the light control) */
+.sn-tod-note { margin: 6px 0 0; font-size: 13px; color: var(--paper-2, #d9d4c8); text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+
+/* touch devices (including a landscape phone, which is wider than the phone breakpoint): every nav control is a 44 px target */
+@media (pointer: coarse) { .sn-brand, .sn-link, .sn-menu-btn, .sn-enquire, .sn .ctx-crumb { min-height: 44px; } }

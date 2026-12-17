@@ -1,0 +1,104 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+out-*/
+**/out-*/
+*.tsbuildinfo
+next-env.d.ts
+
+# Render outputs and large media (never committed)
+visual-test/**/out/
+visual-test/**/out*/
+visual-test/**/renders/
+web/public/media/
+**/public/media/
+web/out-*/
+*.blend
+*.blend1
+*.exr
+*.mp4
+*.webm
+*.mov
+*.hdr
+*.glb
+*.ktx2
+
+# Local backups and research (brief WP-00 list)
+backups/
+research/
+
+
+
+# OS and editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Downloaded or generated reference assets and raw data (large, local only)
+visual-test/assets/
+visual-test/**/data/raw/
+visual-test/**/calib/
+visual-test/**/*.bin
+amaya-research/
+*.pbf
+*.zip
+*.gz
+*.pdf
+*.tif
+*.tiff
+
+visual-test/**/*.png
+visual-test/**/*.jpg
+web/public/renders/
+
+# Reference and evidence rasters in docs (not versioned; large)
+docs/**/*.png
+docs/**/*.jpg
+docs/**/*.jpeg
+docs/**/*.webp
+
+
+
+
+# Python bytecode (regenerated on every run)
+__pycache__/
+*.pyc
+
+# Local media backups and audit evidence (kept on disk, never committed)
+visual-test/phase7/interiors_v2/backups-*/
+visual-test/phase7/walk/backups-*/
+
+# Live 3D walkthrough: the default (baked v2, KTX2) experience loads exactly these four binaries from web/public/live3d (owner decision R3-4, 2026-12-07).
+# They are named one by one on purpose: the other .glb/.ktx2 variants in that folder (v0, v1, WebP, AO) stay out of git. Total 17.9 MB.
+!web/public/live3d/simplex_v2_shell_ktx2.glb
+!web/public/live3d/simplex_v2_furn_ktx2.glb
+!web/public/live3d/lm2_etc1s.ktx2
+!web/public/live3d/lm2_uastc.ktx2
+
+# Live 3D: alternate/developer-only variants (?m=v0|v1, ?t=webp, ?lm=png, ?aoi=) and bake intermediates stay on disk, never committed.
+web/public/live3d/ao.png
+web/public/live3d/env.jpg
+web/public/live3d/lm.json
+web/public/live3d/lm.png
+web/public/live3d/lm2.png
+visual-test/phase8/live3d/*
+!visual-test/phase8/live3d/tools/
+visual-test/phase8/live3d/tools/ktx-bin/
+visual-test/phase8/live3d/tools/**/*.log
+
+# Local-only staged folder that .git/info/exclude used to hide (never shared with a clone): ignored here so a clean checkout behaves the same.
+web/public/models/
+
+test-results/
+playwright-report/
+
+# MCP server logs
+mcp-server*.log

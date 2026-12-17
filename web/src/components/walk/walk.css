@@ -1,0 +1,117 @@
+/* P7-D5: guided journey (pilot route). Scoped to .walk-root; the Tour2 stage and chrome are not restyled here. */
+.walk-root { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.walk-root[hidden] { display: none; }
+.walk-scroll { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; scrollbar-width: thin; }
+.walk-track { position: relative; width: 100%; }
+.walk-sticky { position: sticky; top: 0; height: calc(100% / var(--walk-n, 5.2)); overflow: hidden; }
+.walk-film { position: absolute; inset: 0; background: #000; transition-property: opacity; transition-timing-function: linear; }
+.walk-stage { position: absolute; inset: 0; background: #000; }
+/* Q2: the caption and the Next control sit above the shell's progress line (about 56 px tall on desktop), not on it. */
+.walk-caption { position: absolute; left: 24px; bottom: 88px; z-index: 3; max-width: min(440px, calc(100% - 48px)); padding: 10px 14px; border-radius: 10px; background: rgba(18, 20, 24, 0.62); color: var(--paper, #f4f1ea); pointer-events: none; }
+.walk-heading { margin: 0 0 6px; font-size: 15px; font-weight: 600; letter-spacing: 0.02em; }
+.walk-heading:focus { outline: none; }
+.walk-heading:focus-visible { outline: 2px solid var(--glass-tone, #9cc); outline-offset: 2px; }
+.walk-note { margin: 0; font-size: 13px; line-height: 1.45; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+.walk-notice { margin: 6px 0 0; font-size: 12px; line-height: 1.4; opacity: 0.9; }
+.walk-next { position: absolute; right: 24px; bottom: 88px; z-index: 3; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; pointer-events: none; }
+.walk-btn { pointer-events: auto; min-height: 44px; min-width: 44px; padding: 8px 14px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 22px; background: rgba(18, 20, 24, 0.55); color: #f4f1ea; font: inherit; font-size: 13px; cursor: pointer; }
+.walk-btn:disabled { opacity: 0.45; cursor: default; }
+.walk-btn-primary { background: rgba(244, 241, 234, 0.92); color: #121418; }
+.walk-btn[aria-pressed="true"] { background: #f4f1ea; color: #121418; }
+.walk-btn:focus-visible { outline: 2px solid var(--glass-tone, #9cc); outline-offset: 2px; }
+.walk-metrics { position: absolute; top: 128px; left: 12px; z-index: 6; max-width: min(460px, calc(100% - 24px)); padding: 8px; border-radius: 8px; background: rgba(0, 0, 0, 0.72); color: #fff; pointer-events: auto; }
+.walk-modes { display: flex; gap: 6px; margin-bottom: 6px; }
+.walk-metrics pre { margin: 0; white-space: pre-wrap; font: 11px/1.4 ui-monospace, Menlo, monospace; }
+.p7-progress-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; transform-origin: left center; background: currentColor; opacity: 0.35; pointer-events: none; }
+@media (max-width: 700px) {
+  .walk-caption { left: 16px; right: 16px; bottom: 140px; max-width: none; }
+  .walk-next { left: 16px; right: 16px; bottom: 84px; justify-content: space-between; }
+  .walk-metrics { top: 128px; left: 8px; right: 8px; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .walk-film { transition: none; }
+}
+
+/* P7-E1 home -> walkthrough bridge: the picture is the still itself (same image, pushed); the badge uses the drawing-set tokens */
+.walk-bridge { position: absolute; inset: 0; overflow: hidden; z-index: 40; background: transparent; }
+.walk-bridge-pic { position: absolute; }
+/* Polish D1: the plan sheet's ground (#121418) over the picture, dissolving as the push begins: the plan gives way to the building */
+.walk-bridge-veil { position: absolute; inset: 0; z-index: 1; background: #121418; pointer-events: none; animation: wb-veil 420ms cubic-bezier(0.4, 0, 0.2, 1) both; }
+/* starts at 0.8, not 1: the P7-E1 rule says no bridge frame under mean luma 30, and the plan ground alone is about 19 */
+@keyframes wb-veil { from { opacity: 0.8; } to { opacity: 0; } }
+.walk-bridge.is-cancelled .walk-bridge-veil { display: none; }
+/* Polish D1: while the bridge pushes, the exterior's own controls (home card, dock, dial, credit line) are not shown through its transparent
+   layer. In the first frames the pushed picture may not be painted yet, and the card used to flash between the plan and the push. */
+.app:has(.walk-bridge:is(.is-push, .is-hold, .is-dissolve)) :is(.panel, .dock, .tod, .walk-cta, .legal-float, .orbit, .live-again) { opacity: 0 !important; transition: none !important; animation: none !important; }
+.walk-bridge-pic img { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; }
+.walk-bridge-label { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); margin: 0; padding: 8px 14px;
+  color: var(--paper, #f4efe6); background: rgba(12, 14, 18, 0.55); font: 13px/1.3 system-ui, sans-serif; pointer-events: none; }
+.walk-badge { position: absolute; left: 24px; top: 124px; max-width: 280px; padding: 12px 14px; color: var(--paper, #f4efe6);
+  /* the shared glass surface (NEW-03): same fill, blur, rim and type as the nav, dock and panels */
+  background: var(--glass-fill, rgba(12, 14, 18, 0.62)); -webkit-backdrop-filter: blur(14px) saturate(1.25); backdrop-filter: blur(14px) saturate(1.25); border-radius: 14px;
+  box-shadow: inset 0 1px 1px var(--glass-rim, transparent), inset 0 0 0 1px var(--glass-edge, transparent), var(--glass-shadow, none);
+  font: 13px/1.4 var(--sans, system-ui, sans-serif); opacity: 0; transition: opacity 200ms linear; pointer-events: none; }
+.walk-badge.is-on { opacity: 1; }
+.walk-badge p { margin: 0; }
+.walk-badge-home { font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.78); }
+.walk-badge-type { font: 400 20px/1.25 var(--serif, Georgia, serif); margin: 2px 0 4px !important; }
+.walk-badge-title { font-size: 13.5px; color: rgba(255, 255, 255, 0.92); }
+.walk-badge-area { font-size: 12.5px; color: rgba(255, 255, 255, 0.72); }
+@media (prefers-reduced-motion: reduce) { .walk-badge { transition: none; } .walk-bridge-veil { animation-duration: 200ms; } }
+
+/* P8-J2/J3: the chapter rail of a multi-beat journey. A quiet bar at the foot of the stage, above the shell's progress line: the current
+   chapter in the serif, "n of N" in tabular numerals, Back and Next beside it, and a thin brass line with one 44 px tick per chapter.
+   One label at a time: the hovered or focused tick shows its label. A soft bottom scrim (a plain gradient, no blur) keeps the label readable
+   on the brightest frames. Phones: the ticks form a 5 x 2 grid and Back is a short "Back"; Next wraps, never truncated. */
+.walk-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 280px; z-index: 2; pointer-events: none;
+  background: linear-gradient(to top, rgba(12, 14, 18, 0.8) 0%, rgba(12, 14, 18, 0.6) 42%, rgba(12, 14, 18, 0) 100%); }
+.walk-rail { position: absolute; left: 24px; right: 24px; bottom: 80px; z-index: 3; max-width: 760px; color: var(--paper, #f4f1ea);
+  font-family: var(--sans, system-ui, sans-serif); pointer-events: none; }
+.walk-rail-top { display: flex; align-items: center; gap: 12px; pointer-events: none; }
+.walk-rail-top .walk-btn { pointer-events: auto; }
+.walk-rail-step { flex: 0 0 auto; max-width: 30%; white-space: normal; text-align: center; line-height: 1.25; }
+.walk-step-short { display: none; }
+.walk-rail-now { flex: 1 1 auto; min-width: 0; margin: 0; text-align: center; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+.walk-rail-label { display: block; font-family: var(--serif, Georgia, serif); font-size: 22px; line-height: 1.2; letter-spacing: 0.005em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.walk-rail-count { display: block; font-size: 12px; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; opacity: 0.9; }
+.walk-rail-line { position: relative; height: 44px; margin-top: 4px; }
+.walk-rail-rule { position: absolute; left: 0; right: 0; top: 50%; height: 1px; margin-top: -0.5px; background: rgba(244, 241, 234, 0.3); }
+.walk-rail-fill { position: absolute; left: 0; top: 50%; height: 2px; margin-top: -1px; background: var(--brass, #b8956a); }
+.walk-tick { position: absolute; top: 0; width: 44px; height: 44px; margin-left: -22px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; pointer-events: auto; }
+.walk-tick:focus-visible { outline: 2px solid var(--glass-tone, #9cc); outline-offset: 2px; border-radius: 4px; }
+.walk-tick-mark { position: absolute; left: 50%; top: 50%; width: 1px; height: 9px; margin: -4.5px 0 0 -0.5px; background: rgba(244, 241, 234, 0.75); }
+.walk-tick[aria-current="step"] .walk-tick-mark { width: 2px; height: 15px; margin: -7.5px 0 0 -1px; background: var(--brass, #b8956a); }
+/* the one visible label: above its own tick, inside the viewport (the first and last tick align to their inner edge) */
+.walk-tick-bubble { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); margin-bottom: 4px; padding: 5px 9px; border-radius: 6px; white-space: nowrap;
+  font-size: 13px; line-height: 1.3; color: var(--paper, #f4f1ea); background: rgba(18, 20, 24, 0.82); pointer-events: none; }
+.walk-tick-bubble.is-start { left: 0; transform: none; }
+.walk-tick-bubble.is-end { left: auto; right: 0; transform: none; }
+@media (max-width: 700px) {
+  .walk-rail { left: 12px; right: 12px; bottom: 64px; }
+  .walk-scrim { height: 320px; }
+  .walk-rail-label { font-size: 18px; white-space: normal; }
+  .walk-rail-top { gap: 8px; }
+  .walk-rail-step { max-width: 36%; font-size: 13px; }
+  .walk-step-long { display: none; }
+  .walk-step-short { display: inline; }
+  .walk-rail-back { min-width: 44px; }
+  .walk-rail-line { height: auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin-top: 6px; }
+  .walk-rail-rule, .walk-rail-fill { display: none; }
+  .walk-tick { position: relative; left: auto !important; width: auto; height: 44px; margin-left: 0; }
+  .walk-tick-bubble { bottom: 100%; }
+  .walk-tick-bubble.is-start { left: 50%; transform: translateX(-50%); }
+  .walk-tick-bubble.is-end { right: auto; left: 50%; transform: translateX(-50%); }
+  .walk-tick-mark { top: auto; bottom: 4px; height: 12px; margin: 0 0 0 -0.5px; }
+  .walk-tick[aria-current="step"] .walk-tick-mark { height: 14px; margin: 0 0 0 -1px; }
+}
+/* the context bar (shared chrome) with the walkthrough's exit: the room crumb shrinks with an ellipsis and never runs under "Back to the plan" */
+.ctx:has(.ctx-exit) .ctx-crumbs { flex-wrap: nowrap; min-width: 0; overflow: hidden; }
+.ctx:has(.ctx-exit) .ctx-crumbs li { min-width: 0; }
+.ctx:has(.ctx-exit) .ctx-crumb { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 38vw; min-width: 0; }
+.ctx:has(.ctx-exit) .ctx-exit { flex: 0 0 auto; }
+/* P8-J4: the caption slot of the journey rail: one quiet line in the design system's voice under the chapter title. The line is always
+   reserved (min-height), so the rail does not move when a still walk starts or ends. Never a spinner. */
+.walk-slot-note { margin: 2px 0 0; min-height: 1.4em; font-size: 13px; line-height: 1.4; text-align: center; color: var(--paper-2, #e4dfd2); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); pointer-events: none; }
+/* developer note (?p7metrics=1 only): top-left, away from the rail */
+.walk-notice-debug { position: absolute; top: 128px; left: 12px; z-index: 6; max-width: min(460px, calc(100% - 24px)); margin: 0; padding: 6px 8px; border-radius: 8px;
+  background: rgba(0, 0, 0, 0.72); color: #fff; font: 12px/1.4 system-ui, sans-serif; pointer-events: none; }

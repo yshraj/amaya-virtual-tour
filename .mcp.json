@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "blender": {
+      "type": "stdio",
+      "command": "/Users/yashdarji/.local/bin/uvx",
+      "args": [
+        "mcp-for-blender==2.3.1"
+      ],
+      "env": {
+        "DISABLE_TELEMETRY": "true",
+        "BLENDER_MCP_DISABLE_TELEMETRY": "true",
+        "MCP_DISABLE_TELEMETRY": "true"
+      }
+    },
+    "sketchfab": {
+      "type": "stdio",
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "SKETCHFAB_API_KEY=\"$(/usr/bin/security find-generic-password -s sketchfab-mcp-api-key -w)\" exec npx -y sketchfab-mcp-server@1.0.10"
+      ],
+      "env": {}
+    }
+  }
+}

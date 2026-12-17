@@ -1,0 +1,76 @@
+/* Compare homes (S4) and the Find a home extensions (S3). Reuses the drawing-set tokens; no glow, no red or green. */
+
+/* ---- Find a home: the floor-and-above select, the compare button on a row ---- */
+.hf-select { min-height: 36px; padding: 0 28px 0 11px; border: 0; border-radius: 2px; background-color: rgba(236, 230, 219, 0.06); color: var(--paper-2); font: 400 14px/1 var(--sans); cursor: pointer; }
+.hf-select:hover { background-color: rgba(236, 230, 219, 0.16); color: var(--paper); }
+.hf-select option { background: var(--ink-2, #14181f); color: var(--paper); }
+.hf-group.hf-inline { display: flex; align-items: center; gap: 14px; }
+/* P1 fix FAH-04: Remove brass from "Add to compare" - brass is reserved for Enquire only */
+.cmpx-add { border: 0; background: none; color: var(--paper-2); font: 400 12.5px/1 var(--sans); letter-spacing: 0.03em; cursor: pointer; padding: 8px 4px; min-height: 32px; text-underline-offset: 3px; }
+.cmpx-add:hover { text-decoration: underline; color: var(--paper); }
+.cmpx-add[aria-pressed="true"] { color: var(--paper-2); }
+.cmpx-add.hf-add { display: block; margin: -4px 0 6px 14px; padding: 6px 2px; }
+.cmpx-card { margin: 6px 0 2px; }
+@media (pointer: coarse) { .cmpx-add { min-height: 44px; } }
+
+/* ---- the tray ---- */
+.cmpx-tray { margin: 14px 0 10px; padding: 12px 0 4px; border-top: 1px solid var(--rule, var(--line)); display: grid; gap: 8px; }
+.cmpx-tray-h { margin: 0; font-size: 13px; color: var(--paper-2); letter-spacing: 0.04em; }
+.cmpx-chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.cmpx-chip { display: inline-flex; align-items: center; gap: 2px; padding: 0 2px 0 10px; min-height: 32px; border: 1px solid var(--line); border-radius: 2px; font: 400 14px/1 var(--sans); color: var(--paper); }
+.cmpx-x { border: 0; background: none; color: var(--paper-2); font-size: 18px; line-height: 1; min-width: 32px; min-height: 32px; cursor: pointer; }
+.cmpx-x:hover { color: var(--paper); }
+.cmpx-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.cmpx-actions .btn[disabled] { opacity: 0.45; cursor: default; }
+.cmpx-hint, .cmpx-notice { margin: 0; font-size: 13px; color: var(--paper-2); }
+.cmpx-notice:empty { display: none; }
+
+/* ---- the sheet ---- */
+.dialog.dialog-compare { max-width: min(1180px, 96vw); width: min(1180px, 96vw); max-height: 92vh; max-height: 92dvh; padding: 24px 28px; background: rgba(12, 19, 31, 0.95); }
+.cmpx-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 6px; }
+.cmpx-head h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 28px; }
+.cmpx-summary { margin: 0 0 16px; font-size: 15px; color: var(--paper); }
+.cmpx-scroll { overflow-x: auto; }
+.cmpx-table { width: 100%; border-collapse: collapse; font-size: 14px; table-layout: fixed; min-width: 560px; }
+.cmpx-table th, .cmpx-table td { text-align: left; padding: 10px 14px 10px 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+.cmpx-table thead th { font-family: var(--serif); font-weight: 400; font-size: 21px; color: var(--paper); }
+.cmpx-table thead th small { display: block; font: 400 12.5px/1.4 var(--sans); color: var(--paper-2); margin-top: 2px; }
+.cmpx-table tbody th[scope="row"] { width: 22%; font-weight: 400; color: var(--paper-2); }
+.cmpx-names td:first-child, .cmpx-plans td:first-child { width: 22%; }
+.cmpx-north { color: var(--mute); font-size: 12px; }
+.cmpx-north svg { display: block; margin-bottom: 4px; }
+.cmpx-north line, .cmpx-north path { stroke: var(--paper-2); fill: var(--paper-2); stroke-width: 1; }
+.cmpx-north text { fill: var(--paper-2); font: 400 9px var(--sans); }
+.cmpx-plans td { vertical-align: top; }
+.cmpx-fig { margin: 0 0 8px; }
+.cmpx-fig svg { width: 100%; height: auto; display: block; }
+.cmpx-fig figcaption { font-size: 12px; color: var(--mute); margin-top: 2px; }
+.cmpx-none { margin: 0; color: var(--mute); font-size: 14px; }
+/* differences: heavier weight and a small brass marker; sameness is quiet */
+.cmpx-row.is-diff th[scope="row"] { color: var(--paper); font-weight: 600; position: relative; padding-left: 16px; }
+.cmpx-row.is-diff td { color: var(--paper); font-weight: 600; }
+.cmpx-mark { position: absolute; left: 0; top: 17px; width: 8px; height: 8px; background: var(--brass); transform: rotate(45deg); }
+.cmpx-samehead th { padding-top: 22px; font: 400 12.5px/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--mute); border-bottom: 0; }
+.cmpx-row.is-same th, .cmpx-row.is-same td { color: var(--mute); font-weight: 400; }
+.cmpx-samenote { display: block; margin-top: 3px; font-size: 12.5px; }
+.cmpx-foot { margin: 16px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--mute); max-width: 80ch; }
+@media (max-width: 760px) { .dialog.dialog-compare { padding: 18px 14px; } .cmpx-head h2 { font-size: 22px; } }
+
+/* Pass 3: Find a home at desktop sizes. The five filter groups used to stack label over options and left one result card above the fold at 1440 x 900.
+   Each group now reads on one line (label left, options right, the same layout the phone already uses), buttons are 30 px, and the results start about 170 px higher. */
+@media (min-width: 761px) {
+  .hf .hf-filters { gap: 4px; margin: 2px 0 4px; }
+  .hf .hf-group:not(.hf-inline) { grid-template-columns: 56px 1fr; align-items: start; gap: 8px; }
+  .hf .hf-group-label { font-size: 12.5px; padding-top: 8px; }
+  .hf .hf-opt { min-height: 30px; padding: 0 9px; font-size: 13.5px; }
+  .hf .hf-select { min-height: 30px; font-size: 13.5px; }
+  .hf .hf-group.hf-inline { gap: 8px; }
+  .hf .hf-count { margin: 10px 0 4px; }
+  .hf .hf-towers { margin: 0 0 6px; }
+}
+/* a wider pane at desktop widths so Home and Side fit one line each and several homes show without scrolling */
+@media (min-width: 1100px) {
+  .app .panel:has(.hf) { width: 440px; }
+  .hf .hf-group:not(.hf-inline) { grid-template-columns: 52px 1fr; }
+  .hf .hf-opt { padding: 0 8px; font-size: 13px; }
+}

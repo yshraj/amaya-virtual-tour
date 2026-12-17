@@ -1,0 +1,18 @@
+/* AMAYA styles: the partials below are imported in the original cascade order (base, then each section). Keep this order. */
+@import "../styles/base.css";
+@import "../styles/location.css";
+@import "../styles/experience.css";
+@import "../styles/panel.css";
+@import "../styles/plan.css";
+@import "../styles/outlook.css";
+@import "../styles/presenter.css";
+@import "../styles/tour.css";
+@import "../styles/overlays.css";
+@import "../styles/tod.css";
+@import "../styles/story.css";
+@import "../styles/plan-compare.css";
+@import "../styles/compare.css";
+@import "../styles/typography.css";
+@import "../styles/system.css";
+@import "../styles/glass.css";
+@import "../styles/safe-area.css";

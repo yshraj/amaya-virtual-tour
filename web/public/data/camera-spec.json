@@ -1,0 +1,750 @@
+{
+  "$comment": "P7-A2 camera-transition spec (amaya.camera-transition/1). One file read by the web planner (web/src/lib/camera-spec) and by the offline generator (visual-test/phase7/camera/generate_paths.py). Describes TODAY's clip graph exactly (status shipped), plus data-only edges that are not in the app yet (to-render, disabled). Units: metres, seconds, degrees. Edge frame counts are the path frame counts (the frames the generator writes); the decoded clip on disk can be one frame longer for fly and pull-up clips (see docs/amaya-exec-p7/A2/EXECUTION_LOG_A2.md, 72 vs 73). Perceptual length L is degrees of azimuth-equivalent (docs/amaya-interior-rethink/09 section 5.2).",
+  "schema": "amaya.camera-transition/1",
+  "fps": 24,
+  "site": {
+    "centroid": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "towerOffsetsY": {
+      "A": -56.1,
+      "B": 0.0,
+      "C": 56.1
+    },
+    "towerTopM": 121.0,
+    "towerTopBasis": "ESTIMATED: ground_floor_h 7.5 m (ESTIMATED, provisional) + 30 levels x f2f 3.445 m (MEASURED) + crown_top_above_L31 10.1 m (MEASURED); visual-test/model_v3/spec/amaya_spec.json",
+    "clearanceMarginM": 2.0
+  },
+  "tokens": {
+    "clipInOut": {
+      "css": [
+        0.65,
+        0,
+        0.35,
+        1
+      ],
+      "baked": "easeInOutCubic",
+      "note": "09b names the CSS bezier; the shipped clips are baked with the exact cubic in-out (orbit_path.ease, transitions.ease). The player sets rate only; no second ease on a clip."
+    },
+    "inOutSoft": {
+      "css": [
+        0.333,
+        0,
+        0.667,
+        1
+      ],
+      "note": "exact smoothstep weight (09b section 1)"
+    },
+    "brakeLinear": {
+      "kind": "linear",
+      "note": "09b brakeLinear: velocity ramp to 0, no overshoot"
+    },
+    "reverseAccel": {
+      "css": [
+        0.45,
+        0,
+        0.55,
+        1
+      ]
+    },
+    "timingMs": {
+      "label": 300,
+      "cue": 250,
+      "skip": 2000,
+      "clipFallback": 6000,
+      "dissolveFallback": 400,
+      "brake": 350,
+      "mapFade": 320,
+      "preloadSettled": 900
+    },
+    "timingNote": "label 300 and skip 2000 and clipFallback 6000 are 09b G1 values. cue 250, brake 350, dissolveFallback 400 and mapFade 320 are the values in the shipped moveEngine (cue and brake are code constants; 09b P10 says brake 400 ms, not adopted)."
+  },
+  "orientations": {
+    "L": {
+      "aspect": "16:9",
+      "outRes": [
+        1280,
+        720
+      ],
+      "stops": [
+        "H1d",
+        "OL1",
+        "OL2",
+        "OL3"
+      ]
+    },
+    "P": {
+      "aspect": "9:19.5",
+      "outRes": [
+        540,
+        1170
+      ],
+      "stops": [
+        "PH2",
+        "OP1",
+        "OP2",
+        "OP3"
+      ]
+    }
+  },
+  "motionStyles": {
+    "turn": {
+      "path": "ring",
+      "frames": 62,
+      "ease": "clipInOut",
+      "note": "ring turn between two adjacent sides; baked clip, both ways encoded"
+    },
+    "spoke": {
+      "path": "fly",
+      "frames": 60,
+      "ease": "clipInOut",
+      "note": "hub side to gallery view (fly)"
+    },
+    "rise": {
+      "path": "fly-rise",
+      "frames": 72,
+      "ease": "clipInOut",
+      "zEase": "pow1.25",
+      "note": "hub side to TOP (transitions.rise)"
+    },
+    "pullup": {
+      "path": "fly-up",
+      "frames": 84,
+      "ease": "clipInOut",
+      "note": "side to Location (transitions.rise to SKY)"
+    },
+    "topsky": {
+      "path": "vertical",
+      "frames": 67,
+      "ease": "clipInOut",
+      "note": "TOP to Location, one vertical move (paths_vertical/vert_*_topsky.json); no mp4 on disk"
+    },
+    "turn-retime": {
+      "path": "ring",
+      "frames": 62,
+      "ease": "matched-tangent",
+      "cruiseDegPerSec": 34.84,
+      "note": "P7-A2 proposal: the same ring leg with a cruise speed at both stops. Slope at each stop = cruiseDegPerSec x T / span (generator: cruise_m), so 70 and 110 degree legs carry the same speed in and out. The middle slows to 0.86 (70 deg leg) of the mean; the ends carry 1.29. Measured in the dry run."
+    },
+    "spoke-gc": {
+      "path": "sweep-sphere (not a great circle)",
+      "frames": 72,
+      "ease": "matched-tangent",
+      "cruiseDegPerSec": 34.84,
+      "headingM0": 1.0,
+      "altitudeEase": "smoothstep^1.25",
+      "lensEase": "log-lerp",
+      "note": "P7-A2 proposal: OL side to TOP over the towers. Polar angle from the zenith and the azimuth both follow S(t) (Hermite, slope headingM0 at the side, rest at TOP); the azimuth turns by the heading change the spoke must make (yaw = centroid heading), so the look target stays on the tower centroid and the view meets the TOP heading at the zenith. DEVIATION from the brief's great circle: a great circle keeps the azimuth fixed, so the heading must turn at the zenith (strict reference in the report: towers leave the frame). Owner decision.",
+      "lookTarget": "centroid (0,0,55), research 03 s.4",
+      "azimuthSweep": true
+    }
+  },
+  "clipNaming": {
+    "template": "/media/{folder}/{clip}_{dir}.mp4",
+    "dirFwd": "fwd",
+    "dirRev": "rev",
+    "folders": {
+      "orbit": "orbit",
+      "fly": "fly"
+    },
+    "note": "reverse of a clip is the same file name with fwd and rev swapped (reverseClip)"
+  },
+  "nodes": [
+    {
+      "id": "H1d",
+      "set": "L",
+      "kind": "side",
+      "stop": 0,
+      "camera": "H1d"
+    },
+    {
+      "id": "OL1",
+      "set": "L",
+      "kind": "side",
+      "stop": 1,
+      "camera": "OL1"
+    },
+    {
+      "id": "OL2",
+      "set": "L",
+      "kind": "side",
+      "stop": 2,
+      "camera": "OL2"
+    },
+    {
+      "id": "OL3",
+      "set": "L",
+      "kind": "side",
+      "stop": 3,
+      "camera": "OL3"
+    },
+    {
+      "id": "SGHWY",
+      "set": "L",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "SGHWY"
+    },
+    {
+      "id": "BALC",
+      "set": "L",
+      "kind": "gallery",
+      "hub": 0,
+      "camera": "BALC"
+    },
+    {
+      "id": "LOOKUP",
+      "set": "L",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "LOOKUP"
+    },
+    {
+      "id": "NBHD",
+      "set": "L",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "NBHD"
+    },
+    {
+      "id": "TOP",
+      "set": "L",
+      "kind": "gallery",
+      "hub": 0,
+      "camera": "TOP"
+    },
+    {
+      "id": "PH2",
+      "set": "P",
+      "kind": "side",
+      "stop": 0,
+      "camera": "PH2"
+    },
+    {
+      "id": "OP1",
+      "set": "P",
+      "kind": "side",
+      "stop": 1,
+      "camera": "OP1"
+    },
+    {
+      "id": "OP2",
+      "set": "P",
+      "kind": "side",
+      "stop": 2,
+      "camera": "OP2"
+    },
+    {
+      "id": "OP3",
+      "set": "P",
+      "kind": "side",
+      "stop": 3,
+      "camera": "OP3"
+    },
+    {
+      "id": "SGHWY_P",
+      "set": "P",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "SGHWY_P"
+    },
+    {
+      "id": "BALC_P",
+      "set": "P",
+      "kind": "gallery",
+      "hub": 0,
+      "camera": "BALC_P"
+    },
+    {
+      "id": "LOOKUP_P",
+      "set": "P",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "LOOKUP_P"
+    },
+    {
+      "id": "NBHD_P",
+      "set": "P",
+      "kind": "gallery",
+      "hub": 3,
+      "camera": "NBHD_P"
+    },
+    {
+      "id": "TOP_P",
+      "set": "P",
+      "kind": "gallery",
+      "hub": 0,
+      "camera": "TOP_P"
+    },
+    {
+      "id": "location",
+      "set": "*",
+      "kind": "sky",
+      "camera": "SKY"
+    }
+  ],
+  "edges": [
+    {
+      "key": "L:turn:0",
+      "set": "L",
+      "kind": "turn",
+      "a": "H1d",
+      "b": "OL1",
+      "stop": 0,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "L0",
+      "frames": 62,
+      "L": 70,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "L:turn:1",
+      "set": "L",
+      "kind": "turn",
+      "a": "OL1",
+      "b": "OL2",
+      "stop": 1,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "L1",
+      "frames": 62,
+      "L": 110,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "L:turn:2",
+      "set": "L",
+      "kind": "turn",
+      "a": "OL2",
+      "b": "OL3",
+      "stop": 2,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "L2",
+      "frames": 62,
+      "L": 110,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "L:turn:3",
+      "set": "L",
+      "kind": "turn",
+      "a": "OL3",
+      "b": "H1d",
+      "stop": 3,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "L3",
+      "frames": 62,
+      "L": 70,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "L:spur:SGHWY",
+      "set": "L",
+      "kind": "spur",
+      "a": "OL3",
+      "b": "SGHWY",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "L_SGHWY",
+      "frames": 60,
+      "L": 130.98,
+      "status": "shipped"
+    },
+    {
+      "key": "L:spur:BALC",
+      "set": "L",
+      "kind": "spur",
+      "a": "H1d",
+      "b": "BALC",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "L_BALC",
+      "frames": 60,
+      "L": 125.63,
+      "status": "shipped"
+    },
+    {
+      "key": "L:spur:LOOKUP",
+      "set": "L",
+      "kind": "spur",
+      "a": "OL3",
+      "b": "LOOKUP",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "L_LOOKUP",
+      "frames": 60,
+      "L": 174.75,
+      "status": "shipped"
+    },
+    {
+      "key": "L:spur:NBHD",
+      "set": "L",
+      "kind": "spur",
+      "a": "OL3",
+      "b": "NBHD",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "L_NBHD",
+      "frames": 60,
+      "L": 89.76,
+      "status": "shipped"
+    },
+    {
+      "key": "L:spur:TOP",
+      "set": "L",
+      "kind": "spur",
+      "a": "H1d",
+      "b": "TOP",
+      "motion": "rise",
+      "dir": "fly",
+      "clip": "L_TOP",
+      "frames": 72,
+      "L": 341.91,
+      "status": "shipped"
+    },
+    {
+      "key": "L:pullup:0",
+      "set": "L",
+      "kind": "pullup",
+      "a": "H1d",
+      "b": "location",
+      "stop": 0,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "L_loc0",
+      "frames": 84,
+      "L": 476.96,
+      "status": "shipped"
+    },
+    {
+      "key": "L:pullup:1",
+      "set": "L",
+      "kind": "pullup",
+      "a": "OL1",
+      "b": "location",
+      "stop": 1,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "L_loc1",
+      "frames": 84,
+      "L": 430.45,
+      "status": "shipped"
+    },
+    {
+      "key": "L:pullup:2",
+      "set": "L",
+      "kind": "pullup",
+      "a": "OL2",
+      "b": "location",
+      "stop": 2,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "L_loc2",
+      "frames": 84,
+      "L": 445.33,
+      "status": "shipped"
+    },
+    {
+      "key": "L:pullup:3",
+      "set": "L",
+      "kind": "pullup",
+      "a": "OL3",
+      "b": "location",
+      "stop": 3,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "L_loc3",
+      "frames": 84,
+      "L": 430.45,
+      "status": "shipped"
+    },
+    {
+      "key": "L:topsky",
+      "set": "L",
+      "kind": "topsky",
+      "a": "TOP",
+      "b": "location",
+      "motion": "topsky",
+      "dir": "fly",
+      "clip": "L_topsky",
+      "frames": 67,
+      "L": 142.5,
+      "status": "disabled",
+      "reason": "available: false in the shipped planner (EXTRA_EDGES); no mp4 on disk; path data in paths_vertical/vert_L_topsky.json"
+    },
+    {
+      "key": "L:top-spoke:OL1",
+      "set": "L",
+      "kind": "spoke-new",
+      "a": "OL1",
+      "b": "TOP",
+      "motion": "spoke-gc",
+      "dir": "fly",
+      "clip": "L_OL1_TOP_p7",
+      "frames": 72,
+      "L": 372.71,
+      "status": "to-render",
+      "reason": "P7-A2 proposal: removes the 5.58 s detour through H1d; L filled by the generator dry run"
+    },
+    {
+      "key": "L:top-spoke:OL2",
+      "set": "L",
+      "kind": "spoke-new",
+      "a": "OL2",
+      "b": "TOP",
+      "motion": "spoke-gc",
+      "dir": "fly",
+      "clip": "L_OL2_TOP_p7",
+      "frames": 72,
+      "L": 368.12,
+      "status": "to-render",
+      "reason": "P7-A2 proposal: removes the 8.17 s route OL2 > OL3 > H1d > TOP; L filled by the generator dry run"
+    },
+    {
+      "key": "L:top-spoke:OL3",
+      "set": "L",
+      "kind": "spoke-new",
+      "a": "OL3",
+      "b": "TOP",
+      "motion": "spoke-gc",
+      "dir": "fly",
+      "clip": "L_OL3_TOP_p7",
+      "frames": 72,
+      "L": 331.37,
+      "status": "to-render",
+      "reason": "P7-A2 proposal: removes the 5.58 s detour through H1d; L filled by the generator dry run"
+    },
+    {
+      "key": "L:turn-retime:0",
+      "set": "L",
+      "kind": "turn-retime",
+      "a": "H1d",
+      "b": "OL1",
+      "stop": 0,
+      "motion": "turn-retime",
+      "dir": "orbit",
+      "clip": "L0_p7",
+      "frames": 62,
+      "L": 70.0,
+      "ring": true,
+      "status": "to-render",
+      "replaces": "L:turn:0",
+      "reason": "P7-A2 proposal: same ring leg with cruise speed at both stops (HOLD-2 on the rest of the ring)"
+    },
+    {
+      "key": "P:turn:0",
+      "set": "P",
+      "kind": "turn",
+      "a": "PH2",
+      "b": "OP1",
+      "stop": 0,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "P0",
+      "frames": 62,
+      "L": 70,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "P:turn:1",
+      "set": "P",
+      "kind": "turn",
+      "a": "OP1",
+      "b": "OP2",
+      "stop": 1,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "P1",
+      "frames": 62,
+      "L": 110,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "P:turn:2",
+      "set": "P",
+      "kind": "turn",
+      "a": "OP2",
+      "b": "OP3",
+      "stop": 2,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "P2",
+      "frames": 62,
+      "L": 110,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "P:turn:3",
+      "set": "P",
+      "kind": "turn",
+      "a": "OP3",
+      "b": "PH2",
+      "stop": 3,
+      "motion": "turn",
+      "dir": "orbit",
+      "clip": "P3",
+      "frames": 62,
+      "L": 70,
+      "ring": true,
+      "status": "shipped"
+    },
+    {
+      "key": "P:spur:SGHWY_P",
+      "set": "P",
+      "kind": "spur",
+      "a": "OP3",
+      "b": "SGHWY_P",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "P_SGHWY_P",
+      "frames": 60,
+      "L": 139.89,
+      "status": "shipped"
+    },
+    {
+      "key": "P:spur:BALC_P",
+      "set": "P",
+      "kind": "spur",
+      "a": "PH2",
+      "b": "BALC_P",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "P_BALC_P",
+      "frames": 60,
+      "L": 131.28,
+      "status": "shipped"
+    },
+    {
+      "key": "P:spur:LOOKUP_P",
+      "set": "P",
+      "kind": "spur",
+      "a": "OP3",
+      "b": "LOOKUP_P",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "P_LOOKUP_P",
+      "frames": 60,
+      "L": 175.28,
+      "status": "shipped"
+    },
+    {
+      "key": "P:spur:NBHD_P",
+      "set": "P",
+      "kind": "spur",
+      "a": "OP3",
+      "b": "NBHD_P",
+      "motion": "spoke",
+      "dir": "fly",
+      "clip": "P_NBHD_P",
+      "frames": 60,
+      "L": 91.1,
+      "status": "shipped"
+    },
+    {
+      "key": "P:spur:TOP_P",
+      "set": "P",
+      "kind": "spur",
+      "a": "PH2",
+      "b": "TOP_P",
+      "motion": "rise",
+      "dir": "fly",
+      "clip": "P_TOP_P",
+      "frames": 72,
+      "L": 311.72,
+      "status": "shipped"
+    },
+    {
+      "key": "P:pullup:0",
+      "set": "P",
+      "kind": "pullup",
+      "a": "PH2",
+      "b": "location",
+      "stop": 0,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "P_loc0",
+      "frames": 84,
+      "L": 440.38,
+      "status": "shipped"
+    },
+    {
+      "key": "P:pullup:1",
+      "set": "P",
+      "kind": "pullup",
+      "a": "OP1",
+      "b": "location",
+      "stop": 1,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "P_loc1",
+      "frames": 84,
+      "L": 430.46,
+      "status": "shipped"
+    },
+    {
+      "key": "P:pullup:2",
+      "set": "P",
+      "kind": "pullup",
+      "a": "OP2",
+      "b": "location",
+      "stop": 2,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "P_loc2",
+      "frames": 84,
+      "L": 445.46,
+      "status": "shipped"
+    },
+    {
+      "key": "P:pullup:3",
+      "set": "P",
+      "kind": "pullup",
+      "a": "OP3",
+      "b": "location",
+      "stop": 3,
+      "motion": "pullup",
+      "dir": "fly",
+      "clip": "P_loc3",
+      "frames": 84,
+      "L": 430.46,
+      "status": "shipped"
+    },
+    {
+      "key": "P:topsky",
+      "set": "P",
+      "kind": "topsky",
+      "a": "TOP_P",
+      "b": "location",
+      "motion": "topsky",
+      "dir": "fly",
+      "clip": "P_topsky",
+      "frames": 67,
+      "L": 142.9,
+      "status": "disabled",
+      "reason": "available: false in the shipped planner (EXTRA_EDGES); no mp4 on disk; path data in paths_vertical/vert_P_topsky.json"
+    }
+  ],
+  "defaults": {
+    "flySeconds": 2.6,
+    "flyL": 90,
+    "pullupSeconds": 3.6,
+    "ringL": 90,
+    "note": "legacy fallbacks of planner.buildEdges for a view with no clip record (kept so that synthetic test views behave as before)"
+  },
+  "validation": {
+    "shippedClipsOnDisk": "web/public/media/{orbit,fly}",
+    "note": "checked in web/tests/unit/p7/camera-spec.test.ts"
+  }
+}

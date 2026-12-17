@@ -1,0 +1,41 @@
+/*
+ * P7-C1 minimal shell (edge rail, docs/amaya-phase7-research/06_MINIMAL_UI_REDESIGN.md). Every rule is scoped to a p7 class, so the
+ * shell is inert without ?p7ui. Colours are the drawing-set tokens from base.css (ink, paper, brass, mute, line).
+ */
+.topbar.p7-shell { justify-content: space-between; align-items: flex-start; padding: 14px 20px; }
+.p7-shell .ctx { display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px; min-width: 0; }
+.p7-ctx-back { min-height: 44px; min-width: 44px; padding: 0 8px; background: none; border: 0; color: var(--brass-hi); font: 500 14px/1.2 var(--sans); cursor: pointer; }
+.p7-ctx-trail { margin: 0; color: var(--paper); font: 400 14px/1.3 var(--sans); opacity: 0.85; }
+.p7-ctx-sep { color: var(--mute); margin: 0 6px; }
+.p7-ctx-phone { font-size: 15px; }
+
+.p7-menu-btn { min-height: 44px; min-width: 44px; padding: 0 16px; background: rgba(21, 23, 27, 0.72); color: var(--paper); border: 1px solid var(--line); font: 500 14px/1 var(--sans); cursor: pointer; }
+.p7-menu-btn[aria-expanded="true"] { border-color: var(--brass); color: var(--brass-hi); }
+.p7-shell button:focus-visible, .p7-menu button:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 3px; }
+
+.p7-menu { position: absolute; right: 20px; top: 62px; z-index: 6; width: min(360px, calc(100vw - 32px)); max-height: calc(100dvh - 120px); overflow-y: auto;
+  padding: 14px 16px 18px; background: var(--ink); border: 1px solid var(--line); }
+.p7-menu-section + .p7-menu-section { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+.p7-menu-h { margin: 0 0 4px; font: 500 12px/1.3 var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--mute); }
+.p7-menu-group { display: grid; }
+.p7-menu button { display: block; width: 100%; min-height: 44px; padding: 10px 8px; text-align: left; background: none; border: 0; color: var(--paper); font: 400 16px/1.3 var(--serif); cursor: pointer; }
+.p7-menu button[aria-pressed="true"] { color: var(--brass-hi); }
+.p7-menu button:hover { color: var(--brass-hi); }
+.p7-menu-note { margin: 0; padding: 6px 8px; color: var(--mute); font: 400 14px/1.4 var(--sans); }
+
+.p7-progress { position: absolute; left: 0; right: 0; bottom: 0; z-index: 30; padding: 0 20px 16px; pointer-events: none; }
+.p7-progress-bar { list-style: none; display: flex; gap: 4px; margin: 0 0 8px; padding: 0; }
+.p7-seg { flex: 1; height: 3px; background: rgba(236, 230, 219, 0.25); transition: background-color 200ms ease-out; }
+.p7-seg.is-past { background: rgba(236, 230, 219, 0.6); }
+.p7-seg.is-current { background: var(--brass); }
+.p7-progress-room { margin: 0; font: 400 24px/1.2 var(--serif); color: var(--paper); text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55); }
+
+@media (max-width: 720px) {
+  .topbar.p7-shell { padding: 12px 16px; }
+  .p7-menu { right: 16px; top: 58px; }
+  .p7-progress { padding: 0 16px 14px; }
+  .p7-progress-room { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p7-seg { transition: none; }
+}

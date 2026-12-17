@@ -1,0 +1,393 @@
+{
+ "version": 3,
+ "home": "simplex",
+ "id": "simplex",
+ "status": "BUILT 2026-12-02 by visual-test/phase7/walk/build_walk.py: journey, segments and pose frames regenerated from the tour (planned stop looks, overrides with reasons) and the pose tables; walk clips were rendered and encoded afterwards (2026-12-03, written into the segments by encode_walks.py; files under media/tour2/simplex/walk). Stair clips: none.",
+ "fps": 24,
+ "eye_m": 1.5,
+ "speed_mps": {
+  "room": 1.0,
+  "door": 0.8
+ },
+ "turn_max_dps": 45,
+ "journey": {
+  "id": "simplex",
+  "order_note": "Arrival court, entry vestibule, living and dining, dining, kitchen; then bedroom 3, bedroom 1 and bedroom 2; toilet 2; the balcony closes the tour. Owner decision 2026-12-02: impressive arrival, reveal the main living spaces, then the bedrooms and bathroom; the balcony closes the tour.",
+  "chapters": [
+   {
+    "id": "arrival",
+    "label": "Arrival court",
+    "room": "arrival-court",
+    "beats": [
+     {
+      "kind": "stop",
+      "node": "S0",
+      "look_lon": -90.0,
+      "dwell_s": 3.0
+     }
+    ]
+   },
+   {
+    "id": "vestibule",
+    "label": "Entry vestibule",
+    "room": "vestibule",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S0-S1"
+     },
+     {
+      "kind": "stop",
+      "node": "S1",
+      "look_lon": 1.4,
+      "dwell_s": 2.5
+     }
+    ]
+   },
+   {
+    "id": "living",
+    "label": "Living and dining",
+    "room": "living-dining",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S1-S3"
+     },
+     {
+      "kind": "stop",
+      "node": "S3",
+      "look_lon": 121.1,
+      "dwell_s": 4.0,
+      "look_override": {
+       "tour_look": 166.6,
+       "reason": "tour look 166.6 looks back through the vestibule arch; the seating group (coffee table, sofa a, TV wall) is at 121.1, clear (c0 4.6 m)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "dining",
+    "label": "Dining",
+    "room": "living-dining",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S3-S4"
+     },
+     {
+      "kind": "stop",
+      "node": "S4",
+      "look_lon": -170.0,
+      "dwell_s": 2.5,
+      "title": "Dining",
+      "look_override": {
+       "tour_look": 69.8,
+       "reason": "tour look 69.8 faces the glazing (no dining table); the dining table with its pendant and sideboard is in frame at -170 (owner 2026-12-02: the Dining chapter shows the table; the planner's clearance score rejects it, near fill 21 % within 1 m, c0 0.97 m, accepted for the composition)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kitchen",
+    "label": "Kitchen",
+    "room": "kitchen",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S4-S5"
+     },
+     {
+      "kind": "stop",
+      "node": "S5",
+      "look_lon": 5.2,
+      "dwell_s": 3.0,
+      "look_override": {
+       "tour_look": 85,
+       "reason": "tour look 85 faces south through the arch (no kitchen in frame); the counter run, cooktop and window are straight ahead at 5.2"
+      }
+     }
+    ]
+   },
+   {
+    "id": "bedroom-3",
+    "label": "Bedroom 3",
+    "room": "bedroom-3",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S4-S10"
+     },
+     {
+      "kind": "stop",
+      "node": "S10",
+      "look_lon": -138.5,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-1",
+    "label": "Bedroom 1",
+    "room": "bedroom-1",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S1-S9"
+     },
+     {
+      "kind": "stop",
+      "node": "S9",
+      "look_lon": -152.5,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "bedroom-2",
+    "label": "Bedroom 2",
+    "room": "bedroom-2",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S0-S7"
+     },
+     {
+      "kind": "stop",
+      "node": "S7",
+      "look_lon": 15.3,
+      "dwell_s": 6.0
+     }
+    ]
+   },
+   {
+    "id": "toilet-2",
+    "label": "Toilet 2",
+    "room": "toilet-2",
+    "beats": [
+     {
+      "kind": "walk",
+      "segment": "S7-S8"
+     },
+     {
+      "kind": "stop",
+      "node": "S8",
+      "look_lon": -155.0,
+      "dwell_s": 3.0,
+      "look_override": {
+       "tour_look": 112.0,
+       "reason": "tour look 112 faces the WC at 0.8 m (73 % of the frame within 1 m): the node sits in a 2.5 m room; -155 is the clearest view in it (c0 2.0 m, no wall or curtain in frame)"
+      }
+     }
+    ]
+   },
+   {
+    "id": "balcony",
+    "label": "Balcony",
+    "room": "balcony-east",
+    "beats": [
+     {
+      "kind": "stop",
+      "node": "S6",
+      "look_lon": -90.0,
+      "dwell_s": 4.0
+     }
+    ]
+   }
+  ]
+ },
+ "segments": [
+  {
+   "id": "S0-S1",
+   "level": "lower",
+   "from": "S0",
+   "to": "S1",
+   "frames": 221,
+   "fps": 24,
+   "moving_frames": 208,
+   "duration_s": 9.208,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S0-S1_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S0-S1_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -90.0,
+   "heading_end": 1.4,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S0-S1.json"
+  },
+  {
+   "id": "S1-S3",
+   "level": "lower",
+   "from": "S1",
+   "to": "S3",
+   "frames": 157,
+   "fps": 24,
+   "moving_frames": 144,
+   "duration_s": 6.542,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S1-S3_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S1-S3_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 1.4,
+   "heading_end": 121.1,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S1-S3.json"
+  },
+  {
+   "id": "S3-S4",
+   "level": "lower",
+   "from": "S3",
+   "to": "S4",
+   "frames": 63,
+   "fps": 24,
+   "moving_frames": 50,
+   "duration_s": 2.625,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S3-S4_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S3-S4_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 121.1,
+   "heading_end": -170.0,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S3-S4.json"
+  },
+  {
+   "id": "S4-S5",
+   "level": "lower",
+   "from": "S4",
+   "to": "S5",
+   "frames": 275,
+   "fps": 24,
+   "moving_frames": 262,
+   "duration_s": 11.458,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S4-S5_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S4-S5_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -170.0,
+   "heading_end": 5.2,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S4-S5.json"
+  },
+  {
+   "id": "S4-S10",
+   "level": "lower",
+   "from": "S4",
+   "to": "S10",
+   "frames": 279,
+   "fps": 24,
+   "moving_frames": 266,
+   "duration_s": 11.625,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S4-S10_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S4-S10_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -170.0,
+   "heading_end": -138.5,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S4-S10.json"
+  },
+  {
+   "id": "S1-S9",
+   "level": "lower",
+   "from": "S1",
+   "to": "S9",
+   "frames": 150,
+   "fps": 24,
+   "moving_frames": 137,
+   "duration_s": 6.25,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S1-S9_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S1-S9_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 1.4,
+   "heading_end": -152.5,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S1-S9.json"
+  },
+  {
+   "id": "S0-S7",
+   "level": "lower",
+   "from": "S0",
+   "to": "S7",
+   "frames": 312,
+   "fps": 24,
+   "moving_frames": 299,
+   "duration_s": 13.0,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S0-S7_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S0-S7_720p-g12.mp4"
+    }
+   ],
+   "heading_start": -90.0,
+   "heading_end": 15.3,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S0-S7.json"
+  },
+  {
+   "id": "S7-S8",
+   "level": "lower",
+   "from": "S7",
+   "to": "S8",
+   "frames": 122,
+   "fps": 24,
+   "moving_frames": 109,
+   "duration_s": 5.083,
+   "clips": [
+    {
+     "tier": "1080p-g12",
+     "path": "media/tour2/simplex/walk/S7-S8_1080p-g12.mp4"
+    },
+    {
+     "tier": "720p-g12",
+     "path": "media/tour2/simplex/walk/S7-S8_720p-g12.mp4"
+    }
+   ],
+   "heading_start": 15.3,
+   "heading_end": -155.0,
+   "poses_ref": "visual-test/phase7/walk/simplex_v2/poses_S7-S8.json"
+  }
+ ],
+ "totals": {
+  "segments": 8,
+  "rendered_walks": 8,
+  "rendered_frames": 1579,
+  "rendered_moving_frames": 1475,
+  "stair_clip_frames": 0,
+  "render_hours_at_9_1_s": 3.99,
+  "track_frames_all": 1579
+ }
+}

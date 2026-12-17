@@ -1,0 +1,44 @@
+{
+ "camera": "TOPC",
+ "image": {
+  "hero": "renders/TOPC.webp",
+  "heroSmall": "renders/TOPC_1600.webp",
+  "id": "renders/TOPC_id.png"
+ },
+ "orientation": "landscape",
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  2560,
+  1440
+ ],
+ "position": [
+  0.0,
+  520.0,
+  -56.10002136230469
+ ],
+ "quaternion": [
+  -0.6990318894386292,
+  0.08434318006038666,
+  0.08360997587442398,
+  0.705159604549408
+ ],
+ "lensMm": 135.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.0,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1gallery",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

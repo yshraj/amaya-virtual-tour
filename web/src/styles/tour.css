@@ -1,0 +1,28 @@
+/* ---------------------------------------------------------------- walkthrough (view=tour) */
+.tour { position: absolute; inset: 0; z-index: 5; background: #121418; animation: open-ui 380ms var(--ease) both; }
+.tour-scrim { position: absolute; left: 0; top: 0; bottom: 0; width: 460px; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(14, 15, 18, 0.78), rgba(14, 15, 18, 0.5) 62%, rgba(14, 15, 18, 0)); }
+.tour-block { position: absolute; z-index: 3; left: 24px; bottom: 24px; top: 88px; width: 320px; display: flex; flex-direction: column; justify-content: flex-end; pointer-events: none; }
+.tour-block > * { pointer-events: auto; }
+.tour-block { padding: 0; }
+.tour-block > .ps-crumb, .tour-block > .ol-title, .tour-block > .tour-size { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6); }
+.tour-size { margin: 4px 0 10px; font-size: 14px; color: var(--paper-2); }
+.tour-map { position: relative; width: 100%; aspect-ratio: 1.1; margin: 0 0 10px; padding: 8px; background: rgba(21, 23, 27, 0.72); border: 1px solid rgba(236, 230, 219, 0.12);
+  border-radius: var(--radius); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.tour-map .plandraw, .tour-dots { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); }
+.tour-dots circle { fill: rgba(236, 230, 219, 0.85); }
+.tour-dots circle.is-on { fill: var(--brass-hi); }
+.tour-cone { fill: rgba(201, 164, 106, 0.32); }
+.tour-rooms { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 8px; align-items: center; }
+.tour-level { flex-basis: 100%; font-size: 12px; color: var(--stone-2); margin: 4px 0 0; }
+.tour-room { border: 1px solid var(--line); background: rgba(21, 23, 27, 0.6); color: var(--paper-2); border-radius: var(--radius-s); padding: 6px 9px; font-size: 12.5px; cursor: pointer; min-height: 32px; }
+.tour-room.is-on { color: var(--paper); border-color: var(--brass); }
+.tour-block .ol-note { text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7); color: var(--paper-2); }
+@media (max-width: 760px) {
+  .tour-block { left: 8px; right: 8px; top: auto; bottom: 8px; width: auto; }
+  .tour-map { display: none; }
+  .tour-rooms { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .tour-room { white-space: nowrap; flex-shrink: 0; }
+  .tour-level { flex: 0 0 auto; margin: 0 4px 0 0; }
+  .tour-scrim { top: auto; width: auto; right: 0; height: 62%; background: linear-gradient(0deg, rgba(14, 15, 18, 0.86), rgba(14, 15, 18, 0.55) 60%, rgba(14, 15, 18, 0)); }
+}
+

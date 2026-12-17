@@ -1,0 +1,476 @@
+{
+ "tour": "simplex",
+ "note": "Representative home, illustrative finishes and furniture. Layout from the official sales plan; room sizes as printed. Window openings are assumed (the sales plans draw none); where the plan draws no opening between two rooms that must connect, a door is assumed (assumed_door).",
+ "centre": "image centre faces east (site +x); lon to the right, lat up",
+ "rooms": [
+  {
+   "id": "arrival-court",
+   "name": "Arrival court",
+   "size": "15'6\"X19'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    4.323,
+    -9.518,
+    1.55
+   ],
+   "src": "media/tours/simplex/arrival-court.webp",
+   "small": "media/tours/simplex/arrival-court_2048.webp",
+   "yaw": -135.0,
+   "hotspots": [
+    {
+     "to": "powder",
+     "lon": 39.9,
+     "lat": -19.8,
+     "dist": 6.56
+    },
+    {
+     "to": "vestibule",
+     "lon": 39.9,
+     "lat": -29.8,
+     "dist": 6.65
+    },
+    {
+     "to": "bedroom-2",
+     "lon": 49.0,
+     "lat": -15.9,
+     "dist": 9.19
+    },
+    {
+     "to": "toilet-2",
+     "lon": 49.0,
+     "lat": -25.9,
+     "dist": 10.36
+    }
+   ]
+  },
+  {
+   "id": "vestibule",
+   "name": "Vestibule",
+   "size": "7'6\"X7'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    10.023,
+    -10.818,
+    1.55
+   ],
+   "src": "media/tours/simplex/vestibule.webp",
+   "small": "media/tours/simplex/vestibule_2048.webp",
+   "yaw": -300.0,
+   "hotspots": [
+    {
+     "to": "living-dining",
+     "lon": -54.5,
+     "lat": -62.4,
+     "dist": 0.24
+    },
+    {
+     "to": "powder",
+     "lon": -180.0,
+     "lat": -36.6,
+     "dist": 1.4
+    },
+    {
+     "to": "kitchen",
+     "lon": -35.3,
+     "lat": -24.6,
+     "dist": 2.44
+    },
+    {
+     "to": "toilet",
+     "lon": -174.6,
+     "lat": -57.5,
+     "dist": 3.56
+    },
+    {
+     "to": "bedroom-1",
+     "lon": 123.2,
+     "lat": -18.4,
+     "dist": 5.87
+    },
+    {
+     "to": "balcony-2",
+     "lon": 80.1,
+     "lat": -10.7,
+     "dist": 6.22
+    },
+    {
+     "to": "arrival-court",
+     "lon": 140.2,
+     "lat": -44.5,
+     "dist": 6.65
+    },
+    {
+     "to": "toilet-2",
+     "lon": 140.3,
+     "lat": -30.6,
+     "dist": 9.9
+    },
+    {
+     "to": "balcony",
+     "lon": 63.0,
+     "lat": -10.2,
+     "dist": 11.03
+    }
+   ]
+  },
+  {
+   "id": "living-dining",
+   "name": "Living & dining",
+   "size": "14'0\"X23'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    10.273,
+    -10.468,
+    1.55
+   ],
+   "src": "media/tours/simplex/living-dining.webp",
+   "small": "media/tours/simplex/living-dining_2048.webp",
+   "yaw": -295.0,
+   "hotspots": [
+    {
+     "to": "vestibule",
+     "lon": 125.5,
+     "lat": -62.4,
+     "dist": 0.24
+    },
+    {
+     "to": "powder",
+     "lon": 168.7,
+     "lat": -32.8,
+     "dist": 1.75
+    },
+    {
+     "to": "kitchen",
+     "lon": -31.4,
+     "lat": -28.6,
+     "dist": 2.04
+    },
+    {
+     "to": "toilet",
+     "lon": -117.1,
+     "lat": -27.7,
+     "dist": 3.81
+    },
+    {
+     "to": "balcony-2",
+     "lon": 82.8,
+     "lat": -10.2,
+     "dist": 6.47
+    },
+    {
+     "to": "bedroom-3",
+     "lon": -106.5,
+     "lat": -9.5,
+     "dist": 7.2
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "size": "12'6\"X9'9\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    12.073,
+    -9.368,
+    1.55
+   ],
+   "src": "media/tours/simplex/kitchen.webp",
+   "small": "media/tours/simplex/kitchen_2048.webp",
+   "yaw": -65.0,
+   "hotspots": [
+    {
+     "to": "living-dining",
+     "lon": 148.6,
+     "lat": -28.6,
+     "dist": 2.04
+    },
+    {
+     "to": "vestibule",
+     "lon": 144.7,
+     "lat": -34.6,
+     "dist": 2.44
+    },
+    {
+     "to": "powder",
+     "lon": 155.6,
+     "lat": -28.1,
+     "dist": 4.01
+    },
+    {
+     "to": "toilet",
+     "lon": -178.6,
+     "lat": -29.9,
+     "dist": 4.6
+    }
+   ]
+  },
+  {
+   "id": "toilet",
+   "name": "Toilet",
+   "size": "7'3\"X5'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    7.823,
+    -8.718,
+    1.55
+   ],
+   "src": "media/tours/simplex/toilet.webp",
+   "small": "media/tours/simplex/toilet_2048.webp",
+   "yaw": -40.0,
+   "hotspots": [
+    {
+     "to": "vestibule",
+     "lon": 77.3,
+     "lat": -35.9,
+     "dist": 3.58
+    },
+    {
+     "to": "living-dining",
+     "lon": -16.3,
+     "lat": -42.6,
+     "dist": 3.81
+    }
+   ]
+  },
+  {
+   "id": "powder",
+   "name": "Powder",
+   "size": "7'3\"X4'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    8.473,
+    -10.818,
+    1.55
+   ],
+   "src": "media/tours/simplex/powder.webp",
+   "small": "media/tours/simplex/powder_2048.webp",
+   "yaw": -345.0,
+   "hotspots": [
+    {
+     "to": "vestibule",
+     "lon": -0.0,
+     "lat": -36.6,
+     "dist": 1.4
+    },
+    {
+     "to": "living-dining",
+     "lon": -8.7,
+     "lat": -60.2,
+     "dist": 1.73
+    }
+   ]
+  },
+  {
+   "id": "toilet-2",
+   "name": "Toilet 2",
+   "size": "11'0\"X6'3\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    1.323,
+    -11.318,
+    1.55
+   ],
+   "src": "media/tours/simplex/toilet-2.webp",
+   "small": "media/tours/simplex/toilet-2_2048.webp",
+   "yaw": -230.0,
+   "hotspots": [
+    {
+     "to": "bedroom-2",
+     "lon": 45.0,
+     "lat": -31.1,
+     "dist": 3.72
+    },
+    {
+     "to": "vestibule",
+     "lon": 37.3,
+     "lat": -35.7,
+     "dist": 9.9
+    }
+   ]
+  },
+  {
+   "id": "bedroom-1",
+   "name": "Bedroom 1",
+   "size": "11'3\"X11'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    6.323,
+    -15.168,
+    1.55
+   ],
+   "src": "media/tours/simplex/bedroom-1.webp",
+   "small": "media/tours/simplex/bedroom-1_2048.webp",
+   "yaw": -330.0,
+   "hotspots": [
+    {
+     "to": "vestibule",
+     "lon": -39.0,
+     "lat": -25.8,
+     "dist": 5.87
+    },
+    {
+     "to": "powder",
+     "lon": -39.0,
+     "lat": -35.8,
+     "dist": 5.87
+    },
+    {
+     "to": "bedroom-2",
+     "lon": -39.0,
+     "lat": -45.8,
+     "dist": 8.36
+    }
+   ]
+  },
+  {
+   "id": "bedroom-2",
+   "name": "Bedroom 2",
+   "size": "17'0\"X12'3\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    2.673,
+    -14.668,
+    1.55
+   ],
+   "src": "media/tours/simplex/bedroom-2.webp",
+   "small": "media/tours/simplex/bedroom-2_2048.webp",
+   "yaw": -310.0,
+   "hotspots": [
+    {
+     "to": "toilet-2",
+     "lon": -92.7,
+     "lat": -28.7,
+     "dist": 3.7
+    },
+    {
+     "to": "bedroom-1",
+     "lon": -21.6,
+     "lat": -20.2,
+     "dist": 8.36
+    },
+    {
+     "to": "powder",
+     "lon": -24.1,
+     "lat": -23.9,
+     "dist": 8.64
+    },
+    {
+     "to": "arrival-court",
+     "lon": -24.1,
+     "lat": -33.9,
+     "dist": 9.19
+    }
+   ]
+  },
+  {
+   "id": "bedroom-3",
+   "name": "Bedroom 3",
+   "size": "11'0\"X16'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    8.323,
+    -3.868,
+    1.55
+   ],
+   "src": "media/tours/simplex/bedroom-3.webp",
+   "small": "media/tours/simplex/bedroom-3_2048.webp",
+   "yaw": -135.0,
+   "hotspots": [
+    {
+     "to": "toilet",
+     "lon": 77.2,
+     "lat": -16.7,
+     "dist": 5.72
+    },
+    {
+     "to": "living-dining",
+     "lon": 73.5,
+     "lat": -19.5,
+     "dist": 7.2
+    }
+   ]
+  },
+  {
+   "id": "balcony",
+   "name": "Balcony",
+   "size": "4'0\"X25'0\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    13.823,
+    -13.818,
+    1.55
+   ],
+   "src": "media/tours/simplex/balcony.webp",
+   "small": "media/tours/simplex/balcony_2048.webp",
+   "yaw": -105.0,
+   "hotspots": [
+    {
+     "to": "balcony-2",
+     "lon": 88.0,
+     "lat": -22.0,
+     "dist": 5.74
+    },
+    {
+     "to": "vestibule",
+     "lon": 88.0,
+     "lat": -32.0,
+     "dist": 11.01
+    }
+   ]
+  },
+  {
+   "id": "balcony-2",
+   "name": "Balcony",
+   "size": "14'3\"X4'9\"",
+   "level": 0,
+   "plan": "simplex",
+   "cam": [
+    11.073,
+    -16.818,
+    1.55
+   ],
+   "src": "media/tours/simplex/balcony-2.webp",
+   "small": "media/tours/simplex/balcony-2_2048.webp",
+   "yaw": -335.0,
+   "hotspots": [
+    {
+     "to": "balcony",
+     "lon": 3.4,
+     "lat": -24.2,
+     "dist": 5.77
+    },
+    {
+     "to": "vestibule",
+     "lon": -99.9,
+     "lat": -10.7,
+     "dist": 6.22
+    },
+    {
+     "to": "living-dining",
+     "lon": -97.2,
+     "lat": -20.2,
+     "dist": 6.47
+    },
+    {
+     "to": "powder",
+     "lon": -116.9,
+     "lat": -17.5,
+     "dist": 6.92
+    }
+   ]
+  }
+ ],
+ "unreachable": []
+}

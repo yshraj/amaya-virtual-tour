@@ -1,0 +1,348 @@
+{
+ "tolerance": {
+  "pos_m": 0.5,
+  "ang_deg": 0.5
+ },
+ "paths": {
+  "L:spur:SGHWY": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_L_SGHWY.json",
+   "ok": true
+  },
+  "L:spur:BALC": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_L_BALC.json",
+   "ok": true
+  },
+  "L:spur:LOOKUP": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_L_LOOKUP.json",
+   "ok": true
+  },
+  "L:spur:NBHD": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_L_NBHD.json",
+   "ok": true
+  },
+  "L:spur:TOP": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 72,
+   "gen_frames": 72,
+   "file": "fly_L_TOP.json",
+   "ok": true
+  },
+  "L:pullup:0": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_L0.json",
+   "ok": true
+  },
+  "L:pullup:1": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_L1.json",
+   "ok": true
+  },
+  "L:pullup:2": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_L2.json",
+   "ok": true
+  },
+  "L:pullup:3": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_L3.json",
+   "ok": true
+  },
+  "P:spur:SGHWY_P": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_P_SGHWY_P.json",
+   "ok": true
+  },
+  "P:spur:BALC_P": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_P_BALC_P.json",
+   "ok": true
+  },
+  "P:spur:LOOKUP_P": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_P_LOOKUP_P.json",
+   "ok": true
+  },
+  "P:spur:NBHD_P": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 60,
+   "gen_frames": 60,
+   "file": "fly_P_NBHD_P.json",
+   "ok": true
+  },
+  "P:spur:TOP_P": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 72,
+   "gen_frames": 72,
+   "file": "fly_P_TOP_P.json",
+   "ok": true
+  },
+  "P:pullup:0": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_P0.json",
+   "ok": true
+  },
+  "P:pullup:1": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_P1.json",
+   "ok": true
+  },
+  "P:pullup:2": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_P2.json",
+   "ok": true
+  },
+  "P:pullup:3": {
+   "max_pos_m": 0.0,
+   "max_yaw_deg": 0.0,
+   "max_pitch_deg": 0.0,
+   "max_lens_rel": 0.0,
+   "frames": 84,
+   "gen_frames": 84,
+   "file": "loc_P3.json",
+   "ok": true
+  }
+ },
+ "L": {
+  "L:spur:SGHWY": {
+   "spec": 130.98,
+   "from_file": 130.98,
+   "ok": true
+  },
+  "L:spur:BALC": {
+   "spec": 125.63,
+   "from_file": 125.63,
+   "ok": true
+  },
+  "L:spur:LOOKUP": {
+   "spec": 174.75,
+   "from_file": 174.75,
+   "ok": true
+  },
+  "L:spur:NBHD": {
+   "spec": 89.76,
+   "from_file": 89.76,
+   "ok": true
+  },
+  "L:spur:TOP": {
+   "spec": 341.91,
+   "from_file": 341.91,
+   "ok": true
+  },
+  "L:pullup:0": {
+   "spec": 476.96,
+   "from_file": 476.96,
+   "ok": true
+  },
+  "L:pullup:1": {
+   "spec": 430.45,
+   "from_file": 430.45,
+   "ok": true
+  },
+  "L:pullup:2": {
+   "spec": 445.33,
+   "from_file": 445.33,
+   "ok": true
+  },
+  "L:pullup:3": {
+   "spec": 430.45,
+   "from_file": 430.45,
+   "ok": true
+  },
+  "P:spur:SGHWY_P": {
+   "spec": 139.89,
+   "from_file": 139.89,
+   "ok": true
+  },
+  "P:spur:BALC_P": {
+   "spec": 131.28,
+   "from_file": 131.28,
+   "ok": true
+  },
+  "P:spur:LOOKUP_P": {
+   "spec": 175.28,
+   "from_file": 175.28,
+   "ok": true
+  },
+  "P:spur:NBHD_P": {
+   "spec": 91.1,
+   "from_file": 91.1,
+   "ok": true
+  },
+  "P:spur:TOP_P": {
+   "spec": 311.72,
+   "from_file": 311.72,
+   "ok": true
+  },
+  "P:pullup:0": {
+   "spec": 440.38,
+   "from_file": 440.38,
+   "ok": true
+  },
+  "P:pullup:1": {
+   "spec": 430.46,
+   "from_file": 430.46,
+   "ok": true
+  },
+  "P:pullup:2": {
+   "spec": 445.46,
+   "from_file": 445.46,
+   "ok": true
+  },
+  "P:pullup:3": {
+   "spec": 430.46,
+   "from_file": 430.46,
+   "ok": true
+  }
+ },
+ "ring": {
+  "H1d": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "H1d",
+   "lens_reg": 23.58,
+   "lens_gen": 23.58,
+   "ok": true
+  },
+  "OL1": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OL1",
+   "lens_reg": 30.811,
+   "lens_gen": 30.811,
+   "ok": true
+  },
+  "OL2": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OL2",
+   "lens_reg": 28.679,
+   "lens_gen": 28.679,
+   "ok": true
+  },
+  "OL3": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OL3",
+   "lens_reg": 30.811,
+   "lens_gen": 30.811,
+   "ok": true
+  },
+  "PH2": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "PH2",
+   "lens_reg": 52.98,
+   "lens_gen": 52.98,
+   "ok": true
+  },
+  "OP1": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OP1",
+   "lens_reg": 98.413,
+   "lens_gen": 98.413,
+   "ok": true
+  },
+  "OP2": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OP2",
+   "lens_reg": 50.549,
+   "lens_gen": 50.549,
+   "ok": true
+  },
+  "OP3": {
+   "pos_m": 0.0,
+   "yaw_deg": 0.0,
+   "stop": "OP3",
+   "lens_reg": 98.413,
+   "lens_gen": 98.413,
+   "ok": true
+  }
+ },
+ "problems": [],
+ "ok": true
+}

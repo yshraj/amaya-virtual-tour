@@ -1,0 +1,1260 @@
+{
+ "version": 2,
+ "tour": "simplex",
+ "title": "3 BHK simplex, SBA 2,627 sq ft",
+ "source": "amaya-research/screenshots/04-floor-plans/3bhk-simplex-2627sqft.png (official brochure sheet p11), printed sizes; cross-checked on 2026-11-27 against the sheet at 89.1 px/m",
+ "frame": {
+  "x": "east",
+  "y": "north",
+  "unit": "m",
+  "heading": "Panorama u=0.5 is east (+x) for every node; u increases to the right = towards south (-y): u=0.25 north, 0.5 east, 0.75 south, 0.0/1.0 west. Verified by the plan geometry and tools/env_heading_test.py. The viewer applies lon=(u-0.5)*360 with lon>0 to the right.",
+  "to_site": {
+   "dx": 9.0,
+   "dy": -16.2,
+   "tolerance_m": 0.2,
+   "note": "site = local + (dx, dy); tower-local frame of web/public/data/plans/simplex.json. Used only to place minimap dots (A)."
+  }
+ },
+ "heights": {
+  "slab_soffit_m": 3.05,
+  "false_ceiling_m": 2.85,
+  "kitchen_ceiling_m": 2.75,
+  "door_m": 2.4,
+  "balustrade_m": 1.1,
+  "eye_m": 1.5,
+  "note": "MEASURED (CGI, +-0.035 m): floor-to-floor 3.445 m, from the tower model (arch-location-open/01_ARCHITECTURE_FACTS.md row 3). A: ceilings, door height and rail height are assumed"
+ },
+ "rooms": [
+  {
+   "id": "living-dining",
+   "name": "Living & dining",
+   "printed": "14'0\"X23'0\"",
+   "rect": [
+    0.0,
+    0.0,
+    4.27,
+    7.04
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "printed": "12'6\"X9'9\"",
+   "rect": [
+    0.97,
+    7.04,
+    4.94,
+    10.0
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "vestibule",
+   "name": "Vestibule",
+   "printed": "7'6\"X7'0\"",
+   "rect": [
+    -2.62,
+    2.53,
+    0.0,
+    4.68
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "powder",
+   "name": "Powder",
+   "printed": "7'3\"X4'0\"",
+   "rect": [
+    -2.58,
+    4.83,
+    -0.22,
+    6.32
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "duct",
+   "name": "Duct",
+   "printed": "7'3\"X3'0\"",
+   "rect": [
+    -2.58,
+    6.4,
+    -0.22,
+    7.9
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "toilet",
+   "name": "Toilet (Bedroom 3 en-suite)",
+   "printed": "7'3\"X5'0\"",
+   "rect": [
+    -2.55,
+    7.95,
+    -0.25,
+    9.0
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "bedroom-1",
+   "name": "Bedroom 1",
+   "printed": "11'3\"X11'0\"",
+   "rect": [
+    -3.84,
+    -0.86,
+    -0.35,
+    2.53
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "bedroom-2",
+   "name": "Bedroom 2",
+   "printed": "17'0\"X12'3\"",
+   "rect": [
+    -9.36,
+    -0.3,
+    -4.0,
+    3.63
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "toilet-2",
+   "name": "Toilet 2",
+   "printed": "11'0\"X6'3\"",
+   "rect": [
+    -9.45,
+    3.68,
+    -5.97,
+    5.78
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "arrival-court",
+   "name": "Arrival court",
+   "printed": "15'6\"X19'0\"",
+   "rect": [
+    -7.64,
+    3.78,
+    -2.62,
+    10.1
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "private-lift",
+   "name": "Private lift",
+   "printed": "8'6\"X6'6\"",
+   "rect": [
+    -5.7,
+    10.1,
+    -2.9,
+    12.5
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "bedroom-3",
+   "name": "Bedroom 3",
+   "printed": "11'0\"X16'0\"",
+   "rect": [
+    -2.55,
+    7.95,
+    0.9,
+    14.3
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "store",
+   "name": "Store",
+   "printed": "4'0\"X4'9\"",
+   "rect": [
+    1.6,
+    10.0,
+    2.45,
+    11.2
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "wash",
+   "name": "Wash",
+   "printed": "8'0\"X5'6\"",
+   "rect": [
+    2.55,
+    10.0,
+    4.94,
+    11.5
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "balcony-east",
+   "name": "Balcony",
+   "printed": "4'0\"X25'0\"",
+   "rect": [
+    4.32,
+    -1.6,
+    5.64,
+    6.13
+   ],
+   "prov": "S"
+  },
+  {
+   "id": "balcony-south",
+   "name": "Balcony",
+   "printed": "14'3\"X4'9\"",
+   "rect": [
+    -0.35,
+    -1.6,
+    4.32,
+    -0.05
+   ],
+   "prov": "S"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "S0",
+   "name": "Arrival court",
+   "room": "arrival-court",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    -4.3,
+    8.6
+   ],
+   "eye": 1.5,
+   "look_lon": -90.0,
+   "tiles": "media/tour2/simplex/S0",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S1",
+     "dist": 5.8,
+     "lon": 57.7,
+     "via": "entry",
+     "walk_waypoints": [
+      [
+       -4.3,
+       6.2
+      ],
+      [
+       -4.3,
+       4.5
+      ],
+      [
+       -3.4,
+       4.2
+      ],
+      [
+       -2.7,
+       4.0
+      ],
+      [
+       -2.0,
+       3.85
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S1",
+   "name": "Vestibule",
+   "room": "vestibule",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    -1.2,
+    3.7
+   ],
+   "eye": 1.5,
+   "look_lon": 1.4,
+   "tiles": "media/tour2/simplex/S1",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S0",
+     "dist": 5.8,
+     "lon": -122.3,
+     "via": "entry",
+     "walk_waypoints": [
+      [
+       -2.0,
+       3.85
+      ],
+      [
+       -2.7,
+       4.0
+      ],
+      [
+       -3.4,
+       4.2
+      ],
+      [
+       -4.3,
+       4.5
+      ],
+      [
+       -4.3,
+       6.2
+      ]
+     ]
+    },
+    {
+     "to": "S3",
+     "dist": 4.67,
+     "lon": -5.5,
+     "via": null,
+     "walk_waypoints": [
+      [
+       0.0,
+       3.8
+      ],
+      [
+       1.0,
+       3.95
+      ],
+      [
+       2.0,
+       3.95
+      ]
+     ]
+    },
+    {
+     "to": "S9",
+     "dist": 4.1,
+     "lon": 87.9,
+     "via": "vest-bed1",
+     "walk_waypoints": [
+      [
+       -0.9,
+       3.2
+      ],
+      [
+       -0.67,
+       2.455
+      ],
+      [
+       -0.67,
+       2.15
+      ],
+      [
+       -0.67,
+       1.8
+      ],
+      [
+       -1.05,
+       1.3
+      ],
+      [
+       -1.2,
+       0.6
+      ]
+     ]
+    },
+    {
+     "to": "S7",
+     "dist": 6.61,
+     "lon": 163.8,
+     "via": "vest-bed2",
+     "walk_waypoints": [
+      [
+       -2.0,
+       3.2
+      ],
+      [
+       -2.7,
+       3.13
+      ],
+      [
+       -3.3,
+       3.13
+      ],
+      [
+       -4.6,
+       2.95
+      ],
+      [
+       -6.0,
+       2.75
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S2",
+   "name": "Living room",
+   "room": "living-dining",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    0.95,
+    2.3
+   ],
+   "eye": 1.5,
+   "look_lon": 29.6,
+   "tiles": "media/tour2/simplex/S2",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S3",
+     "dist": 3.11,
+     "lon": -36.5,
+     "via": null,
+     "walk_waypoints": [
+      [
+       1.0,
+       3.2
+      ],
+      [
+       1.15,
+       3.95
+      ],
+      [
+       2.0,
+       3.97
+      ]
+     ]
+    },
+    {
+     "to": "S6",
+     "dist": 4.2,
+     "lon": 16.6,
+     "via": "sliding glazing (A)",
+     "walk_waypoints": [
+      [
+       1.0,
+       3.2
+      ],
+      [
+       1.15,
+       3.95
+      ],
+      [
+       2.6,
+       3.95
+      ],
+      [
+       3.5,
+       3.95
+      ],
+      [
+       3.915,
+       3.6
+      ],
+      [
+       3.915,
+       2.9
+      ],
+      [
+       4.2,
+       2.6
+      ],
+      [
+       4.6,
+       2.1
+      ]
+     ]
+    }
+   ],
+   "prov": "P",
+   "variants": {
+    "evening": {
+     "tiles": "media/tour2/simplex/S2/evening",
+     "w": 8192,
+     "h": 4096,
+     "tile": 512
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "name": "Living and dining",
+   "room": "living-dining",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    3.45,
+    4.15
+   ],
+   "eye": 1.5,
+   "look_lon": 166.6,
+   "tiles": "media/tour2/simplex/S3",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S1",
+     "dist": 4.67,
+     "lon": 174.5,
+     "via": null,
+     "walk_waypoints": [
+      [
+       2.0,
+       3.95
+      ],
+      [
+       1.0,
+       3.95
+      ],
+      [
+       0.0,
+       3.8
+      ]
+     ]
+    },
+    {
+     "to": "S2",
+     "dist": 3.11,
+     "lon": 143.5,
+     "via": null,
+     "walk_waypoints": [
+      [
+       2.0,
+       3.97
+      ],
+      [
+       1.15,
+       3.95
+      ],
+      [
+       1.0,
+       3.2
+      ]
+     ]
+    },
+    {
+     "to": "S4",
+     "dist": 1.05,
+     "lon": -87.3,
+     "via": null,
+     "walk_waypoints": []
+    },
+    {
+     "to": "S6",
+     "dist": 3.41,
+     "lon": 63.4,
+     "via": "sliding glazing (A)",
+     "walk_waypoints": [
+      [
+       3.6,
+       3.95
+      ],
+      [
+       3.915,
+       3.6
+      ],
+      [
+       3.915,
+       2.9
+      ],
+      [
+       4.2,
+       2.6
+      ],
+      [
+       4.6,
+       2.1
+      ]
+     ]
+    }
+   ],
+   "prov": "P",
+   "variants": {
+    "evening": {
+     "tiles": "media/tour2/simplex/S3/evening",
+     "w": 8192,
+     "h": 4096,
+     "tile": 512
+    }
+   }
+  },
+  {
+   "id": "S4",
+   "name": "Dining and kitchen",
+   "room": "living-dining",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    3.5,
+    5.2
+   ],
+   "eye": 1.5,
+   "look_lon": 69.8,
+   "tiles": "media/tour2/simplex/S4",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S3",
+     "dist": 1.05,
+     "lon": 92.7,
+     "via": null,
+     "walk_waypoints": []
+    },
+    {
+     "to": "S5",
+     "dist": 3.44,
+     "lon": -99.2,
+     "via": null,
+     "walk_waypoints": [
+      [
+       3.3,
+       4.1
+      ],
+      [
+       2.0,
+       4.1
+      ],
+      [
+       0.71,
+       4.1
+      ],
+      [
+       0.71,
+       5.0
+      ],
+      [
+       0.71,
+       5.9
+      ],
+      [
+       0.71,
+       6.72
+      ],
+      [
+       1.25,
+       6.72
+      ],
+      [
+       1.85,
+       6.72
+      ],
+      [
+       2.1,
+       7.6
+      ],
+      [
+       2.6,
+       8.2
+      ]
+     ]
+    },
+    {
+     "to": "S10",
+     "dist": 5.82,
+     "lon": -124.5,
+     "via": "corridor-bed3",
+     "walk_waypoints": [
+      [
+       3.3,
+       4.1
+      ],
+      [
+       2.0,
+       4.1
+      ],
+      [
+       0.71,
+       4.1
+      ],
+      [
+       0.71,
+       5.0
+      ],
+      [
+       0.71,
+       5.9
+      ],
+      [
+       0.71,
+       6.4
+      ],
+      [
+       0.52,
+       7.05
+      ],
+      [
+       0.44,
+       7.975
+      ],
+      [
+       0.44,
+       8.5
+      ],
+      [
+       0.3,
+       9.3
+      ]
+     ]
+    }
+   ],
+   "prov": "P",
+   "variants": {
+    "evening": {
+     "tiles": "media/tour2/simplex/S4/evening",
+     "w": 8192,
+     "h": 4096,
+     "tile": 512
+    }
+   }
+  },
+  {
+   "id": "S5",
+   "name": "Kitchen",
+   "room": "kitchen",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    2.95,
+    8.6
+   ],
+   "eye": 1.5,
+   "look_lon": 85.0,
+   "tiles": "media/tour2/simplex/S5",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S4",
+     "dist": 3.44,
+     "lon": 80.8,
+     "via": null,
+     "walk_waypoints": [
+      [
+       2.6,
+       8.2
+      ],
+      [
+       2.1,
+       7.6
+      ],
+      [
+       1.85,
+       6.72
+      ],
+      [
+       1.25,
+       6.72
+      ],
+      [
+       0.71,
+       6.72
+      ],
+      [
+       0.71,
+       5.9
+      ],
+      [
+       0.71,
+       5.0
+      ],
+      [
+       0.71,
+       4.1
+      ],
+      [
+       2.0,
+       4.1
+      ],
+      [
+       3.3,
+       4.1
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S6",
+   "name": "Balcony",
+   "room": "balcony-east",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    4.98,
+    1.1
+   ],
+   "eye": 1.5,
+   "look_lon": -90.0,
+   "tiles": "media/tour2/simplex/S6",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S3",
+     "dist": 3.41,
+     "lon": -116.6,
+     "via": "sliding glazing (A)",
+     "walk_waypoints": [
+      [
+       4.6,
+       2.1
+      ],
+      [
+       4.2,
+       2.6
+      ],
+      [
+       3.915,
+       2.9
+      ],
+      [
+       3.915,
+       3.6
+      ],
+      [
+       3.6,
+       3.95
+      ]
+     ]
+    },
+    {
+     "to": "S2",
+     "dist": 4.2,
+     "lon": -163.4,
+     "via": "sliding glazing (A)",
+     "walk_waypoints": [
+      [
+       4.6,
+       2.1
+      ],
+      [
+       4.2,
+       2.6
+      ],
+      [
+       3.915,
+       2.9
+      ],
+      [
+       3.915,
+       3.6
+      ],
+      [
+       3.5,
+       3.95
+      ],
+      [
+       2.6,
+       3.95
+      ],
+      [
+       1.15,
+       3.95
+      ],
+      [
+       1.0,
+       3.2
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S7",
+   "name": "Bedroom 2",
+   "room": "bedroom-2",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    -7.4,
+    1.9
+   ],
+   "eye": 1.5,
+   "look_lon": 15.3,
+   "tiles": "media/tour2/simplex/S7",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S8",
+     "dist": 2.86,
+     "lon": -94.0,
+     "via": "bed2-toilet2",
+     "walk_waypoints": [
+      [
+       -7.0,
+       2.9
+      ],
+      [
+       -7.025,
+       3.7
+      ],
+      [
+       -7.05,
+       4.3
+      ]
+     ]
+    },
+    {
+     "to": "S1",
+     "dist": 6.61,
+     "lon": -16.2,
+     "via": "vest-bed2",
+     "walk_waypoints": [
+      [
+       -6.0,
+       2.75
+      ],
+      [
+       -4.6,
+       2.95
+      ],
+      [
+       -3.3,
+       3.13
+      ],
+      [
+       -2.7,
+       3.13
+      ],
+      [
+       -2.0,
+       3.2
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S8",
+   "name": "Toilet 2",
+   "room": "toilet-2",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    -7.6,
+    4.75
+   ],
+   "eye": 1.5,
+   "look_lon": 112.0,
+   "tiles": "media/tour2/simplex/S8",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S7",
+     "dist": 2.86,
+     "lon": 86.0,
+     "via": "bed2-toilet2",
+     "walk_waypoints": [
+      [
+       -7.05,
+       4.3
+      ],
+      [
+       -7.025,
+       3.7
+      ],
+      [
+       -7.0,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S9",
+   "name": "Bedroom 1",
+   "room": "bedroom-1",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    -1.05,
+    -0.4
+   ],
+   "eye": 1.5,
+   "look_lon": -152.5,
+   "tiles": "media/tour2/simplex/S9",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S1",
+     "dist": 4.1,
+     "lon": -92.1,
+     "via": "vest-bed1",
+     "walk_waypoints": [
+      [
+       -1.2,
+       0.6
+      ],
+      [
+       -1.05,
+       1.3
+      ],
+      [
+       -0.67,
+       1.8
+      ],
+      [
+       -0.67,
+       2.15
+      ],
+      [
+       -0.67,
+       2.455
+      ],
+      [
+       -0.9,
+       3.2
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  },
+  {
+   "id": "S10",
+   "name": "Bedroom 3",
+   "room": "bedroom-3",
+   "level": 0,
+   "z_floor": 0.0,
+   "xy": [
+    0.2,
+    10.0
+   ],
+   "eye": 1.5,
+   "look_lon": -138.5,
+   "tiles": "media/tour2/simplex/S10",
+   "w": 8192,
+   "h": 4096,
+   "tile": 512,
+   "links": [
+    {
+     "to": "S4",
+     "dist": 5.82,
+     "lon": 55.5,
+     "via": "corridor-bed3",
+     "walk_waypoints": [
+      [
+       0.3,
+       9.3
+      ],
+      [
+       0.44,
+       8.5
+      ],
+      [
+       0.44,
+       7.975
+      ],
+      [
+       0.52,
+       7.05
+      ],
+      [
+       0.71,
+       6.4
+      ],
+      [
+       0.71,
+       5.9
+      ],
+      [
+       0.71,
+       5.0
+      ],
+      [
+       0.71,
+       4.1
+      ],
+      [
+       2.0,
+       4.1
+      ],
+      [
+       3.3,
+       4.1
+      ]
+     ]
+    }
+   ],
+   "prov": "P"
+  }
+ ],
+ "aliases": {
+  "arrival-court": "S0",
+  "vestibule": "S1",
+  "living-dining": "S3",
+  "kitchen": "S5",
+  "toilet-2": "S8",
+  "bedroom-1": "S9",
+  "bedroom-2": "S7",
+  "bedroom-3": "S10",
+  "balcony": "S6",
+  "balcony-2": "S6"
+ },
+ "dollhouse": {
+  "image": "media/tour2/simplex/dollhouse.webp",
+  "size": [
+   2560,
+   1440
+  ],
+  "nodes": {
+   "S0": [
+    0.5892,
+    0.4169
+   ],
+   "S1": [
+    0.4166,
+    0.4331
+   ],
+   "S2": [
+    0.3261,
+    0.4476
+   ],
+   "S3": [
+    0.2879,
+    0.599
+   ],
+   "S4": [
+    0.3085,
+    0.6443
+   ],
+   "S5": [
+    0.4036,
+    0.7745
+   ],
+   "S6": [
+    0.1792,
+    0.529
+   ],
+   "S7": [
+    0.5388,
+    0.2068
+   ],
+   "S8": [
+    0.5936,
+    0.3075
+   ],
+   "S9": [
+    0.3588,
+    0.3402
+   ],
+   "S10": [
+    0.6069,
+    0.8733
+   ]
+  },
+  "rooms": {
+   "living-dining": [
+    0.3161,
+    0.5343
+   ],
+   "kitchen": [
+    0.4018,
+    0.7748
+   ],
+   "vestibule": [
+    0.4179,
+    0.4306
+   ],
+   "powder": [
+    0.4635,
+    0.4997
+   ],
+   "duct": [
+    0.4999,
+    0.5602
+   ],
+   "toilet": [
+    0.532,
+    0.6135
+   ],
+   "bedroom-1": [
+    0.3826,
+    0.3149
+   ],
+   "bedroom-2": [
+    0.5165,
+    0.2219
+   ],
+   "toilet-2": [
+    0.6078,
+    0.289
+   ],
+   "arrival-court": [
+    0.5953,
+    0.4352
+   ],
+   "private-lift": [
+    0.685,
+    0.6297
+   ],
+   "bedroom-3": [
+    0.5836,
+    0.7488
+   ],
+   "store": [
+    0.4833,
+    0.8364
+   ],
+   "wash": [
+    0.4315,
+    0.9157
+   ],
+   "balcony-east": [
+    0.202,
+    0.5788
+   ],
+   "balcony-south": [
+    0.2365,
+    0.373
+   ]
+  },
+  "camera": {
+   "loc": [
+    11.228,
+    22.203,
+    24.896
+   ],
+   "lens": 42.0
+  }
+ },
+ "assumptions": [
+  "A: windows and glazing are not drawn on the sheet; the thin outer lines to the balconies are read as full-height sliding glazing (as in the official CGIs and the sample flat)",
+  "A: ceiling heights, door heights, wall thicknesses (0.15 interior, 0.2 exterior), sill heights, kitchen window (4.94, 8.95..9.75, sill 1.15)",
+  "A: site offset of the local frame has a tolerance of about 0.2 m",
+  "P: every finish, fitting and piece of furniture not drawn on the sheet is an illustrative proposal"
+ ],
+ "credits": [
+  "Modern Sofa by 3dimentionalben, CC BY 4.0",
+  "Dining Chair by Heliona, CC BY 4.0",
+  "Modern Bed by Ngngan, CC BY 4.0",
+  "Modern bed by ArchVibe 3D, CC BY 4.0",
+  "Modern Nightstand by Blaz Mraz, CC BY 4.0"
+ ],
+ "variant_notes": {
+  "evening": "Evening is a dusk re-render (dusk environment panorama, sun below the horizon; interior lamps and coves raised), not a grade of the day panorama."
+ }
+}

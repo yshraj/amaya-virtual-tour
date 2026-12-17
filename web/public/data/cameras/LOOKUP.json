@@ -1,0 +1,44 @@
+{
+ "camera": "LOOKUP",
+ "image": {
+  "hero": "renders/LOOKUP.webp",
+  "heroSmall": "renders/LOOKUP_1600.webp",
+  "id": "renders/LOOKUP_id.png"
+ },
+ "orientation": "landscape",
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  2560,
+  1440
+ ],
+ "position": [
+  48.0,
+  4.000004291534424,
+  95.0
+ ],
+ "quaternion": [
+  0.0,
+  0.42977166175842285,
+  -1.878591682213937e-08,
+  0.9029375910758972
+ ],
+ "lensMm": 18.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.4527331590652466,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1gallery",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

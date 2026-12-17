@@ -1,0 +1,26 @@
+/* W6 presenter mode: one quiet caption bar over the existing screens */
+.presenter { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 60; width: min(760px, calc(100vw - 32px)); padding: 14px 18px 10px; border-radius: 18px; color: var(--paper); text-align: center; }
+.presenter-cap { margin: 0 0 10px; font: 400 18px/1.35 var(--serif); }
+.presenter-row { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.presenter-dots { display: flex; gap: 6px; list-style: none; margin: 0 8px 0 0; padding: 0; }
+.presenter-dots li { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.38); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); transition: background 0.3s, box-shadow 0.3s; }
+.presenter-dots li.is-done { background: rgba(255, 255, 255, 0.6); box-shadow: none; }
+.presenter-dots li.is-on { background: var(--brass-hi); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18); }
+.presenter-btn { font: inherit; font-size: 13px; color: var(--paper); background: rgba(255, 255, 255, 0.12); border: 0; border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+.presenter-btn:hover { background: rgba(255, 255, 255, 0.2); }
+.presenter-btn.is-main { background: var(--brass-hi); color: #231a0b; }
+.presenter-btn:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 3px; }
+.presenter-hint { margin: 8px 0 0; font-size: 12px; opacity: 0.7; }
+@media (max-width: 760px) { .presenter { bottom: 12px; } .presenter-cap { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { .presenter-dots li { transition: none; } }
+/* S5: step buttons and the Sound switch in the bar */
+.presenter-btn:disabled { opacity: 0.4; cursor: default; }
+.presenter-snd { display: inline-flex; align-items: center; gap: 8px; }
+.presenter-snd > button { font: inherit; font-size: 13px; color: var(--paper); background: rgba(255, 255, 255, 0.12); border: 0; border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+.presenter-snd > button[aria-checked="true"] { background: rgba(255, 255, 255, 0.3); }
+.presenter-snd > button:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 3px; }
+.presenter-snd b { font-weight: 600; margin-left: 4px; opacity: 0.85; }
+.presenter-snd .snd-vol input[type="range"] { width: 90px; }
+/* DR-3: the sales-loop idle notice */
+.kiosk-idle { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 61; display: flex; align-items: center; gap: 16px; padding: 12px 18px; border-radius: 18px; color: var(--paper); font-size: 15px; }
+.kiosk-idle p { margin: 0; }

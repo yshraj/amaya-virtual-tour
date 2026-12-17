@@ -1,0 +1,95 @@
+{
+ "note": "Official images: publication needs the developer's written permission (N-W2, D-10).",
+ "images": {
+  "crown": {
+   "source": "amaya-research/images/official/brochure-embedded/p03-x15.jpeg",
+   "credit": "Developer render, brochure p03",
+   "size": [
+    2738,
+    1859
+   ],
+   "bytes": 127548
+  },
+  "elevation": {
+   "source": "amaya-research/images/official/website/Cam-New-002.JPEG",
+   "credit": "Developer render, official website",
+   "size": [
+    1468,
+    1080
+   ],
+   "bytes": 215796
+  },
+  "living": {
+   "source": "amaya-research/images/official/website/0001.JPEG",
+   "credit": "Developer interior render, official website",
+   "size": [
+    1652,
+    1080
+   ],
+   "bytes": 119018
+  },
+  "lobby": {
+   "source": "amaya-research/images/official/website/Lobby-Cam-001.JPEG",
+   "credit": "Developer render, official website",
+   "size": [
+    1080,
+    1182
+   ],
+   "bytes": 88560
+  },
+  "cafe": {
+   "source": "amaya-research/images/official/website/Amaya-Ami--Cafe-Cam-01.jpg",
+   "credit": "Developer render, official website",
+   "size": [
+    1481,
+    1080
+   ],
+   "bytes": 193680
+  },
+  "banquet": {
+   "source": "amaya-research/images/official/website/Amaya_Ban_Cam_02.jpg",
+   "credit": "Developer render, official website",
+   "size": [
+    1430,
+    1080
+   ],
+   "bytes": 125512
+  },
+  "toddler": {
+   "source": "amaya-research/images/official/website/Amaya-Ami-Toddler-Cam-01.jpg",
+   "credit": "Developer render, official website",
+   "size": [
+    1722,
+    1080
+   ],
+   "bytes": 191114
+  },
+  "garden": {
+   "source": "amaya-research/images/official/website/Cam-0007.JPEG",
+   "credit": "Developer render, official website",
+   "size": [
+    1430,
+    1080
+   ],
+   "bytes": 292616
+  },
+  "plan_skyvilla": {
+   "source": "amaya-research/screenshots/04-floor-plans/4bhk-skyvilla-30th-5946sqft.png",
+   "credit": "Official sales plan, brochure p14",
+   "size": [
+    4225,
+    3328
+   ],
+   "bytes": 83734
+  },
+  "plan_typical": {
+   "source": "amaya-research/screenshots/04-floor-plans/typical-floor-tower-C-4-units.png",
+   "credit": "Official sales plan, typical floor",
+   "size": [
+    4752,
+    3168
+   ],
+   "bytes": 58386
+  }
+ }
+}

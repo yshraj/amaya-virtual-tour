@@ -1,0 +1,42 @@
+{
+ "camera": "STREET",
+ "image": {
+  "hero": "renders/STREET.webp",
+  "heroSmall": "renders/STREET_1600.webp",
+  "id": "renders/STREET_id.png"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  3840,
+  2160
+ ],
+ "position": [
+  -80.0,
+  1.6500047445297241,
+  107.98539733886719
+ ],
+ "quaternion": [
+  5.006922924294496e-16,
+  -0.461864709854126,
+  2.0188748450777894e-08,
+  0.8869503736495972
+ ],
+ "lensMm": 14.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.27221882343292236,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "p3final3",
+  "sceneFingerprint": "fdf1368052f4c3979ca7",
+  "cameraSource": "visual-test/phase3/build_p3.py cam()",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

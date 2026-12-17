@@ -1,0 +1,44 @@
+{
+ "camera": "TOPB_P",
+ "image": {
+  "hero": "renders/TOPB_P.webp",
+  "heroSmall": "renders/TOPB_P_720.webp",
+  "id": "renders/TOPB_P_id.png"
+ },
+ "orientation": "portrait",
+ "size": [
+  1080,
+  2340
+ ],
+ "renderSize": [
+  1080,
+  2340
+ ],
+ "position": [
+  0.0,
+  520.0,
+  -2.2729922420694493e-05
+ ],
+ "quaternion": [
+  -0.6990318894386292,
+  0.08434312790632248,
+  0.0836099237203598,
+  0.705159604549408
+ ],
+ "lensMm": 290.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.0,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1gallery",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

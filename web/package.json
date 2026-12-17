@@ -1,0 +1,48 @@
+{
+  "name": "amaya-web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
+    "typecheck": "NEXT_TELEMETRY_DISABLED=1 tsc --noEmit",
+    "test": "vitest run",
+    "build:test": "AMAYA_DIST=out-test AMAYA_DEV_PAGES=1 NEXT_TELEMETRY_DISABLED=1 next build",
+    "test:smoke": "AMAYA_OUT=out-test NEXT_TELEMETRY_DISABLED=1 playwright test tests/e2e/smoke --project=desktop --project=phone",
+    "test:extended": "AMAYA_OUT=out-test NEXT_TELEMETRY_DISABLED=1 playwright test tests/e2e/extended --project=desktop --project=laptop --project=phone",
+    "check": "npm run typecheck && npm run test && npm run build:test && npm run test:smoke && npm run build && npm run test:buyer",
+    "serve": "node scripts/serve-static.mjs out",
+    "serve:lan": "node scripts/serve-static.mjs out --lan",
+    "build:release": "node scripts/build-release.mjs",
+    "release:manifest": "node scripts/release.mjs manifest",
+    "release:verify": "node scripts/release.mjs verify",
+    "release:backup": "node scripts/release.mjs backup",
+    "smoke:remote": "node scripts/smoke-remote.mjs",
+    "test:buyer": "AMAYA_BUYER=1 AMAYA_OUT=out NEXT_TELEMETRY_DISABLED=1 playwright test tests/e2e/buyer --project=desktop"
+  },
+  "dependencies": {
+    "maplibre-gl": "6.19.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.186.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@gltf-transform/cli": "4.5.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.186.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.1"
+  },
+  "overrides": {
+    "three": "$three"
+  },
+  "engines": {
+    "node": ">=26.13.1 <27"
+  }
+}

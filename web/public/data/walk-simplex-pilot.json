@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "home": "simplex",
+  "route": "S3-S9 (S1 pass-through)",
+  "status": "pilot-p7 (media rendered and encoded, see docs/amaya-exec-p7/INT/README.md)",
+  "eye_m": 1.5,
+  "speed_mps": 1.2,
+  "fps": 24,
+  "vfov_deg": 70,
+  "cones_deg": {
+    "landscape": 102,
+    "portrait": 43
+  },
+  "turn_max_dps": 45,
+  "lookahead_m": 1.6,
+  "reverse": "scrubbing backwards plays this clip in reverse; the camera still faces the forward direction",
+  "segments": [
+    {
+      "id": "S3-S9_p7d",
+      "from": "S3",
+      "to": "S9",
+      "frames": 241,
+      "fps": 24,
+      "length_m": 6.625,
+      "duration_s": 10.0,
+      "walk_s": 9.497,
+      "clips": [
+        {
+          "tier": "1080p-g12",
+          "path": "media/walk_p7/pilot/S3-S9_p7d.h264_1080_g12.mp4",
+          "bytes": 7545012,
+          "keyframe_interval": 12
+        },
+        {
+          "tier": "1080p-g6",
+          "path": "media/walk_p7/pilot/S3-S9_p7d.h264_1080_g6.mp4",
+          "bytes": 8723032,
+          "keyframe_interval": 6
+        },
+        {
+          "tier": "720p-g12",
+          "path": "media/walk_p7/pilot/S3-S9_p7d.h264_720_g12.mp4",
+          "bytes": 3563468,
+          "keyframe_interval": 12
+        },
+        {
+          "tier": "720p-g6",
+          "path": "media/walk_p7/pilot/S3-S9_p7d.h264_720_g6.mp4",
+          "bytes": 4178229,
+          "keyframe_interval": 6
+        }
+      ],
+      "beats": [
+        {
+          "t": 0.0,
+          "kind": "start",
+          "label": "S3 living and dining; the camera eases from the node look and starts walking",
+          "angle_deg": 0.0,
+          "duration_s": 1.0
+        },
+        {
+          "t": 4.376,
+          "kind": "hallway",
+          "label": "Hallway (S1): pass-through, no stop",
+          "angle_deg": 0.0,
+          "duration_s": 0.0
+        },
+        {
+          "t": 4.626,
+          "kind": "door-slow",
+          "label": "slow to 0.45 m/s at the bedroom 1 threshold",
+          "angle_deg": 0.0,
+          "duration_s": 1.0
+        },
+        {
+          "t": 5.626,
+          "kind": "walk-and-turn",
+          "label": "step into bedroom 1 at 0.6 m/s; the camera turns to the S9 look (<= 30 deg/s, smooth ramp over the last 2.5 s)",
+          "angle_deg": 31.6,
+          "duration_s": 3.871
+        },
+        {
+          "t": 9.497,
+          "kind": "stop",
+          "label": "stop at the S9 position (0.5 s); the hand-over is the same position and heading",
+          "angle_deg": 0.0,
+          "duration_s": 0.5
+        }
+      ],
+      "honest": "none",
+      "honest_note": "seamless hand-over at S9: same position and heading as the node look (simplex2.json S9 look_lon = 135.0); no cut",
+      "heading_start": 166.6,
+      "heading_end": 135.0,
+      "heading_target": 135.0,
+      "residual_deg": 0.0,
+      "yaw_rate_max_dps": 25.05,
+      "yaw_lead_max_deg": 18.0,
+      "yaw_lead_gt60_frames": 0,
+      "speed_min_mps": 0.05,
+      "speed_max_mps": 1.2,
+      "bounds": {
+        "x": [
+          -1.15,
+          3.45
+        ],
+        "y": [
+          0.95,
+          4.15
+        ]
+      },
+      "poses_ref": "visual-test/phase7/walk/out/poses_S3-S9_p7d.json",
+      "grade": "S9 R/B ramp (grade_master sidecar, per-frame grade_ramp 0 at S3 to 1 at S9); S3 and S1 raw",
+      "exposure": 0.3,
+      "exposure_source": "visual-test/phase7/interiors_v2/out/simplex_v2/simplex_{S1,S3,S9}_day_v2.json (exposure 0.3); S3 check against simplex_p7_S3 (128 spp, current scene)",
+      "checks": {
+        "clearance_min_m": 0.424,
+        "start_arrival_L": "GOOD",
+        "start_arrival_P": "GOOD",
+        "end_arrival_L": "AWKWARD",
+        "end_arrival_P": "AWKWARD",
+        "end_links_L": [],
+        "end_links_P": [],
+        "end_centre_m": 2.2
+      }
+    }
+  ],
+  "notes": [
+    "S7 out of the pilot (R-7 not adopted; no vestibule door in the render scene).",
+    "Stops only at S3 (start) and S9 (end, 0.5 s). S1 is a pass-through beat.",
+    "P7 INT fix: end look re-aimed to 135.0 (furnished probe, see INT README); room speed 0.6 m/s; end yaw smooth ramp.",
+    "Earlier pilot S3-S9 (318 frames, end -70) is kept untouched for comparison."
+  ]
+}

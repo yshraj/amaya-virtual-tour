@@ -1,0 +1,667 @@
+{
+  "home": "simplex",
+  "title": "3 BHK simplex, SBA 2,627 sq ft",
+  "source": "amaya-research/screenshots/04-floor-plans/3bhk-simplex-2627sqft.png (official brochure sheet p11), printed sizes; cross-checked on 2026-11-27 against the sheet at 89.1 px/m",
+  "frame": "local metres: +x east (long balcony / highway), +y north, +z up; origin = south-west inner corner of the Living & dining floor. Panorama centre faces +x for every node (one shared world heading).",
+  "to_site": {
+    "dx": 9.0,
+    "dy": -16.2,
+    "tolerance_m": 0.2,
+    "note": "site = local + (dx, dy); tower-local frame of web/public/data/plans/simplex.json. Used only to place minimap dots (A)."
+  },
+  "provenance_key": {
+    "S": "read from the official sheet (position, printed size, door swing, drawn fittings)",
+    "A": "assumption, labelled illustrative in the product",
+    "P": "our design proposal"
+  },
+  "heights": {
+    "slab_soffit_m": 3.05,
+    "false_ceiling_m": 2.85,
+    "kitchen_ceiling_m": 2.75,
+    "door_m": 2.4,
+    "balustrade_m": 1.1,
+    "eye_m": 1.5,
+    "note": "MEASURED (CGI, +-0.035 m): floor-to-floor 3.445 m, from the tower model (arch-location-open/01_ARCHITECTURE_FACTS.md row 3). A: ceilings, door height and rail height are assumed"
+  },
+  "rooms": [
+    {
+      "id": "living-dining",
+      "name": "Living & dining",
+      "printed": "14'0\"X23'0\"",
+      "rect": [
+        0.0,
+        0.0,
+        4.27,
+        7.04
+      ],
+      "prov": "S",
+      "tol_m": 0.15,
+      "rects_extra": [
+        [
+          -0.12,
+          7.04,
+          0.97,
+          7.95
+        ]
+      ],
+      "note_b2": "B2 2026-12-10: the passage from the dining end to the Bedroom 3 door (x -0.12..0.97, y 7.04..7.95) is part of Living & dining (it had no room rectangle)"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "printed": "12'6\"X9'9\"",
+      "rect": [
+        0.97,
+        7.04,
+        4.94,
+        10.0
+      ],
+      "prov": "S",
+      "tol_m": 0.15
+    },
+    {
+      "id": "vestibule",
+      "name": "Vestibule",
+      "printed": "7'6\"X7'0\"",
+      "rect": [
+        -2.62,
+        2.53,
+        0.0,
+        4.68
+      ],
+      "prov": "S",
+      "note": "sheet grid read 2026-11-27: west boundary x=-2.64 (earlier -2.84 was 0.2 m off); printed 7'6\"x7'0\" is the room as drawn between door swings",
+      "tol_m": 0.25,
+      "rects_extra": [
+        [
+          -2.62,
+          4.68,
+          -1.52,
+          4.91
+        ]
+      ],
+      "note_b2": "B2 2026-12-10: door pocket for the inward main-door leaf (A: depth 0.23 m, length 1.10 m)"
+    },
+    {
+      "id": "powder",
+      "name": "Powder",
+      "printed": "7'3\"X4'0\"",
+      "rect": [
+        -2.58,
+        4.83,
+        -0.22,
+        6.32
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "duct",
+      "name": "Duct",
+      "printed": "7'3\"X3'0\"",
+      "rect": [
+        -2.58,
+        6.4,
+        -0.22,
+        7.9
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "toilet",
+      "name": "Toilet (Bedroom 3 en-suite)",
+      "printed": "7'3\"X5'0\"",
+      "rect": [
+        -2.55,
+        7.95,
+        -0.25,
+        9.0
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "bedroom-1",
+      "name": "Bedroom 1",
+      "printed": "11'3\"X11'0\"",
+      "rect": [
+        -3.84,
+        -0.86,
+        -0.35,
+        2.53
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "bedroom-2",
+      "name": "Bedroom 2",
+      "printed": "17'0\"X12'3\"",
+      "rect": [
+        -9.36,
+        -0.3,
+        -4.0,
+        3.63
+      ],
+      "prov": "S",
+      "bay": [
+        -4.0,
+        2.69,
+        -2.78,
+        3.63
+      ],
+      "tol_m": 0.25,
+      "rects_extra": [
+        [
+          -4.0,
+          2.69,
+          -2.62,
+          3.63
+        ]
+      ],
+      "note_b2": "the bay (x -4.0..-2.78) and the doorway through the bay east wall (to x -2.62) belong to Bedroom 2; B2 2026-12-10 (was the injected 'passage' rectangle in the viewer)"
+    },
+    {
+      "id": "toilet-2",
+      "name": "Toilet 2",
+      "printed": "11'0\"X6'3\"",
+      "rect": [
+        -9.45,
+        3.68,
+        -5.97,
+        5.78
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "arrival-court",
+      "name": "Arrival court",
+      "printed": "15'6\"X19'0\"",
+      "rect": [
+        -7.64,
+        3.78,
+        -2.62,
+        10.1
+      ],
+      "prov": "S",
+      "note": "west edge is drawn open on the sheet; modelled closed (A)",
+      "tol_m": 0.25
+    },
+    {
+      "id": "private-lift",
+      "name": "Private lift",
+      "printed": "8'6\"X6'6\"",
+      "rect": [
+        -5.7,
+        10.1,
+        -2.9,
+        12.5
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "bedroom-3",
+      "name": "Bedroom 3",
+      "printed": "11'0\"X16'0\"",
+      "rect": [
+        -2.55,
+        7.95,
+        0.9,
+        14.3
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "store",
+      "name": "Store",
+      "printed": "4'0\"X4'9\"",
+      "rect": [
+        1.6,
+        10.0,
+        2.45,
+        11.2
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "wash",
+      "name": "Wash",
+      "printed": "8'0\"X5'6\"",
+      "rect": [
+        2.55,
+        10.0,
+        4.94,
+        11.5
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "balcony-east",
+      "name": "Balcony",
+      "printed": "4'0\"X25'0\"",
+      "rect": [
+        4.32,
+        -1.6,
+        5.64,
+        6.13
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    },
+    {
+      "id": "balcony-south",
+      "name": "Balcony",
+      "printed": "14'3\"X4'9\"",
+      "rect": [
+        -0.35,
+        -1.6,
+        4.32,
+        -0.05
+      ],
+      "prov": "S",
+      "tol_m": 0.25
+    }
+  ],
+  "doors": [
+    {
+      "id": "entry",
+      "wall": "vestibule W (court side)",
+      "axis": "x",
+      "at": -2.7,
+      "span": [
+        3.75,
+        4.88
+      ],
+      "hinge": "north end (-2.70, 4.88)",
+      "swing": "into the vestibule (sheet: leaf drawn open against the vestibule north wall). B2 2026-12-10: corrected from 'into arrival court' (F1/D-1); the vestibule north wall has a door pocket (x -2.62..-1.52, y 4.68..4.91) so the 1.13 m leaf lies flat at 90 deg",
+      "state_in_render": "open 90 deg (into the vestibule)",
+      "prov": "S (position, hinge side, swing side); A (pocket depth 0.23 m)"
+    },
+    {
+      "id": "vest-bed1",
+      "wall": "bedroom 1 N",
+      "axis": "y",
+      "at": 2.455,
+      "span": [
+        -1.23,
+        -0.3725
+      ],
+      "hinge": "east end",
+      "swing": "into bedroom 1",
+      "state_in_render": "open 92 deg",
+      "prov": "S"
+    },
+    {
+      "id": "vest-bed2",
+      "wall": "vestibule W, south part = bedroom 2 bay E wall",
+      "axis": "x",
+      "at": -2.7,
+      "span": [
+        2.69,
+        3.58
+      ],
+      "hinge": "north end (-2.70, 3.58)",
+      "swing": "into bedroom 2 bay (west); the open leaf lies along the court south wall",
+      "state_in_render": "open 90 deg",
+      "prov": "S (sheet: vertical door x -2.65, y 2.67..3.59, 0.8 m south of the main door, hinge north, swings west). B2 2026-12-10: replaces 'court-bed2' (which was an opening in the arrival-court south wall, a modelling error)"
+    },
+    {
+      "id": "vest-powder",
+      "wall": "NOT MODELLED (G1 2026-12-10)",
+      "axis": "y",
+      "at": 4.755,
+      "span": [
+        -1.1,
+        -0.35
+      ],
+      "swing": "none: the closed leaf in the vestibule north wall (wrong wall vs the sheet; the console group stands in front of it) was removed. The sheet's powder door is on the powder room's EAST wall (x about -0.26, y 5.05..5.80, hinge south, swings west) behind the dining sideboard: not modelled, owner question.",
+      "state_in_render": "absent",
+      "prov": "S (sheet shows a solid vestibule north wall)"
+    },
+    {
+      "id": "bed2-toilet2",
+      "wall": "bedroom 2 N",
+      "axis": "y",
+      "at": 3.705,
+      "span": [
+        -7.45,
+        -6.6
+      ],
+      "hinge": "east end",
+      "swing": "into toilet 2",
+      "state_in_render": "open 92 deg",
+      "prov": "S"
+    },
+    {
+      "id": "corridor-bed3",
+      "wall": "bedroom 3 S",
+      "axis": "y",
+      "at": 7.975,
+      "span": [
+        0.0,
+        0.875
+      ],
+      "hinge": "east end",
+      "swing": "into bedroom 3",
+      "state_in_render": "open 90 deg (F3: leaf at the bedroom face)",
+      "prov": "S (swing side read from the sheet at 1:90, approximate)"
+    },
+    {
+      "id": "bed3-toilet",
+      "wall": "en-suite N",
+      "axis": "y",
+      "at": 9.075,
+      "span": [
+        -1.05,
+        -0.25
+      ],
+      "hinge": "east end",
+      "swing": "into en-suite",
+      "state_in_render": "open 92 deg",
+      "prov": "S"
+    },
+    {
+      "id": "kitchen-store",
+      "wall": "kitchen N",
+      "axis": "y",
+      "at": 10.075,
+      "span": [
+        1.45,
+        2.25
+      ],
+      "swing": "into store",
+      "state_in_render": "closed",
+      "prov": "S (position approximate)"
+    },
+    {
+      "id": "kitchen-wash",
+      "wall": "kitchen N",
+      "axis": "y",
+      "at": 10.075,
+      "span": [
+        2.35,
+        3.1
+      ],
+      "swing": "into wash",
+      "state_in_render": "closed",
+      "prov": "S (position approximate)"
+    },
+    {
+      "id": "lift",
+      "wall": "private lift S (arrival court N)",
+      "axis": "y",
+      "at": 10.1,
+      "span": [
+        -4.84,
+        -3.79
+      ],
+      "hinge": "n/a (sliding)",
+      "swing": "lift car (closed in render; opens into the arrival court)",
+      "state_in_render": "closed",
+      "prov": "S (lift 8'6\"x6'6\" on the plan; door centred on the lift south wall, A on width)"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "S0",
+      "room": "arrival-court",
+      "xy": [
+        -4.3,
+        8.6
+      ],
+      "look_at": [
+        -4.3,
+        11.6
+      ],
+      "prov": "P",
+      "note": "court, looking at the entry door; 0.9+ m from the bench, console and planter",
+      "name": "Arrival court"
+    },
+    {
+      "id": "S1",
+      "room": "vestibule",
+      "xy": [
+        -1.2,
+        3.7
+      ],
+      "look_at": [
+        3.0,
+        3.6
+      ],
+      "prov": "P",
+      "note": "vestibule, looking east into the living room",
+      "name": "Vestibule"
+    },
+    {
+      "id": "S2",
+      "room": "living-dining",
+      "xy": [
+        0.95,
+        2.3
+      ],
+      "look_at": [
+        4.3,
+        0.4
+      ],
+      "prov": "P",
+      "note": "pilot",
+      "name": "Living room"
+    },
+    {
+      "id": "S3",
+      "room": "living-dining",
+      "xy": [
+        3.45,
+        4.15
+      ],
+      "look_at": [
+        0.3,
+        3.4
+      ],
+      "prov": "P",
+      "note": "pilot hub: living/dining seam, 0.70 m from sofa A's NE corner, 0.9+ m from dining chairs",
+      "name": "Living and dining"
+    },
+    {
+      "id": "S4",
+      "room": "living-dining",
+      "xy": [
+        3.5,
+        5.2
+      ],
+      "look_at": [
+        4.8984,
+        1.3994
+      ],
+      "prov": "P",
+      "note": "pilot: dining/kitchen, 0.87 m from the east sheer stack",
+      "name": "Dining and kitchen"
+    },
+    {
+      "id": "S5",
+      "room": "kitchen",
+      "xy": [
+        2.95,
+        8.6
+      ],
+      "look_at": [
+        3.2115,
+        5.6114
+      ],
+      "prov": "P",
+      "name": "Kitchen"
+    },
+    {
+      "id": "S6",
+      "room": "balcony-east",
+      "xy": [
+        4.98,
+        1.1
+      ],
+      "look_at": [
+        4.98,
+        5.0
+      ],
+      "prov": "P",
+      "name": "Balcony",
+      "note": "balcony, looking north along the deck towards the lounge pair and the living room; 1.8 m from the corner planter"
+    },
+    {
+      "id": "S7",
+      "room": "bedroom-2",
+      "xy": [
+        -7.4,
+        1.9
+      ],
+      "look_at": [
+        -4.5063,
+        1.1084
+      ],
+      "prov": "P",
+      "note": "bedroom 2, facing the bed",
+      "name": "Bedroom 2"
+    },
+    {
+      "id": "S8",
+      "room": "toilet-2",
+      "xy": [
+        -7.6,
+        4.75
+      ],
+      "look_at": [
+        -8.7238,
+        1.9684
+      ],
+      "prov": "P",
+      "note": "toilet 2, facing the WC from the room's clear south-east side (F5b 2026-12-01: moved to (-6.6, 5.0) so the node is 0.45 m from the nearest wall and 0.5 m from the linen cabinet; look_lon 140 at the WC; was xy (-6.15, 5.63), 0.15 m from the east wall)",
+      "name": "Toilet 2"
+    },
+    {
+      "id": "S9",
+      "room": "bedroom-1",
+      "xy": [
+        -1.05,
+        -0.4
+      ],
+      "look_at": [
+        -2.78,
+        0.5
+      ],
+      "prov": "P",
+      "note": "bedroom 1, facing the bed",
+      "name": "Bedroom 1"
+    },
+    {
+      "id": "S10",
+      "room": "bedroom-3",
+      "xy": [
+        0.2,
+        10.0
+      ],
+      "look_at": [
+        -2.0469,
+        11.9879
+      ],
+      "prov": "P",
+      "note": "bedroom 3, facing the bed",
+      "name": "Bedroom 3"
+    }
+  ],
+  "assumptions": [
+    "S (2026-12-14): round structural column at the balcony south-east corner, centre (4.545, -0.526), diameter 0.95, +-0.1 (solid circle on the sheet, same fill as the other structural column). A: it runs from the deck to the balcony soffit, plaster finish. A: the south balcony planter (not on the sheet) stands at (0.30, -1.08), clear of the column",
+    "A: windows and glazing are not drawn on the sheet; the thin outer lines to the balconies are read as full-height sliding glazing (as in the official CGIs and the sample flat)",
+    "A: ceiling heights, door heights, wall thicknesses (0.15 interior, 0.2 exterior), sill heights, kitchen window (4.94, 8.95..9.75, sill 1.15)",
+    "A: site offset of the local frame has a tolerance of about 0.2 m",
+    "P: every finish, fitting and piece of furniture not drawn on the sheet is an illustrative proposal"
+  ],
+  "node_rules": [
+    "P: eye height 1.5 m; stand where a person would stand, in the room's walking space",
+    "P: at least 0.65 m from furniture taller than 0.7 m (sofas, armchairs, tall units, plants), 0.35 m from low furniture (tables, consoles), 0.9 m from sheers",
+    "P: not within 0.5 m (plan) of a downlight, pendant or lamp; no node inside a swing arc or on a rug edge",
+    "P: neighbouring nodes about 2-3 m apart so a forward glide of ~1 s reads as walking pace"
+  ],
+  "heading_contract": "Panorama u=0.5 is east (+x) for every node; u increases to the right = towards south (-y): u=0.25 north, 0.5 east, 0.75 south, 0.0/1.0 west. Verified by the plan geometry and tools/env_heading_test.py. The viewer applies lon=(u-0.5)*360 with lon>0 to the right.",
+  "graph": [
+    [
+      "S0",
+      "S1"
+    ],
+    [
+      "S1",
+      "S7"
+    ],
+    [
+      "S1",
+      "S3"
+    ],
+    [
+      "S1",
+      "S9"
+    ],
+    [
+      "S2",
+      "S3"
+    ],
+    [
+      "S3",
+      "S4"
+    ],
+    [
+      "S3",
+      "S6"
+    ],
+    [
+      "S4",
+      "S5"
+    ],
+    [
+      "S4",
+      "S10"
+    ],
+    [
+      "S7",
+      "S8"
+    ],
+    [
+      "S2",
+      "S6"
+    ]
+  ],
+  "graph_note": "walkable links between nodes; each link passes through the door/opening named in 'via' when present B2 2026-12-10: S1-S7 (vestibule to Bedroom 2 through the vestibule door) replaces S0-S7.",
+  "graph_via": {
+    "S0-S1": "entry",
+    "S1-S7": "vest-bed2",
+    "S1-S9": "vest-bed1",
+    "S4-S10": "corridor-bed3",
+    "S7-S8": "bed2-toilet2",
+    "S3-S6": "sliding glazing (A)",
+    "S2-S6": "sliding glazing (A)"
+  },
+  "aliases": {
+    "arrival-court": "S0",
+    "vestibule": "S1",
+    "living-dining": "S3",
+    "kitchen": "S5",
+    "toilet-2": "S8",
+    "bedroom-1": "S9",
+    "bedroom-2": "S7",
+    "bedroom-3": "S10",
+    "balcony": "S6",
+    "balcony-2": "S6"
+  },
+  "aliases_note": "old N5 room ids (web/public/data/tours/simplex.json) -> new node ids; used so old view=tour&room=<id> links keep working. WP-D1 (2026-11-28): 'toilet' (the Bedroom 3 en-suite) and 'powder' have no viewpoint and were removed, not pointed at another room (the G-7 note applies). 'balcony-2' (the balcony-south room) has no node of its own; it lands on S6, the only balcony viewpoint (named 'Balcony' on the sheet, as is 'balcony').",
+  "b2_changes_2026-12-10": [
+    "Bedroom 2 door moved from an opening in the arrival-court south wall to the vestibule side (door 'vest-bed2'); court south wall continuous except the Bedroom 2 to Toilet 2 door.",
+    "Main door swings into the vestibule (hinge north end); door pocket added to the vestibule north wall.",
+    "Vestibule console group moved 0.91 m east (out of the leaf sweep); entry-wall bench removed (stood in the Bedroom 2 doorway).",
+    "Threshold floor strips at every walkable doorway; false-ceiling board top faces and slat back faces removed (hidden); see docs/amaya-audit-2026-12-10/implementation/B2_GEOMETRY_REPORT.md.",
+    "Known sheet differences left as they were (not approved): powder door (sheet: east wall, model: vestibule north wall, closed), Bedroom 3 en-suite door (sheet: east wall of the toilet), Bedroom 3 door y, kitchen store/wash doors.",
+    "G1 2026-12-10: shoe cabinet trimmed 0.28 m at its west end (x -2.30..-1.35); vestibule console group moved a further 0.12 m east (x -1.42..-0.22, centred on the solid wall); vestibule powder door (closed leaf) and its handle removed (solid wall, as on the sheet); Bedroom 1 wardrobe last bay removed (x end -1.5, was -0.95; the Bedroom 1 door leaf cut through it); entry bench stays removed (no free position); en-suite, Bedroom 3, store and wash doors unchanged (see docs/amaya-audit-2026-12-10/implementation/G1_GEOMETRY_REVIEW.md)."
+  ]
+}

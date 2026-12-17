@@ -1,0 +1,501 @@
+{
+ "simplex": [
+  {
+   "id": "S0",
+   "name": "Arrival court",
+   "xy": [
+    -5.2,
+    6.6
+   ],
+   "look_lon": -137.4,
+   "clearance": 1.0,
+   "centre": 1.94,
+   "cone_min_L": 1.43,
+   "links_in_L": [],
+   "verdict_L": "DEAD",
+   "cone_min_P": 1.53,
+   "links_in_P": [],
+   "verdict_P": "DEAD"
+  },
+  {
+   "id": "S1",
+   "name": "Vestibule",
+   "xy": [
+    -1.2,
+    3.7
+   ],
+   "look_lon": 1.4,
+   "clearance": 0.83,
+   "centre": 5.25,
+   "cone_min_L": 1.15,
+   "links_in_L": [
+    "S3"
+   ],
+   "verdict_L": "GOOD",
+   "cone_min_P": 5.25,
+   "links_in_P": [
+    "S3"
+   ],
+   "verdict_P": "GOOD"
+  },
+  {
+   "id": "S2",
+   "name": "Living room",
+   "xy": [
+    0.95,
+    2.3
+   ],
+   "look_lon": 29.6,
+   "clearance": 0.56,
+   "centre": 3.57,
+   "cone_min_L": 3.1,
+   "links_in_L": [
+    "S6"
+   ],
+   "verdict_L": "GOOD",
+   "cone_min_P": 3.13,
+   "links_in_P": [
+    "S6"
+   ],
+   "verdict_P": "GOOD"
+  },
+  {
+   "id": "S3",
+   "name": "Living and dining",
+   "xy": [
+    3.45,
+    4.15
+   ],
+   "look_lon": 166.6,
+   "clearance": 0.6,
+   "centre": 6.3,
+   "cone_min_L": 3.34,
+   "links_in_L": [
+    "S1",
+    "S2"
+   ],
+   "verdict_L": "GOOD",
+   "cone_min_P": 3.39,
+   "links_in_P": [
+    "S1"
+   ],
+   "verdict_P": "GOOD"
+  },
+  {
+   "id": "S4",
+   "name": "Dining and kitchen",
+   "xy": [
+    3.5,
+    5.2
+   ],
+   "look_lon": 69.8,
+   "clearance": 0.55,
+   "centre": 1.59,
+   "cone_min_L": 0.58,
+   "links_in_L": [
+    "S3"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 0.83,
+   "links_in_P": [],
+   "verdict_P": "DEAD"
+  },
+  {
+   "id": "S5",
+   "name": "Kitchen",
+   "xy": [
+    2.95,
+    8.6
+   ],
+   "look_lon": 5.9,
+   "clearance": 1.13,
+   "centre": 1.76,
+   "cone_min_L": 1.57,
+   "links_in_L": [],
+   "verdict_L": "DEAD",
+   "cone_min_P": 1.75,
+   "links_in_P": [],
+   "verdict_P": "DEAD"
+  },
+  {
+   "id": "S6",
+   "name": "Balcony",
+   "xy": [
+    4.98,
+    1.1
+   ],
+   "look_lon": -90.0,
+   "clearance": 0.32,
+   "centre": 4.85,
+   "cone_min_L": 0.41,
+   "links_in_L": [
+    "S3"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 0.91,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "S7",
+   "name": "Bedroom 2",
+   "xy": [
+    -7.4,
+    1.9
+   ],
+   "look_lon": 10.0,
+   "clearance": 0.78,
+   "centre": 3.93,
+   "cone_min_L": 2.21,
+   "links_in_L": [],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 3.67,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "S8",
+   "name": "Toilet 2",
+   "xy": [
+    -6.15,
+    5.63
+   ],
+   "look_lon": 139.1,
+   "clearance": 0.03,
+   "centre": 0.04,
+   "cone_min_L": 0.03,
+   "links_in_L": [
+    "S7"
+   ],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 0.03,
+   "links_in_P": [],
+   "verdict_P": "AT WALL"
+  },
+  {
+   "id": "S9",
+   "name": "Bedroom 1",
+   "xy": [
+    -1.15,
+    0.95
+   ],
+   "look_lon": 169.6,
+   "clearance": 1.04,
+   "centre": 1.9,
+   "cone_min_L": 1.77,
+   "links_in_L": [],
+   "verdict_L": "DEAD",
+   "cone_min_P": 1.89,
+   "links_in_P": [],
+   "verdict_P": "DEAD"
+  },
+  {
+   "id": "S10",
+   "name": "Bedroom 3",
+   "xy": [
+    0.15,
+    13.0
+   ],
+   "look_lon": 137.7,
+   "clearance": 0.15,
+   "centre": 2.94,
+   "cone_min_L": 1.01,
+   "links_in_L": [],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 2.35,
+   "links_in_P": [],
+   "verdict_P": "AT WALL"
+  }
+ ],
+ "duplex_lower": [
+  {
+   "id": "D0",
+   "name": "Arrival court",
+   "xy": [
+    4.9,
+    6.0
+   ],
+   "look_lon": 47.8,
+   "clearance": 0.68,
+   "centre": 2.56,
+   "cone_min_L": 1.79,
+   "links_in_L": [
+    "D1"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 2.04,
+   "links_in_P": [
+    "D1"
+   ],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D1",
+   "name": "Vestibule",
+   "xy": [
+    7.36,
+    3.31
+   ],
+   "look_lon": 30.0,
+   "clearance": 0.2,
+   "centre": 0.91,
+   "cone_min_L": 0.47,
+   "links_in_L": [
+    "D2"
+   ],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 0.59,
+   "links_in_P": [
+    "D2"
+   ],
+   "verdict_P": "AT WALL"
+  },
+  {
+   "id": "D2",
+   "name": "Double-height living room",
+   "xy": [
+    10.56,
+    1.87
+   ],
+   "look_lon": -6.1,
+   "clearance": 1.9,
+   "centre": 3.2,
+   "cone_min_L": 2.8,
+   "links_in_L": [],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 3.18,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D3",
+   "name": "Double-height living room",
+   "xy": [
+    8.74,
+    1.01
+   ],
+   "look_lon": 6.2,
+   "clearance": 0.08,
+   "centre": 4.33,
+   "cone_min_L": 4.27,
+   "links_in_L": [
+    "D2"
+   ],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 4.27,
+   "links_in_P": [],
+   "verdict_P": "AT WALL"
+  },
+  {
+   "id": "D4",
+   "name": "Stair (dog-leg)",
+   "xy": [
+    6.7,
+    -0.25
+   ],
+   "look_lon": -86.0,
+   "clearance": 0.19,
+   "centre": 0.94,
+   "cone_min_L": 0.23,
+   "links_in_L": [
+    "D1",
+    "D9"
+   ],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 0.44,
+   "links_in_P": [
+    "D1",
+    "D9"
+   ],
+   "verdict_P": "AT WALL"
+  },
+  {
+   "id": "D5",
+   "name": "Dining",
+   "xy": [
+    11.41,
+    6.77
+   ],
+   "look_lon": -134.1,
+   "clearance": 0.12,
+   "centre": 3.06,
+   "cone_min_L": 2.01,
+   "links_in_L": [
+    "D6"
+   ],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 2.21,
+   "links_in_P": [
+    "D6"
+   ],
+   "verdict_P": "AT WALL"
+  },
+  {
+   "id": "D6",
+   "name": "Kitchen",
+   "xy": [
+    8.1,
+    10.5
+   ],
+   "look_lon": -142.2,
+   "clearance": 0.95,
+   "centre": 1.2,
+   "cone_min_L": 0.95,
+   "links_in_L": [],
+   "verdict_L": "DEAD",
+   "cone_min_P": 0.99,
+   "links_in_P": [],
+   "verdict_P": "DEAD"
+  },
+  {
+   "id": "D7",
+   "name": "Double-height balcony",
+   "xy": [
+    12.26,
+    4.75
+   ],
+   "look_lon": 90.0,
+   "clearance": 1.16,
+   "centre": 40.0,
+   "cone_min_L": 1.9,
+   "links_in_L": [
+    "D2"
+   ],
+   "verdict_L": "GOOD",
+   "cone_min_P": 4.05,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D8",
+   "name": "Bedroom 1",
+   "xy": [
+    4.2,
+    3.4
+   ],
+   "look_lon": 112.8,
+   "clearance": 0.46,
+   "centre": 3.16,
+   "cone_min_L": 2.85,
+   "links_in_L": [],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 2.91,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  }
+ ],
+ "duplex_upper": [
+  {
+   "id": "D9",
+   "name": "Upper landing / gallery",
+   "xy": [
+    8.7,
+    5.4
+   ],
+   "look_lon": 168.4,
+   "clearance": 0.92,
+   "centre": 2.65,
+   "cone_min_L": 1.46,
+   "links_in_L": [
+    "D10"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 1.59,
+   "links_in_P": [
+    "D10"
+   ],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D10",
+   "name": "Bedroom 2",
+   "xy": [
+    3.7,
+    3.0
+   ],
+   "look_lon": 104.9,
+   "clearance": 0.85,
+   "centre": 2.62,
+   "cone_min_L": 2.53,
+   "links_in_L": [
+    "D14"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 2.53,
+   "links_in_P": [
+    "D14"
+   ],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D11",
+   "name": "Toilet 2",
+   "xy": [
+    2.93,
+    4.59
+   ],
+   "look_lon": -155.2,
+   "clearance": 0.47,
+   "centre": 2.26,
+   "cone_min_L": 1.05,
+   "links_in_L": [],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 1.44,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D12",
+   "name": "Bedroom 3",
+   "xy": [
+    10.9,
+    7.2
+   ],
+   "look_lon": -90.0,
+   "clearance": 0.53,
+   "centre": 2.96,
+   "cone_min_L": 0.65,
+   "links_in_L": [],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 1.39,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D13",
+   "name": "Bedroom 4",
+   "xy": [
+    8.9,
+    12.75
+   ],
+   "look_lon": 136.0,
+   "clearance": 0.83,
+   "centre": 2.46,
+   "cone_min_L": 1.77,
+   "links_in_L": [
+    "D9"
+   ],
+   "verdict_L": "AWKWARD",
+   "cone_min_P": 1.93,
+   "links_in_P": [],
+   "verdict_P": "AWKWARD"
+  },
+  {
+   "id": "D14",
+   "name": "Balcony 17'0\"x3'6\" (upper)",
+   "xy": [
+    2.54,
+    -0.64
+   ],
+   "look_lon": 90.0,
+   "clearance": 0.04,
+   "centre": 0.04,
+   "cone_min_L": 0.04,
+   "links_in_L": [],
+   "verdict_L": "AT WALL",
+   "cone_min_P": 0.04,
+   "links_in_P": [],
+   "verdict_P": "AT WALL"
+  }
+ ]
+}

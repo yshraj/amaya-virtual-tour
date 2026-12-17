@@ -1,0 +1,119 @@
+/* Walkthrough v2 styles. Scoped to the tour2 classes; the shared .tour block styles stay in globals.css (owned by U-1). */
+.tour2-stage { position: absolute; inset: 0; cursor: grab; touch-action: none; outline: none; opacity: 0; transition: opacity 0.45s var(--ease); }
+.tour2-stage.is-shown { opacity: 1; }
+/* a link's film: full-frame over the stage, cross-fading in at the start and out at the landing (the static view is underneath) */
+.tour2-clip { position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%; object-fit: cover; background: #0e0f12;
+  opacity: 0; pointer-events: none; transition: opacity 0.35s var(--ease); }
+.tour2-clip.is-on { opacity: 1; }
+.tour2-stage:active { cursor: grabbing; }
+.tour2-stage:focus-visible { box-shadow: inset 0 0 0 2px var(--glass-tone); }
+.tour2-canvas { display: block; width: 100%; height: 100%; }
+
+.tour2-spots { position: absolute; inset: 0; z-index: 4; pointer-events: none; overflow: hidden; }
+.tour2-marker { position: absolute; left: 0; top: 0; width: 44px; height: 44px; padding: 0; border: 0; background: none; pointer-events: auto;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; will-change: transform; }
+.tour2-marker i { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(236, 230, 219, 0.9); background: rgba(21, 23, 27, 0.35); transition: background 0.2s, transform 0.2s; }
+.tour2-marker:hover i, .tour2-marker:focus-visible i { background: rgba(201, 164, 106, 0.55); transform: scale(1.08); }
+.tour2-marker:focus-visible { outline: none; }
+.tour2-marker:focus-visible i { box-shadow: 0 0 0 2px var(--glass-tone), 0 0 0 5px rgba(157, 178, 194, 0.3); }
+.tour2-marker span { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: var(--sans); font-size: 14px;
+  padding: 3px 9px; border-radius: var(--radius-s); background: rgba(21, 23, 27, 0.6); color: var(--paper-2); }
+.tour2-marker[data-label="off"] span { display: none; }
+.tour2-marker[data-label-pos="above"] span { top: auto; bottom: 46px; }   /* WP-X1: the name moves above its marker when the spot below is taken */
+
+.tour2-dh { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px;
+  background: #121418; }
+.tour2-dh-frame { position: relative; width: min(92vw, 1100px, calc(56vh * 1920 / 1080)); aspect-ratio: 1920 / 1080; animation: tour2-in 0.5s var(--ease) both; transition: transform 0.8s var(--ease), opacity 0.8s var(--ease); }
+.tour2-dh-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.tour2-dh.is-leaving .tour2-dh-frame { transform: scale(3.2); opacity: 0; }
+.tour2-dh-dot { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; padding: 0; border-radius: 50%; border: 1px solid var(--paper);
+  background: rgba(21, 23, 27, 0.5); cursor: pointer; }
+.tour2-dh-dot:hover { background: var(--brass); outline: none; box-shadow: 0 0 0 3px rgba(201, 164, 106, 0.35); }
+.tour2-dh-dot:focus-visible { background: rgba(21, 23, 27, 0.5); outline: 2px solid var(--glass-tone); outline-offset: 3px; box-shadow: none; }
+.tour2-dh-dot span { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); white-space: nowrap; font-family: var(--sans); font-size: 14px;
+  padding: 3px 8px; border-radius: var(--radius-s); background: rgba(21, 23, 27, 0.8); color: var(--paper); opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.tour2-dh-dot:hover span, .tour2-dh-dot:focus-visible span { opacity: 1; }
+.tour2-dh-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: min(92vw, 1100px); margin-top: 14px; }
+.tour2-dh-list .tour-room { min-height: 44px; }
+@media (max-width: 600px) {
+  .tour2-dh-list { flex-direction: column; flex-wrap: nowrap; align-items: stretch; max-height: 46vh; overflow-y: auto; width: min(92vw, 420px); }
+  .tour2-dh-list .tour-room { text-align: left; }
+}
+.tour2-dh-close { margin-top: 14px; }
+.tour2-actions { margin: 0 0 8px; }
+
+@keyframes tour2-in { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tour2-stage, .tour2-dh-frame, .tour2-dh-dot span, .tour2-marker i { transition-duration: 0.2s !important; }
+  .tour2-dh-frame { animation: none; }
+  .tour2-dh.is-leaving .tour2-dh-frame { transform: none; }
+}
+
+/* --- WP-U3 (walkthrough UX, ux/02 §2.7-2.11; mockups d and e) --- */
+/* the room note and the status messages: top of the stage, under the context bar */
+.tour2-msg { position: absolute; z-index: 3; top: 124px; right: 24px; max-width: 360px; margin: 0; padding: 8px 12px; background: rgba(21, 23, 27, 0.7);
+  border: 1px solid var(--line); border-radius: var(--radius-s); color: var(--paper); font-size: 13px; line-height: 1.4; }
+.tour2-note { border-color: rgba(201, 164, 106, 0.5); }
+.tour2-clip-tag { position: absolute; z-index: 5; left: 24px; top: 124px; margin: 0; padding: 4px 10px; background: rgba(21, 23, 27, 0.6); color: var(--paper-2);
+  border-radius: var(--radius-s); font-size: 12px; letter-spacing: 0.04em; }
+.tour2-light-note { margin-left: 8px; color: var(--paper-2); font-size: 12.5px; align-self: center; }
+.tour2-light button:disabled { opacity: 0.5; cursor: default; }
+.tour2-cover { margin-top: 0; }
+.tour2-positions { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 8px; }
+/* the Next line: bottom right of the stage (mockup d) */
+.tour2-next { position: absolute; z-index: 3; right: 24px; bottom: 24px; max-width: min(560px, calc(100% - 380px)); display: flex; flex-wrap: wrap; align-items: center;
+  gap: 4px 6px; padding: 8px 12px; background: rgba(21, 23, 27, 0.6); border: 1px solid var(--line); border-radius: var(--radius); color: var(--paper-2); font-size: 13px; }
+.tour2-next-k { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-right: 6px; color: var(--paper-2); }
+.tour2-next-btn { border: 0; background: none; color: var(--paper); padding: 6px 6px; min-height: 36px; cursor: pointer; text-decoration: underline;
+  text-underline-offset: 3px; font-size: 13px; }
+.tour2-next-btn:focus-visible { outline: 2px solid var(--glass-tone); outline-offset: 2px; }
+/* the context bar's walkthrough parts: the level switch and the exit (mockup e) */
+.ctx-levels { display: flex; gap: 2px; padding: 3px; background: rgba(21, 23, 27, 0.5); border: 1px solid var(--line); border-radius: var(--radius); }
+.ctx-level-btn { border: 0; background: transparent; color: var(--paper-2); padding: 0 12px; min-height: 32px; border-radius: var(--radius-s); cursor: pointer; font-size: 12.5px; white-space: nowrap; }
+.ctx-level-btn[aria-pressed="true"] { color: var(--paper); box-shadow: inset 0 -2px 0 var(--paper); }
+.ctx-exit { margin-left: 8px; background: var(--glass); border: 1px solid var(--line); color: var(--paper); border-radius: var(--radius-s); padding: 6px 12px;
+  min-height: 36px; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.ctx-exit:focus-visible { outline: 2px solid var(--glass-tone); outline-offset: 2px; }
+@media (max-width: 760px) {
+  /* phone: the Next line takes the bottom edge and the room block sits above it; the exit stays in the top bar (never covered) */
+  /* the Next line sits under the bar, not over the block, so the block keeps the lower stage and the viewpoint markers stay on screen */
+  .tour2 .tour-block { bottom: 8px; }
+  .tour2-next { left: 8px; right: 8px; top: 276px; bottom: auto; max-width: none; font-size: 12px; padding: 6px 8px; }
+  /* the dollhouse on a phone starts below the top bar (which is taller here and sits above the overlay); the picture and lists are smaller */
+  .tour2 .tour2-dh { justify-content: flex-start; padding-top: 240px; overflow-y: auto; }
+  .tour2 .tour2-dh-frame { flex: 0 0 auto; max-height: none; height: auto; width: min(70vw, 300px); aspect-ratio: 1920 / 1080; }
+  /* the room list on a phone: two columns, no inner scroll (a nested scroll put the first room above its box) */
+  .tour2 .tour2-dh-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; max-height: none; overflow: visible; width: min(92vw, 420px); flex-direction: row; }
+  .tour2 .tour2-dh-list .tour-room { min-height: 44px; text-align: left; }
+  .tour2 .tour2-dh-list .tour2-level { grid-column: 1 / -1; }
+  /* on a phone the dots (pointer shortcuts) would sit over the list's buttons: the list is the touch route (its buttons are the accessible route too) */
+  .tour2 .tour2-dh-dot { pointer-events: none; }
+  .tour2-msg { left: 8px; right: 8px; top: 320px; max-width: none; }
+  .tour2-clip-tag { top: 276px; }
+  .tour2 .tour2-positions { display: none; }   /* on a phone the Next line and the markers reach each position; the block keeps the stage */
+  /* the coverage note sits at the top of the stage (fixed, out of the block's flow), so the viewpoint markers below stay on screen */
+  .tour2 .tour2-cover { position: fixed; z-index: 3; top: 366px; left: 8px; right: 8px; margin: 0; padding: 6px 8px; font-size: 12px; line-height: 1.35;
+    background: rgba(21, 23, 27, 0.6); border-radius: var(--radius-s); }
+  .ctx-exit { margin-left: auto; }
+  .ctx-exit { min-height: 44px; }   /* WP-M (NEW-8): the walkthrough exit is a 44 px target on a phone */
+  /* phone: the home line and the printed size are hidden to keep the block short enough for the viewpoint markers (WP-U3 deviation, see log) */
+  .tour2 .tour-block > .ps-crumb, .tour2 .tour-block > .tour-size { display: none; }
+}
+
+/* --- WP-M (phone): the room list is a grid of 44 px rows behind a Rooms toggle, not a sideways strip (NEW-8 / J-26) --- */
+.tour-rooms-toggle { display: none; }
+@media (max-width: 760px) {
+  .tour2 .tour-rooms-toggle { display: flex; align-items: center; margin: 0 0 8px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); background: rgba(21, 23, 27, 0.6);
+    color: var(--paper); border-radius: var(--radius-s); font-size: 14px; cursor: pointer; }
+  .tour2 .tour-rooms { display: none; }
+  .tour2 .tour-rooms.is-open { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; overflow: visible; flex-wrap: nowrap; }
+  .tour2 .tour-rooms .tour-room { min-height: 44px; min-width: 0; white-space: normal; text-align: left; overflow-wrap: anywhere; }
+  .tour2 .tour2-positions .tour-room { min-height: 44px; }
+}
+
+/* WP-M (phone): the walkthrough's Day and Evening buttons are 44 px; the home line is shown again on a phone (HANDOVERS U3, "home number hidden") */
+@media (max-width: 760px) {
+  .tour2 .tour2-light .tour-room { min-height: 44px; min-width: 44px; }
+  .tour2 .tour-block > .ps-crumb { display: block; font-size: 12.5px; margin: 0 0 4px; }
+}

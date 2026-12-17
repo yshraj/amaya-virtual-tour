@@ -1,0 +1,44 @@
+{
+ "camera": "OL1",
+ "image": {
+  "hero": "renders/OL1.webp",
+  "heroSmall": "renders/OL1_1600.webp",
+  "id": "renders/OL1_id.png"
+ },
+ "orientation": "landscape",
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  2560,
+  1440
+ ],
+ "position": [
+  108.19200134277344,
+  101.63898468017578,
+  -297.2550048828125
+ ],
+ "quaternion": [
+  0.0,
+  0.9825394153594971,
+  -4.294815880712122e-08,
+  0.18605469167232513
+ ],
+ "lensMm": 30.81100082397461,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": -0.14539483189582825,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1orbit",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

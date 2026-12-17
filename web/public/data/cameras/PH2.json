@@ -1,0 +1,44 @@
+{
+ "camera": "PH2",
+ "image": {
+  "hero": "renders/PH2.webp",
+  "heroSmall": "renders/PH2_720.webp",
+  "id": "renders/PH2_id.png"
+ },
+ "orientation": "portrait",
+ "size": [
+  1080,
+  2340
+ ],
+ "renderSize": [
+  1080,
+  2340
+ ],
+ "position": [
+  250.8800048828125,
+  68.08000183105469,
+  -0.6000030040740967
+ ],
+ "quaternion": [
+  1.254482158784102e-15,
+  0.7080039978027344,
+  -3.094783807000567e-08,
+  0.7062084078788757
+ ],
+ "lensMm": 52.97999954223633,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": -0.2994023561477661,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1hero",
+  "sceneFingerprint": null,
+  "beauty": "interim",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

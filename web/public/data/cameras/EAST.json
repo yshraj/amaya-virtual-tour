@@ -1,0 +1,42 @@
+{
+ "camera": "EAST",
+ "image": {
+  "hero": "renders/EAST.webp",
+  "heroSmall": "renders/EAST_1600.webp",
+  "id": "renders/EAST_id.png"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "renderSize": [
+  3840,
+  2160
+ ],
+ "position": [
+  165.0,
+  36.000003814697266,
+  95.0
+ ],
+ "quaternion": [
+  0.0,
+  0.5413857698440552,
+  -2.3664723514116304e-08,
+  0.8407742977142334
+ ],
+ "lensMm": 50.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.10728224366903305,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "p3final3",
+  "sceneFingerprint": "fdf1368052f4c3979ca7",
+  "cameraSource": "visual-test/phase3/build_p3.py cam()",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

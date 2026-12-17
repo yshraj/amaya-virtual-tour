@@ -1,0 +1,14 @@
+/* Notched phones and landscape. With viewport-fit=cover the page reaches the screen edge, so the chrome keeps clear of the unsafe edges.
+   Loaded last on purpose: the earlier files set the same padding and offsets, and this file only adds the insets (they are 0 on a flat screen). */
+@media (max-width: 760px) {
+  .topbar.sn { padding-top: env(safe-area-inset-top, 0px); padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); }
+}
+@media (min-width: 761px) {
+  .topbar.sn { padding-top: env(safe-area-inset-top, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+  .dock, .walk-cta { right: calc(24px + env(safe-area-inset-right, 0px)); }
+}
+.lw-enter, .lw-map { right: calc(20px + env(safe-area-inset-right, 0px)); }
+.legal-float:not(.beside-panel), .app[data-side="right"] .legal-float.beside-panel { left: calc(28px + env(safe-area-inset-left, 0px)); }
+.lw-where, .lw-slow { left: calc(20px + env(safe-area-inset-left, 0px)); }
+.opening-skip { right: calc(16px + env(safe-area-inset-right, 0px)); }
+.skip-link:focus { top: calc(10px + env(safe-area-inset-top, 0px)); }

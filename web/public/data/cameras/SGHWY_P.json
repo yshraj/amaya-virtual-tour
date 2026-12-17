@@ -1,0 +1,44 @@
+{
+ "camera": "SGHWY_P",
+ "image": {
+  "hero": "renders/SGHWY_P.webp",
+  "heroSmall": "renders/SGHWY_P_720.webp",
+  "id": "renders/SGHWY_P_id.png"
+ },
+ "orientation": "portrait",
+ "size": [
+  1080,
+  2340
+ ],
+ "renderSize": [
+  1080,
+  2340
+ ],
+ "position": [
+  197.0,
+  9.000014305114746,
+  330.0
+ ],
+ "quaternion": [
+  0.0,
+  0.19080953299999237,
+  -8.340548696139649e-09,
+  0.9816270470619202
+ ],
+ "lensMm": 50.0,
+ "sensorWidthMm": 36.0,
+ "sensorHeightMm": 24.0,
+ "sensorFit": "HORIZONTAL",
+ "shiftX": 0.0,
+ "shiftY": 0.25950270891189575,
+ "clipStart": 0.5,
+ "clipEnd": 12000.0,
+ "provenance": {
+  "render": "v1gallery",
+  "sceneFingerprint": null,
+  "beauty": "missing",
+  "cameraSource": "visual-test/phase4/cameras/camera_registry.json web_shots (same maths as build_p3.py cam() / v0_framing.py)",
+  "idEncoding": "home i -> RGB (i & 255, (i >> 8) & 255, 0); tower architecture -> (0, 0, k); see data/id_index.json",
+  "label": "Artist's impression"
+ }
+}

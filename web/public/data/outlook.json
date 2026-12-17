@@ -1,0 +1,114 @@
+{
+ "_note": "Indicative views from our model of the surroundings, one per side and height band; site +y is 13.64 deg east of true north.",
+ "northOffsetDeg": 13.64,
+ "views": [
+  {
+   "key": "east_low",
+   "side": "east",
+   "band": "low",
+   "level": 5,
+   "yaw": 90.0,
+   "src": "media/outlook/east_low.webp",
+   "small": "media/outlook/east_low_2048.webp"
+  },
+  {
+   "key": "east_mid",
+   "side": "east",
+   "band": "mid",
+   "level": 15,
+   "yaw": 90.0,
+   "src": "media/outlook/east_mid.webp",
+   "small": "media/outlook/east_mid_2048.webp"
+  },
+  {
+   "key": "east_high",
+   "side": "east",
+   "band": "high",
+   "level": 25,
+   "yaw": 90.0,
+   "src": "media/outlook/east_high.webp",
+   "small": "media/outlook/east_high_2048.webp"
+  },
+  {
+   "key": "west_low",
+   "side": "west",
+   "band": "low",
+   "level": 5,
+   "yaw": 270.0,
+   "src": "media/outlook/west_low.webp",
+   "small": "media/outlook/west_low_2048.webp"
+  },
+  {
+   "key": "west_mid",
+   "side": "west",
+   "band": "mid",
+   "level": 15,
+   "yaw": 270.0,
+   "src": "media/outlook/west_mid.webp",
+   "small": "media/outlook/west_mid_2048.webp"
+  },
+  {
+   "key": "west_high",
+   "side": "west",
+   "band": "high",
+   "level": 25,
+   "yaw": 270.0,
+   "src": "media/outlook/west_high.webp",
+   "small": "media/outlook/west_high_2048.webp"
+  },
+  {
+   "key": "north_low",
+   "side": "north",
+   "band": "low",
+   "level": 5,
+   "yaw": 0.0,
+   "src": "media/outlook/north_low.webp",
+   "small": "media/outlook/north_low_2048.webp"
+  },
+  {
+   "key": "north_mid",
+   "side": "north",
+   "band": "mid",
+   "level": 15,
+   "yaw": 0.0,
+   "src": "media/outlook/north_mid.webp",
+   "small": "media/outlook/north_mid_2048.webp"
+  },
+  {
+   "key": "north_high",
+   "side": "north",
+   "band": "high",
+   "level": 25,
+   "yaw": 0.0,
+   "src": "media/outlook/north_high.webp",
+   "small": "media/outlook/north_high_2048.webp"
+  },
+  {
+   "key": "south_low",
+   "side": "south",
+   "band": "low",
+   "level": 5,
+   "yaw": 180.0,
+   "src": "media/outlook/south_low.webp",
+   "small": "media/outlook/south_low_2048.webp"
+  },
+  {
+   "key": "south_mid",
+   "side": "south",
+   "band": "mid",
+   "level": 15,
+   "yaw": 180.0,
+   "src": "media/outlook/south_mid.webp",
+   "small": "media/outlook/south_mid_2048.webp"
+  },
+  {
+   "key": "south_high",
+   "side": "south",
+   "band": "high",
+   "level": 25,
+   "yaw": 180.0,
+   "src": "media/outlook/south_high.webp",
+   "small": "media/outlook/south_high_2048.webp"
+  }
+ ]
+}

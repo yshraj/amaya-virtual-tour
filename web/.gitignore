@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.DS_Store
+test-results/
+playwright-report/
+
+# AMAYA live: labelled test frames (P1 eased clips), never committed
+public/live/test-ring/
+# P8 transition spike: rendered frame field (regenerate with visual-test/p8spike/build_web_frames.py), never committed
+public/live/views/
+out-*/
