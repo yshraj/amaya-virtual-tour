@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import * as THREE from "three";
 import { CONTACT, addContactShadow, contactAlpha } from "@/lib/live3d/contactShadow";
 import { ART, hangArtwork } from "@/lib/live3d/artwork";
-import { STRAY_BOARD, clipStrayBoard } from "@/lib/live3d/ceilingFix";
+import { STRAY_BOARD, clipStrayBoard, uncoveredParts } from "@/lib/live3d/ceilingFix";
 import { openEnsuiteDoor } from "@/lib/live3d/ensuiteDoor";
 import { NICHE, openShowerNiche } from "@/lib/live3d/showerNiche";
 
@@ -65,6 +65,14 @@ describe("runtime geometry fixes", () => {
     const p = rest.geometry.attributes.position as THREE.BufferAttribute, ys = Array.from({ length: p.count }, (_, i) => -p.getZ(i));
     expect(Math.min(...ys)).toBeCloseTo(y1, 4);
     expect(Math.max(...ys)).toBeCloseTo(2.6, 3);   // within the 0.3 mm the coverage test allows
+  });
+  it("uncoveredParts: many faces far from a piece leave its area intact; a face over it removes that part (perf: far faces are skipped)", () => {
+    const h = 2.86, V = THREE.Vector3, area = (parts: number[][][]) => parts.reduce((a, t) => a + Math.abs((t[1]![0]! - t[0]![0]!) * (t[2]![2]! - t[0]![2]!) - (t[2]![0]! - t[0]![0]!) * (t[1]![2]! - t[0]![2]!)) / 2, 0);
+    const tri = [[0, h, 0], [1, h, 0], [0, h, -1]];                       // facing up when v1-v0 x v2-v0 has +y: here (1,0,0)x(0,0,-1) = (0,1,0)
+    const far = Array.from({ length: 500 }, (_, i) => [new V(10 + i, h, 0), new V(11 + i, h, 0), new V(10 + i, h, -1)]);
+    expect(area(uncoveredParts(tri, far))).toBeCloseTo(0.5, 6);
+    const over = [new V(-1, h, 1), new V(3, h, 1), new V(-1, h, -3)];     // same facing, covers the whole piece
+    expect(uncoveredParts(tri, [...far, over])).toEqual([]);
   });
   it("the en-suite door does nothing to a model it does not recognise", () => {
     const root = new THREE.Group(); root.add(mesh(new THREE.BoxGeometry(1, 1, 1), "plaster"));

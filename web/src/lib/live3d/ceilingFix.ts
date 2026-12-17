@@ -52,6 +52,21 @@ export function clipStrayBoard(mesh: THREE.Mesh): THREE.Mesh | null {
   return patch;
 }
 
+interface FaceRow { up: number; minY: number; maxY: number; x0: number; x1: number; z0: number; z1: number }
+const faceTables = new WeakMap<THREE.Vector3[][], FaceRow[]>();
+/** Facing (sign of the normal's y), height range and plan box of each face, computed once per face list. */
+function faceTable(faces: THREE.Vector3[][]): FaceRow[] {
+  let t = faceTables.get(faces);
+  if (t && t.length === faces.length) return t;
+  const a = new THREE.Vector3(), b = new THREE.Vector3();
+  t = faces.map((f) => ({
+    up: Math.sign(a.subVectors(f[1]!, f[0]!).cross(b.subVectors(f[2]!, f[0]!)).y),
+    minY: Math.min(f[0]!.y, f[1]!.y, f[2]!.y), maxY: Math.max(f[0]!.y, f[1]!.y, f[2]!.y),
+    x0: Math.min(f[0]!.x, f[1]!.x, f[2]!.x), x1: Math.max(f[0]!.x, f[1]!.x, f[2]!.x), z0: Math.min(f[0]!.z, f[1]!.z, f[2]!.z), z1: Math.max(f[0]!.z, f[1]!.z, f[2]!.z),
+  }));
+  faceTables.set(faces, t);
+  return t;
+}
 /**
  * The parts of triangle `tri` (world vertices with their attributes after x, y, z) that no triangle of `faces` covers on its plane: faces facing the
  * same way (up or down) within 2 mm in height. Horizontal faces only. The attributes of each part are interpolated over `tri`.
@@ -62,8 +77,15 @@ export function uncoveredParts(tri: Vtx[], faces: THREE.Vector3[][]): Vtx[][] {
   if (!s0) return [tri];
   const h = (tv[0]!.y + tv[1]!.y + tv[2]!.y) / 3;
   let polys: [number, number][][] = [tv.map((q) => [q.x, q.z] as [number, number])];
-  for (const f of faces) {
-    if (up(f) !== s0 || f.some((q) => Math.abs(q.y - h) > 0.002)) continue;
+  // Perf (2026-12-17): the face list is every horizontal face of the slab (thousands) and this runs once per kept piece. The facing and the height are
+  // read from a table built once per `faces` array, and a face whose box lies clear of the piece is skipped: subtract() would return the piece unchanged
+  // (its clip margin is 3e-4, the box margin here is 2e-3). Same result as before, without a Vector3 allocation per face per piece.
+  const tab = faceTable(faces);
+  const x0 = Math.min(...tv.map((q) => q.x)) - 2e-3, x1 = Math.max(...tv.map((q) => q.x)) + 2e-3, z0 = Math.min(...tv.map((q) => q.z)) - 2e-3, z1 = Math.max(...tv.map((q) => q.z)) + 2e-3;
+  for (let i = 0; i < faces.length; i++) {
+    const e = tab[i]!;
+    if (e.up !== s0 || Math.abs(e.minY - h) > 0.002 || Math.abs(e.maxY - h) > 0.002 || e.x1 < x0 || e.x0 > x1 || e.z1 < z0 || e.z0 > z1) continue;
+    const f = faces[i]!;
     polys = polys.flatMap((p) => subtract(p, f.map((q) => [q.x, q.z] as [number, number])));
     if (!polys.length) return [];
   }
