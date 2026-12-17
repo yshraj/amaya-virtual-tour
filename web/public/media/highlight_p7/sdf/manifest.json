@@ -1,0 +1,174 @@
+{
+  "encoding": "value/255*8 = distance in mask px (centre-to-nearest-other-slot minus 0.5)",
+  "rmaxPx": 8,
+  "stills": {
+    "AERIAL_id": {
+      "file": "AERIAL_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/AERIAL_id.png",
+      "width": 1920
+    },
+    "BALC_P_id": {
+      "file": "BALC_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/BALC_P_id.png",
+      "width": 1080
+    },
+    "BALC_id": {
+      "file": "BALC_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/BALC_id.png",
+      "width": 1920
+    },
+    "EAST_id": {
+      "file": "EAST_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/EAST_id.png",
+      "width": 1920
+    },
+    "H1d_id": {
+      "file": "H1d_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/H1d_id.png",
+      "width": 1920
+    },
+    "LMK_id": {
+      "file": "LMK_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/LMK_id.png",
+      "width": 1920
+    },
+    "LOOKUP_P_id": {
+      "file": "LOOKUP_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/LOOKUP_P_id.png",
+      "width": 1080
+    },
+    "LOOKUP_id": {
+      "file": "LOOKUP_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/LOOKUP_id.png",
+      "width": 1920
+    },
+    "NBHD_P_id": {
+      "file": "NBHD_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/NBHD_P_id.png",
+      "width": 1080
+    },
+    "NBHD_id": {
+      "file": "NBHD_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/NBHD_id.png",
+      "width": 1920
+    },
+    "OL1_id": {
+      "file": "OL1_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/OL1_id.png",
+      "width": 1920
+    },
+    "OL2_id": {
+      "file": "OL2_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/OL2_id.png",
+      "width": 1920
+    },
+    "OL3_id": {
+      "file": "OL3_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/OL3_id.png",
+      "width": 1920
+    },
+    "OP1_id": {
+      "file": "OP1_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/OP1_id.png",
+      "width": 1080
+    },
+    "OP2_id": {
+      "file": "OP2_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/OP2_id.png",
+      "width": 1080
+    },
+    "OP3_id": {
+      "file": "OP3_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/OP3_id.png",
+      "width": 1080
+    },
+    "PH2_id": {
+      "file": "PH2_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/PH2_id.png",
+      "width": 1080
+    },
+    "SGHWY_P_id": {
+      "file": "SGHWY_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/SGHWY_P_id.png",
+      "width": 1080
+    },
+    "SGHWY_id": {
+      "file": "SGHWY_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/SGHWY_id.png",
+      "width": 1920
+    },
+    "STREET_id": {
+      "file": "STREET_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/STREET_id.png",
+      "width": 1920
+    },
+    "TOPA_P_id": {
+      "file": "TOPA_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/TOPA_P_id.png",
+      "width": 1080
+    },
+    "TOPA_id": {
+      "file": "TOPA_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/TOPA_id.png",
+      "width": 1920
+    },
+    "TOPB_P_id": {
+      "file": "TOPB_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/TOPB_P_id.png",
+      "width": 1080
+    },
+    "TOPB_id": {
+      "file": "TOPB_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/TOPB_id.png",
+      "width": 1920
+    },
+    "TOPC_P_id": {
+      "file": "TOPC_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/TOPC_P_id.png",
+      "width": 1080
+    },
+    "TOPC_id": {
+      "file": "TOPC_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/TOPC_id.png",
+      "width": 1920
+    },
+    "TOP_P_id": {
+      "file": "TOP_P_id_sdf.png",
+      "height": 2340,
+      "mask": "renders/TOP_P_id.png",
+      "width": 1080
+    },
+    "TOP_id": {
+      "file": "TOP_id_sdf.png",
+      "height": 1080,
+      "mask": "renders/TOP_id.png",
+      "width": 1920
+    }
+  }
+}
